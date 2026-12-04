@@ -7320,4 +7320,237 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See what your Home Credit loan costs per month, free",
     "ctaSub": "A rate range is not a rate. Add your real Home Credit installment next to your card, Tala, GCredit, and BillEase debts, converted to the same unit, and see the payoff order that saves the most interest, the debt free date, and the cost of each ordering. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "sss-loan-condonation",
+    "title": "SSS Loan Condonation 2026: The Conso Loan, What Gets Forgiven, and What It Costs",
+    "description": "SSS loan condonation is the Conso Loan under Circular 2022-022: settle the past-due principal and interest, get every penalty forgiven, 10 percent down and up to 60 months at 10 percent a year. The rules, the math, and the five year price on your next salary loan.",
+    "kicker": "The penalty wipe, and its five year price",
+    "tldr": "SSS loan condonation is the Conso Loan under Circular 2022-022: settle the past-due principal and interest in one payment within 30 days, or put 10 percent down and pay up to 60 months at 10 percent a year, and the penalties are forgiven. Verified live December 4, 2026: no end date published.",
+    "sections": [
+      {
+        "heading": "What the SSS Conso Loan is, and what it is not",
+        "paragraphs": [
+          "The program page is explicit about the shape of the deal. All outstanding principal and interest of your past-due short-term member loans are combined into one SSS Conso Loan. The unpaid penalties are consolidated separately and are subject to conditional condonation, which is the program's formal way of saying the penalties are forgiven only if you finish paying.",
+          "Three boundaries matter before anything else:",
+          "The program runs under SSS Circular 2022-022, which the program page cites directly. SSS re-offered it in the April 2026 relief package, and the program page was live with the full rules and the My.SSS application flow when checked on December 4, 2026. No closing date is published anywhere on the page, so treat the program as open until SSS says otherwise, and confirm the application screen is present in your own My.SSS account before you plan around it."
+        ],
+        "bullets": [
+          "It is a consolidation loan, not a write-off. You repay every peso of principal and interest. The only money that can disappear is the penalty pile.",
+          "It is not new money. Nothing lands in your account. The loan exists to close a delinquent account and restore your standing.",
+          "The condonation is conditional to the end. Miss the plan and the uncondoned portion of the penalty is reimposed and becomes due and demandable."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Who qualifies for SSS loan condonation",
+        "paragraphs": [
+          "Eligibility turns on the state of the account at the moment you file. The program covers members with past due SSS Short-Term Member Loans, and the covered loans are the Salary Loan including the Salary Loan Early Renewal Program, the Calamity Loan, the Emergency Loan, and the Restructured Loan. SSS notes that other short-term member loans may be included at its determination.",
+          "The program defines past due precisely, and the definition is wider than most members assume. Your loan is past due when the unpaid obligation of principal, interest, and penalties is equivalent to more than three monthly amortizations, or when any unpaid balance remains after the loan's maturity date. On the sample used throughout this page, a 20,000 peso salary loan at 8 percent a year carries a 904.55 monthly amortization, so the three amortization threshold computes to 2,713.64. Once the unpaid stack passes that line, the account is conso eligible by definition.",
+          "Three more requirements sit on top:"
+        ],
+        "bullets": [
+          "You have not been granted a final benefit such as retirement or permanent total disability.",
+          "You have not been disqualified due to fraud committed against the SSS.",
+          "You have an active My.SSS account, because the application is submitted nowhere else."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The two payment options and what each forgives",
+        "paragraphs": [
+          "The program has exactly two doors, and the forgiveness mathematics differ between them.",
+          "One-time payment. You pay the entire SSS Conso Loan in full within 30 calendar days of receiving the notice of approval. One hundred percent of the consolidated penalty is condoned when that payment clears. The program adds a hard rule: a Conso Loan of up to 5,000 pesos must go through the one-time door; no installment option exists for it.",
+          "Installment plan. You pay a down payment of at least 10 percent of the total consolidated amount within the same 30 day window, and you may elect a higher percentage. The remaining balance amortizes in equal monthly payments, with the maximum term set by a published balance table:",
+          "The condonation itself is proportional in a way that surprises people. When you pay the down payment, the penalty condoned at that moment equals the down payment percentage: put 10 percent down and 10 percent of the consolidated penalty is forgiven that day. The remaining penalty is condoned only after the outstanding Conso Loan is fully paid within the approved terms. The balance must reach zero at the end of the term, otherwise the account is in default and the uncondoned portion of the penalty is reimposed and becomes due and demandable.",
+          "The installment balance prices at 10 percent per annum on a diminishing principal balance, amortized over the approved term. A late monthly amortization carries a 1 percent per month penalty until paid."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Conso loan remaining balance",
+            "Maximum term"
+          ],
+          "rows": [
+            [
+              "Above 5,000 to 10,000 pesos",
+              "6 months"
+            ],
+            [
+              "10,001 to 18,000 pesos",
+              "12 months"
+            ],
+            [
+              "18,001 to 36,000 pesos",
+              "24 months"
+            ],
+            [
+              "36,001 to 54,000 pesos",
+              "36 months"
+            ],
+            [
+              "54,001 to 72,000 pesos",
+              "48 months"
+            ],
+            [
+              "More than 72,000 pesos",
+              "60 months"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The installment plan, computed on a real balance",
+        "paragraphs": [
+          "Published rules become decisions only when pesos are attached, so here is the program's arithmetic worked end to end on one account.",
+          "Take a member whose consolidated past-due balance comes to 24,000 pesos of principal and interest, with a consolidated penalty pile of 7,200 pesos. The Conso Loan is the 24,000. The penalties ride alongside it, waiting for their condonation conditions.",
+          "Under the installment door, the down payment is 10 percent of 24,000, which is 2,400 pesos. The remaining balance is 21,600 pesos, which lands in the 18,001 to 36,000 band, so the maximum term is 24 months. At 10 percent a year on a diminishing balance over 24 months, the fixed monthly amortization computes to 996.73 pesos, and the interest across the term computes to 2,321.53 pesos. Total outlay under the installment door: 2,400 down plus 23,921.53 of amortizations, which is 26,321.53.",
+          "The penalty forgiveness runs on a clock. The 10 percent down payment condones 10 percent of the 7,200 pile on the day it clears, which is 720 pesos. The remaining 6,480 pesos stay alive, reimposable, until the 24th payment lands. Finish the plan and the whole 7,200 disappears. Default and the 6,480 comes back due and demandable, on top of everything else default triggers."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "One time or installment: what the difference costs",
+        "paragraphs": [
+          "The same 24,000 account through the one-time door costs 24,000 pesos, paid once, within 30 days of the approval notice, and every peso of the 7,200 penalty dies at that payment. The installment door costs 26,321.53 across two years. The entire difference between the doors is the 2,321.53 of conso interest.",
+          "That difference is the price of spreading the money out. It is not a fee SSS hides; it is the published 10 percent per annum doing exactly what amortized interest does. The decision rule is therefore plain: if the lump sum is reachable within 30 days without borrowing elsewhere, the one-time door is cheaper by the full interest amount and forgives everything sooner. If it is not reachable, the installment door still removes the penalty pile that would otherwise keep growing, and its 10 percent pricing is, as the next section shows, a fifth of what a credit card charges.",
+          "One more published wrinkle: a shorter term than the table maximum can be selected, and the loan can be paid in full at any time during the installment period. Early full payment stops the conso interest and releases the remaining penalty condonation at that moment."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The five year price of using condonation",
+        "paragraphs": [
+          "This is the cost almost nobody reads, and it is the reason this program sits in a series about payoff order.",
+          "The SSS salary loan prices at 8 percent a year on a diminishing balance for an initial loan or a renewal where you did not avail of penalty condonation in the past five years. Avail of condonation, and any renewal within the next five years prices at 10 percent. Both clauses live in Circular 2025-004, verified on the SSS Salary Loan page on November 6, 2026 for the salary loan calculator guide in this series.",
+          "On the series' standard sample, the difference computes like this. A 20,000 peso salary loan over 24 months at 8 percent costs 904.55 a month and 1,709.10 in total interest. The same loan at 10 percent costs 922.90 a month and 2,149.56 in total interest. Using condonation therefore adds about 440 pesos of interest to the next 20,000 renewal inside the five year window, and the window applies per avail, so repeated condonations keep resetting the clock.",
+          "Forty four hundredths of a percent of scale is not a reason to refuse the program; a live penalty pile plus a defaulting account costs far more than 440 pesos. It is a reason to finish the conso plan on time and stay clean for five years after, because good standing is priced into the cheapest regulated loan a Filipino employee can get."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What happens if you do nothing",
+        "paragraphs": [
+          "The alternative to the program is the standard delinquency ladder, and its rates are published in Circular 2025-004. An amortization remitted after its due date bears a 1 percent per month penalty, computed and charged for every day of delay. A loan still unpaid after its term carries 10 percent annual interest plus the 1 percent monthly penalty until fully paid. Any payment applies to penalty first, then interest, then principal, so a late month digs a hole the next payment does not refill.",
+          "On the 24 month sample loan, suppose the member pays the first 12 months and stops, leaving 10,398.46 of principal outstanding. Twelve amortizations then sit late. Each 904.55 amortization accrues roughly 9.05 pesos for every month of delay, so a full year of total non-payment computes to about 706 pesos of penalties on top of the unpaid principal and the 10 percent annual interest, before any reimposition or default consequences. The illustration is arithmetic, not a quote: SSS computes daily, and your exact figures appear in your account.",
+          "The unpaid stack does not just grow, it locks doors. A past-due short-term member loan blocks every new SSS loan until it is settled, restructured, or condoned. The loan defaults when total unpaid principal, interest, and penalties exceed six monthly amortizations, and the full balance becomes due and demandable. SSS is authorized to deduct an unpaid balance from whatever benefit comes due, including final claims. Doing nothing is not a neutral state; it is the most expensive branch of the tree."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Defaulting on the conso loan itself",
+        "paragraphs": [
+          "The program forgives penalties, not discipline, and the program page lists its own default triggers in full. An SSS Conso Loan account is in default when any of these happen:",
+          "Default has teeth on both sides. The full defaulted amount, including the uncondoned portion of the penalty, becomes due and demandable without need of demand or notice. The outstanding balance of unpaid principal and interest is deducted from any benefit that may now or later become due, short-term benefits like sickness, maternity, and partial disability included, and final benefits of retirement, total disability, or death. Whatever remains unpaid keeps accruing interest and penalties until settled.",
+          "The renewal consequences are also published. A member who completes the Conso Loan becomes eligible for a new loan three months after full payment. A member who defaults on the Conso Loan waits two years from the date of full payment of the defaulted account. SSS does allow a defaulted member to re-apply to the program itself; the defaulted account is closed and a new Conso Loan account is set up, subject to applicable sanction on loan renewal."
+        ],
+        "bullets": [
+          "The one-time payment or the down payment is not completed within the approved 30 day period.",
+          "Unpaid obligations reach more than six accumulated monthly amortizations.",
+          "The installment plan is not paid in full within the approved term.",
+          "Any fraudulent act against SSS or violation of its regulations."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The conso loan against your card: the payoff order",
+        "paragraphs": [
+          "Everything in this series ends in the same unit, so here is the delinquent-loan decision converted the way the rest of the guides convert a lender. The credit card ceiling in the Philippines is 3 percent a month under the BSP cap, which compounds to a 42.58 percent effective annual rate. The conso installment at 10 percent a year on a diminishing balance compounds to 10.47 percent. The penalty bleed on a delinquent salary loan, 1 percent per month computed daily, is 12.68 percent effective on the accrual. The table puts the four branches side by side on the same sample account.",
+          "The ordering that falls out of the numbers: the card remains the most expensive peso in the table and takes the aggressive payments. The conso installment at 10.47 percent is cheaper than the card by a factor of four and should be paid on time, every time, because the penalty reimposition on default is the single worst outcome in this entire page. The delinquent-loan branch is not really an option; its 12.68 percent accrual sits above the conso price while adding the blocked-eligibility and benefit-deduction consequences that no other debt in the table carries.",
+          "The program-specific verdict: take the condonation when the account is past due, because the penalty wipe plus the standing restoration is worth more than its 10 percent price, then never let a conso amortization go late while the card still breathes."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Branch",
+            "Monthly cost",
+            "Effective annual",
+            "What happens to the penalties"
+          ],
+          "rows": [
+            [
+              "Conso one-time: 24,000 within 30 days",
+              "none after payment",
+              "paid inside a month",
+              "100 percent forgiven at payment"
+            ],
+            [
+              "Conso installment: 21,600 over 24 months",
+              "996.73",
+              "10.47 percent",
+              "10 percent condoned at down payment, the rest at full payment"
+            ],
+            [
+              "Leave the loan delinquent",
+              "zero paid, penalties accrue",
+              "12.68 percent on the accrual",
+              "nothing forgiven, balance deducted from benefits at claim"
+            ],
+            [
+              "Card balance at the 3 percent cap",
+              "minimums only",
+              "42.58 percent",
+              "not applicable"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to apply through My.SSS",
+        "paragraphs": [
+          "The application exists in exactly one place, the member-borrower's My.SSS account. The program page and the April 2026 government relay both confirm that submission, review, and the notice of approval all run through the account, with no branch paperwork on the standard path.",
+          "The sequence, from the published rules:",
+          "No end date is published for the program. The page was live and taking the standard application flow on December 4, 2026, which is the date every rule on this page was verified."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Confirm the account is past due by the program's definition, more than three amortizations equivalent or a balance past maturity, and that your My.SSS account is active.",
+          "File the SSS Conso Loan application inside My.SSS.",
+          "On approval, watch the two clocks: the notice of approval starts a 30 calendar day window for either the full one-time payment or the down payment.",
+          "Choose the door before the window closes. Up to 5,000 pesos, the choice is made for you: one-time only.",
+          "On the installment door, remember the condonation schedule: the down payment percentage forgives that share of penalties immediately, and the remainder forgives only when the balance reaches zero at the end of the term.",
+          "Mark the renewal rules on the calendar: new-loan eligibility returns three months after full payment, or two years if the conso account defaulted."
+        ],
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the SSS loan condonation program still open in 2026?",
+        "a": "The program page was live with full rules and the My.SSS application flow on December 4, 2026, and SSS re-offered the Conso Loan in its April 2026 relief package with no closing date published. That combination means the program is open as far as any published source goes, but SSS reserves the right to window these programs, so confirm the application screen is present in your own My.SSS account before you build a payment plan around it."
+      },
+      {
+        "q": "Does SSS condonation erase the whole loan?",
+        "a": "No. Principal and interest are always repaid; the Conso Loan consolidates them and you amortize them at 10 percent a year on the installment door. Only the consolidated penalties are condoned, and conditionally: the share matching your down payment percentage forgives at the down payment, and the remainder forgives only when the balance reaches zero within the approved term."
+      },
+      {
+        "q": "Is this the same as the 2021 SSS condonation program?",
+        "a": "No. The current program is the SSS Consolidated Loan with Penalty Condonation under Circular 2022-022, the Conso Loan. Earlier condonation windows, including the 2021 program that many people still search for, were separate runs with their own rules and have their own closing dates. Every rule on this page describes the Conso Loan as published on the program page verified December 4, 2026."
+      },
+      {
+        "q": "What happens if I miss a conso loan payment?",
+        "a": "A late monthly amortization bears a 1 percent per month penalty computed for every day of delay. Miss more, and the account defaults at more than six accumulated unpaid amortizations, at which point the full amount including the uncondoned penalty becomes due and demandable without demand or notice, the uncondoned penalty is reimposed, and the balance can be deducted from any current or future SSS benefit. A defaulted conso account also buys a two year wait before a new loan."
+      },
+      {
+        "q": "Can I get a new SSS loan after condonation?",
+        "a": "Yes. The published renewal rule allows a new loan three months after the date of full payment of the Conso Loan. The price of having used condonation is the renewal rate: any salary loan renewal within five years of the condonation prices at 10 percent a year instead of 8, which computes to about 440 pesos more interest on a 20,000 peso, 24 month renewal. After the five year window closes with no new condonation, the 8 percent pricing returns."
+      }
+    ],
+    "ctaLead": "See where a delinquent SSS loan sits in your payoff plan, free",
+    "ctaSub": "The Conso Loan only makes sense inside a plan. Line the conso installment up next to your card, app loans, and every other debt in the same unit, and get the payoff order that saves the most interest plus your debt free date. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
 ];

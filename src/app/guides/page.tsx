@@ -174,6 +174,7 @@ const groupMeta: {
       "juanhand-review",
       "bpi-personal-loan-interest-rate",
       "home-credit-interest-rate",
+      "sss-loan-condonation",
     ],
   },
   {
