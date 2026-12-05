@@ -7553,4 +7553,264 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See where a delinquent SSS loan sits in your payoff plan, free",
     "ctaSub": "The Conso Loan only makes sense inside a plan. Line the conso installment up next to your card, app loans, and every other debt in the same unit, and get the payoff order that saves the most interest plus your debt free date. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "highest-interest-rate-bank-philippines",
+    "title": "Highest Interest Rate Bank Philippines 2026: Published Rates Compared",
+    "description": "The highest published savings rate in the Philippines right now is BanKo TODO Savings at 5 percent: a BPI subsidiary account with no conditions. Maya's 15 percent, CIMB's stale banner, and every other headline rate decoded, then the card math that beats the whole board.",
+    "kicker": "The published board, and the card that beats it",
+    "tldr": "The highest published savings rate among Philippine banks right now is BanKo's 5 percent per annum: a BPI subsidiary account with no missions, paying on balances from 5,000 to one million pesos. Every bigger headline, like Maya's 15 percent, is conditional and capped. And none of it comes close to paying off a credit card charging 3 percent a month.",
+    "sections": [
+      {
+        "heading": "The published board, December 2026",
+        "paragraphs": [
+          "Every rate below was read from the institution's own page or disclosure sheet, with the reading date in the last column. The 2026 dated rows reuse the same day verifications published in our earlier per bank guides, so each number traces to a primary source.",
+          "Read the board twice and two things jump out. The best rate you can earn with no strings attached is 5 percent, from a microfinance savings bank owned by BPI. And the traditional bank rows near the bottom are not a typo. Regular savings at a big universal bank is priced in hundredths of a percent. LANDBANK's own poster lists 0.05 percent. That is 5 centavos a year on every 100 pesos."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Institution",
+            "Product",
+            "Published rate",
+            "Condition that matters",
+            "Verified"
+          ],
+          "rows": [
+            [
+              "BanKo, a BPI subsidiary",
+              "TODO Savings",
+              "5.00% per annum on the 5,000 to 1,000,000 peso band; 0.0625% above 1,000,000",
+              "Needs a 5,000 peso daily balance to earn; Filipino citizens only; zero initial and maintaining deposit",
+              "Dec 5, 2026"
+            ],
+            [
+              "Salmon Bank",
+              "Salmon Save",
+              "4% per annum",
+              "None. No maintaining balance, no lock in; capped at 1,000,000 pesos per account, up to 5 accounts",
+              "Dec 5, 2026"
+            ],
+            [
+              "OwnBank",
+              "Savings",
+              "Up to 3.8% per annum",
+              "From 1 peso, no lock in, withdraw anytime; no minimum balance",
+              "Dec 5, 2026"
+            ],
+            [
+              "GoTyme Bank",
+              "GoalSave",
+              "3.0% per annum",
+              "No missions, no limits, up to 5 GoalSaves, withdraw anytime",
+              "Dec 5, 2026"
+            ],
+            [
+              "Maya Bank",
+              "Maya Savings",
+              "3% per annum base on your total balance; bonus up to 15% per annum on the portion up to 100,000 pesos",
+              "The bonus needs qualifying everyday Maya activity; accounts dormant for 2 years earn nothing",
+              "Dec 5, 2026"
+            ],
+            [
+              "CIMB Bank PH",
+              "GSave",
+              "2.30% per annum",
+              "Basic account caps cumulative deposits at 50,000 pesos and expires after 12 months unless upgraded",
+              "Dec 5, 2026"
+            ],
+            [
+              "Maya Bank",
+              "Time Deposit Plus",
+              "3.5% per annum guaranteed, up to 5.5% when you hit your target; 5%, 5.5% and 5.25% published for the 3, 6 and 12 month terms",
+              "Target amount and target date; 5,000 peso minimum",
+              "Dec 5, 2026"
+            ],
+            [
+              "Pag-IBIG",
+              "MP2 Savings",
+              "7.12% per annum (2025 dividend)",
+              "Tax free, but a 5 year maturity, 500 peso minimum per transaction, not a bank deposit",
+              "Nov 17, 2026"
+            ],
+            [
+              "Security Bank",
+              "Peso time deposit",
+              "0.57% to 4.96%",
+              "The 4.96% is the 7 year bracket; 100,000 peso minimum",
+              "Nov 20, 2026"
+            ],
+            [
+              "BPI",
+              "Peso time deposit",
+              "0.2500% to 0.7500%",
+              "35 day minimum term, 50,000 peso minimum",
+              "Nov 22, 2026"
+            ],
+            [
+              "BDO",
+              "Peso time deposit",
+              "0.125% to 0.50% gross",
+              "30 to 360 day terms, 1,000 peso minimum",
+              "Nov 18, 2026"
+            ],
+            [
+              "LANDBANK",
+              "Regular savings and GreenGrowth time deposit",
+              "0.05% on regular savings; 2.00% to 4.00% GreenGrowth tiers for a 1 year term at the 50,000, 500,000 and 5,000,000 breakpoints",
+              "Poster dated Aug 1, 2026",
+              "Nov 21, 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The catch inside every headline rate",
+        "paragraphs": [
+          "The reason comparison pages disagree is not that the banks disagree. It is that each page decides differently which number to print. Here is what sits behind the four biggest headlines on the board.",
+          "Maya's 15 percent. The base rate on Maya Savings is 3 percent per annum, credited daily, and it applies to your whole balance. The bonus rate that climbs to 15 percent applies only to the portion of your balance up to 100,000 pesos, and only when you keep doing the things that earn it: paying with the Maya card, buying load, paying bills, scanning QR codes. Stop for a month and you drop back toward the base. Their own terms also state that an account with no deposit or withdrawal for 2 years earns nothing. So the honest summary is: 3 percent on everything, up to 15 percent on your first 100,000 if you use Maya hard, every month.",
+          "OwnBank's 3.8 percent. Their page says up to 3.8 percent per annum, from 1 peso, no lock in. The phrase up to is doing real work there, and their page does not print a full tier table. If 3.8 percent on every peso with no conditions is what you get, it is the second best unconditional rate on the board. If tiers apply, it is not. Treat the printed phrase as the ceiling and confirm the rate your own account earns in the app before you move serious money.",
+          "CIMB GSave's basic account caps. The 2.30 percent is not even the main catch. The product disclosure sheet for the basic, non upgraded GSave account caps cumulative deposits at 50,000 pesos and gives the account a 12 month validity. Hit either limit and you can no longer deposit or transact until you upgrade through the CIMB app with biometric verification. GSave inside GCash is a gateway product; the upgrade path is the product.",
+          "BanKo's 5,000 peso floor. TODO Savings pays nothing below a 5,000 peso required daily balance, and it is open to Filipino citizens. Below the floor your money sits at zero, so a 4,900 peso balance earns less than the same money in GoTyme at 3 percent. It is also a BPI Direct BanKo, Inc. product, a separate savings bank from BPI itself, with its own app and its own cash agent fee schedule: 2 pesos per 100 pesos withdrawn over the counter at their agents.",
+          "One more condition hides in almost every digital bank product: the interest is computed on average daily balance over a 360 day year, not your end of month balance. Park 50,000 pesos on day 1 and withdraw it on day 15, and you earn half a month of interest, not the full month the headline suggests."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "CIMB's own marketing page and its disclosure sheet disagree",
+        "paragraphs": [
+          "This one is worth its own section, because it is the clearest example of why you check the disclosure sheet instead of the banner.",
+          "CIMB Bank PH's GSave marketing page was still advertising a base rate of 2.6 percent per annum when we read it for this guide. Their own product disclosure sheet, the June 2026 edition published on their website, states 2.30 percent per annum. GCash's own help center closes the case: starting June 1, 2026, the CIMB base rates were updated, GSave from 2.60 percent to 2.30 percent. The marketing banner is stale; the disclosure sheet is current.",
+          "The disclosure sheet's worked example, reproduced exactly: an average daily balance of 50,000 pesos over a 30 day month at 2.30 percent earns 95.83 pesos nominal, minus 19.17 pesos withholding tax, for 76.66 pesos net. Over a year of identical months that is about 920 pesos net on 50,000 pesos. Run the same 50,000 through BanKo at 5 percent and the net is 2,000 pesos. Same money, same risk class, both PDIC insured, more than double the earnings.",
+          "The lesson generalizes. When a bank's page and its disclosure sheet disagree, the disclosure sheet wins, because it is the document the regulator holds them to. The marketing page is a flyer with no date on it."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Why a BPI subsidiary is the quiet top of the board",
+        "paragraphs": [
+          "BanKo is easy to scroll past because it is not a digital bank with an app store rating war. It is BPI's microfinance arm, and effective October 1, 2026 it absorbed BPI's other savings bank, LSB, in a merger BanKo announced on its own site. The surviving entity is BanKo, a subsidiary of BPI, BSP regulated, deposits PDIC insured up to 1 million pesos per depositor.",
+          "Its TODO Savings product pays 5 percent per annum, the highest unconditional published rate we found on any PDIC insured Philippine deposit account this pass. No missions, no promo calendar, no bonus rate expiring on December 31. The trade offs are the ones a microfinance bank makes: a 5,000 peso daily balance floor before interest starts, a hard drop to 0.0625 percent above 1,000,000 pesos, Filipino citizens only, and a mobile app you must open the account through.",
+          "Who it fits: a Filipino with at least 5,000 pesos of true emergency fund who wants the money earning while staying withdrawable, and who is comfortable opening the account in an app instead of a branch. Who it does not fit: anyone whose emergency fund is under 5,000 pesos, anyone above the 1,000,000 peso band, and anyone who needs branch service for deposits larger than the app's limits.",
+          "Note what the 5 percent does to the rest of the board. It beats every regular bank savings account by a factor of dozens. It beats GoTyme's 3 percent and matches nothing, because nothing else unconditional reaches it. It even beats most published 1 year time deposits at the big banks, where BDO pays at most 0.50 percent gross and BPI 0.75 percent for the longest terms."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The lock in ladder: time deposits and MP2",
+        "paragraphs": [
+          "If you can actually lock the money, the board tilts. The rows above that pay more than 5 percent all want something in return.",
+          "Maya's Time Deposit Plus pays a guaranteed 3.5 percent, climbing to 5.5 percent when you reach your target amount and date, with 5, 5.5 and 5.25 percent published for the 3, 6 and 12 month terms. That 5.5 percent is a target bonus, not a shelf rate. Security Bank's peso time deposit board tops out at 4.96 percent, but that is the 7 year bracket, and it wants a 100,000 peso minimum. Our Security Bank time deposit guide walks the full board. The BPI and BDO boards sit far lower, 0.75 and 0.50 percent at the long end, which our BPI time deposit and BDO time deposit guides cover with the same day verifications. LANDBANK's GreenGrowth tiers reach 4.00 percent for a 1 year term at a 5,000,000 peso breakpoint, per the poster our LANDBANK time deposit guide verified.",
+          "And then there is MP2, the Pag-IBIG savings program that out earns everything on this board at 7.12 percent for 2025, tax free. It is not a bank deposit: no PDIC insurance, a 5 year maturity, dividends that depend on Pag-IBIG's annual income. Our Pag-IBIG MP2 interest rate guide covers the rules and the pre termination penalties. The honest framing: MP2 is the highest published rate in the country for money you will not need for 5 years. It is not an emergency fund, and treating it as one is how people end up borrowing at 3 percent a month to cover a surprise.",
+          "The ladder, then, from most flexible to least: unconditional savings at 4 to 5 percent, conditional savings bonuses that require monthly activity, short time deposits at 3.5 to 5.5 percent, long bank time deposits at up to 4.96 percent, MP2 at 7.12 percent locked for 5 years."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What a 42.58 percent card does to this whole board",
+        "paragraphs": [
+          "Now the other side of the ledger, because this is where the comparison pages stop and the decision starts.",
+          "BPI publishes a finance charge of 3 percent per month on its credit cards, and it is one of the more transparent schedules; the BSP caps card rates at 36 percent per year, and the big banks price right up against the cap. Compounded, 3 percent a month is an effective 42.58 percent per year. A revolving card balance is the most expensive published debt most Filipinos will ever hold, and it sits on the same statement as the savings account you are optimizing.",
+          "Run both sides of the same 50,000 pesos for one year:",
+          "The gap between the best savings outcome and the worst debt outcome on the same 50,000 pesos is 16,000 pesos a year. No published deposit rate in the country closes that gap, not MP2, not a 7 year time deposit, not Maya's best promo month. That is why the payoff order question is not a preference. It is arithmetic. Every peso of emergency fund above what you need for actual emergencies is a peso earning 4 percent that could be killing a balance costing 42.58 percent.",
+          "The order that survives the math: keep a real emergency fund, sized at 3 to 6 months of expenses, at the best no condition rate you can actually hold. Attack the card and every other high rate debt with everything above that, highest rate first. Only then extend into time deposits and MP2, where the money is allowed to be unavailable. If you want the order computed on your own balances, in one unit, with the exact date you are debt free, that is what the Goodbye Debt plan does, free on up to two debts.",
+          "One nuance keeps people from over correcting: do not drain the emergency fund to zero to prepay the card. An unexpected 30,000 peso hospital bill charged to the same 42.58 percent card erases a year of the interest you saved. The fund is not lazy money; it is the thing that keeps the next emergency off the most expensive debt you have."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Where the 50,000 pesos sits",
+            "What happens in a year"
+          ],
+          "rows": [
+            [
+              "Revolving card balance at 3% monthly",
+              "18,000 pesos in finance charges, balance still 50,000"
+            ],
+            [
+              "BanKo TODO Savings at 5%",
+              "2,500 pesos nominal, 2,000 pesos net after the 20% final tax"
+            ],
+            [
+              "CIMB GSave at 2.30%",
+              "920 pesos net, on the bank's own worked example"
+            ],
+            [
+              "GoTyme GoalSave at 3.0%",
+              "1,500 pesos nominal, 1,200 pesos net"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where the emergency fund actually goes",
+        "paragraphs": [
+          "Putting the board and the verdict together, a practical placement for the typical reader:"
+        ],
+        "bullets": null,
+        "numbered": [
+          "If you carry card or app loan debt: emergency fund of 3 to 6 months' expenses in BanKo TODO Savings at 5 percent if your balance clears the 5,000 peso floor, Salmon Save at 4 percent if you want no floor and no conditions at all. Everything above the fund goes to the debt, highest rate first.",
+          "If you are debt free: the same liquid tier, then a CD style ladder in short time deposits only when you genuinely will not touch the money, since GoTyme pays 3 percent with zero lock in and the big bank boards only beat that in year 7 brackets that want 100,000 pesos.",
+          "MP2 last in the queue for long horizon money, never as the emergency fund.",
+          "Skip the conditional bonus chase unless you already use the app daily anyway. A 15 percent headline that requires a month of QR payments is a promo, and a 3 percent base is the product."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "How to verify a bank's published rate yourself",
+        "paragraphs": [
+          "The five minute check, the same one this guide ran:"
+        ],
+        "bullets": null,
+        "numbered": [
+          "Find the product disclosure sheet or the terms and conditions annex, not the homepage banner. Banks publish rates in PDS PDFs and T&C annexes with effective dates. That is where Maya keeps its tier table and CIMB keeps its base rate.",
+          "Check the effective date on the sheet. CIMB's own example shows why: their base rate moved on June 1, 2026 and their marketing page had not caught up.",
+          "Note the compounding basis. Savings interest in the Philippines is typically computed on average daily balance over a 360 day year, so a 30 day month earns 30/360 of the annual rate.",
+          "Subtract the tax. Interest on bank deposits carries a 20 percent final withholding tax. MP2 is the exception, tax free by law.",
+          "Read the dormancy and validity clauses. Maya pays nothing on accounts dormant 2 years; CIMB's basic GSave expires after 12 months; BanKo pays nothing under its daily balance floor.",
+          "Treat every up to and as much as as a ceiling, not a rate. The base rate is what your money earns on an ordinary month."
+        ],
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which Philippine bank pays the highest interest rate right now?",
+        "a": "For an unconditional, published, PDIC insured savings rate, BanKo's TODO Savings at 5 percent per annum on the 5,000 to 1,000,000 peso band, verified on their own page December 2026. Salmon Save pays 4 percent with no conditions and no floor. Higher published numbers exist, Maya's up to 15 percent and MP2's 7.12 percent, but the first is a capped bonus rate requiring monthly activity and the second is a 5 year lock."
+      },
+      {
+        "q": "Is Maya's 15 percent interest real?",
+        "a": "It is real and it is conditional. The base rate on Maya Savings is 3 percent per annum on your total balance. The bonus rate that reaches 15 percent applies only to the portion of your balance up to 100,000 pesos, and only in months where you complete qualifying everyday activity like card payments, load, bills and QR transactions. One quiet month drops you off the top boost. Their own site credits interest daily and reserves the right to change rates with public notice."
+      },
+      {
+        "q": "Why do different pages show different GSave rates?",
+        "a": "Because CIMB cut the rate on June 1, 2026 and not every page followed. Their product disclosure sheet, the June 2026 edition, states 2.30 percent per annum, and GCash's help center confirms the 2.60 to 2.30 update. The GSave marketing page was still showing 2.6 percent when we read it for this guide. When a banner and a disclosure sheet disagree, trust the disclosure sheet."
+      },
+      {
+        "q": "Do I pay tax on savings interest in the Philippines?",
+        "a": "Yes. Interest on bank deposits and deposit substitutes carries a 20 percent final withholding tax, which banks deduct before crediting you. CIMB's own worked example shows the mechanics: 95.83 pesos nominal interest on a 50,000 peso average daily balance for a month becomes 76.66 pesos net. Pag-IBIG MP2 dividends are the notable exception, tax free by law, which is part of why its 7.12 percent outranks nominal rates near 9 percent on a net basis."
+      },
+      {
+        "q": "Should I save at 5 percent or pay my credit card first?",
+        "a": "Pay the card first, with one exception. A card charging 3 percent a month costs 42.58 percent per year effectively; the best published savings rate in the country is 5 percent before tax, about 4 percent net. On the same 50,000 pesos, that is 18,000 pesos a year in finance charges against 2,000 pesos in net interest, a 16,000 peso gap. Keep a 3 to 6 month emergency fund at BanKo or Salmon, then direct everything else at the card, highest rate first. The exception: never cut the emergency fund to zero to prepay, because the next surprise billed to the card costs more than the interest you saved."
+      },
+      {
+        "q": "Is BanKo's 5 percent rate safe?",
+        "a": "BanKo is BPI Direct BanKo, Inc., a savings bank owned by BPI, regulated by the Bangko Sentral ng Pilipinas, with deposits insured by the PDIC up to 1 million pesos per depositor, the same coverage a digital bank carries. The risks are structural rather than solvency: the 5,000 peso daily balance floor below which nothing earns, the drop to 0.0625 percent above 1,000,000 pesos, Filipino citizens only, and a fee schedule at cash agents, 2 pesos per 100 pesos withdrawn, that matters if you deposit and withdraw in cash often."
+      }
+    ],
+    "ctaLead": "See whether saving at 5 percent or killing your card wins, free",
+    "ctaSub": "The rates only matter inside your own numbers. Line your card, app loans and savings up in the same plan, get the payoff order that saves the most interest and the exact date you are debt free. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];
