@@ -175,6 +175,7 @@ const groupMeta: {
       "bpi-personal-loan-interest-rate",
       "home-credit-interest-rate",
       "sss-loan-condonation",
+      "credit-card-interest-rate-philippines",
     ],
   },
   {

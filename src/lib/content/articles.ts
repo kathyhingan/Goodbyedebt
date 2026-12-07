@@ -7813,4 +7813,226 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See whether saving at 5 percent or killing your card wins, free",
     "ctaSub": "The rates only matter inside your own numbers. Line your card, app loans and savings up in the same plan, get the payoff order that saves the most interest and the exact date you are debt free. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "credit-card-interest-rate-philippines",
+    "title": "Credit Card Interest Rates Philippines 2026: Bank by Bank Compared",
+    "description": "Every big Philippine bank charges 3 percent a month on an unpaid credit card balance, 42.58 percent a year compounded. Each bank's published rate, what the minimum payment really costs on 50,000, and when a balance transfer beats revolving.",
+    "kicker": "The published rates, and what the minimum really costs",
+    "tldr": "Every big Philippine bank prices unpaid credit card balances at 3 percent a month, which compounds to 42.58 percent a year, and the BSP kept that ceiling in November 2026 while raising installment and cash advance fees. Here is each bank's published rate, what the minimum payment really costs, and when a balance transfer beats revolving.",
+    "sections": [
+      {
+        "heading": "How credit card interest actually works in the Philippines",
+        "paragraphs": [
+          "Philippine credit cards do not quote one annual rate. They quote a monthly finance charge, and they only start charging it when you do one of four things: pay less than the total amount due, leave a balance from a previous statement, miss the payment date, or take a cash advance. Pay the full statement balance on time and the interest on retail purchases is zero. Every bank document quoted in this guide says the same thing in its own words.",
+          "The mechanics differ in ways that change your bill. BDO and PNB accrue the charge by the day: the balance times the monthly rate, divided by 30, times the number of days it stays unpaid. BPI multiplies the monthly nominal rate by the average daily balance and publishes a separate effective rate per month. Metrobank computes the finance charge on the unpaid balance from the cut-off date and keeps charging it until the balance and the interest are paid. RCBC Bankard computes on the daily outstanding balance, including any fixed monthly installment amounts, from the transaction date. The common thread: the longer a balance survives, the more of it is interest.",
+          "Two more numbers matter as much as the headline rate. The minimum amount due is a fraction of the statement balance, from 3 percent at BDO to 5 percent on some RCBC cards, with peso floors like the PHP 850 at BDO or the PHP 1,000 at Metrobank. And the late payment charge, from PHP 850 at BDO to PHP 1,500 at EastWest, lands on the next statement when the minimum itself is missed."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What every big bank publishes right now",
+        "paragraphs": [
+          "The table below carries each bank's own published monthly rate, read at the bank's own pages or fee documents on December 7, 2026. The last column compounds the published monthly rate for twelve months, so the rows compare on one basis.",
+          "Three honest footnotes belong next to that table. BPI prices one card line at 2.5 percent monthly instead of 3, and twelve of those compound to 34.49 percent. UnionBank's own fee table says 3.00 percent while its terms and conditions text says 3.5 percent per month, 42 percent per annum; both figures are published by the same bank and the piece carries both rather than picking one. RCBC Bankard's general fees page shows a 2.00 percent monthly row while its peso card pages, including the Flex Gold Visa read here, show 3.50 percent; the card page is the one that governs a cardholder's bill, and the conflict is flagged rather than resolved.",
+          "Security Bank is the one big issuer left out. Its card pages render through scripts this guide could not read on publish day, its last fee table verified here was dated August 29, 2024, and an aggregator now quotes a different annual figure for one of its cards. Rather than print a rate the bank has not published in a readable document, the row is omitted. If you bank there, read the rate printed on your own statement of account."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Bank",
+            "Published monthly rate",
+            "Compounded for 12 months",
+            "Where the bank publishes it"
+          ],
+          "rows": [
+            [
+              "BDO",
+              "3.00% retail and cash advance",
+              "42.58%",
+              "Credit Cards Table of Fees, CORE, revised September 2026"
+            ],
+            [
+              "BPI",
+              "3% nominal on the average daily balance (2.73% effective per month)",
+              "42.58%",
+              "BPI Credit Card Rates and Fees page"
+            ],
+            [
+              "Metrobank",
+              "3% Monthly Interest Rate or 36% Annually, retail and cash advance",
+              "42.58%",
+              "Credit card rates and fees page, update as of October 23, 2026"
+            ],
+            [
+              "UnionBank",
+              "3.00% Retail Monthly Effective Interest Rate",
+              "42.58%",
+              "Table of Fees, as of July 2025"
+            ],
+            [
+              "EastWest",
+              "3% per month or 36% effective rate annually",
+              "42.58%",
+              "Credit Card Fees and Charges page"
+            ],
+            [
+              "RCBC Bankard",
+              "3.50% monthly, 3.55% monthly effective (Flex Gold Visa)",
+              "51.11%",
+              "Flex Gold Visa fees and charges"
+            ],
+            [
+              "PNB",
+              "3% per month or 36% per annum finance charge rate",
+              "42.58%",
+              "Finance Charge Computation sheet and the June 2026 credit card terms"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The BSP cap just moved around the edges",
+        "paragraphs": [
+          "The Bangko Sentral ng Pilipinas signed Circular No. 1242 on November 10, 2026, after Monetary Board Resolution No. 1029 dated October 28, 2026. It keeps the ceiling on credit card interest or finance charges at 36 percent a year, the same 3 percent monthly cap in force since 2023. What it changes:",
+          "Banks are already posting their dates. EastWest's card pages state the PHP 300 cash advance fee is effective December 10, 2026. Metrobank's rates page posts a late payment fee change effective February 1, 2027. The interest cap itself did not move, which is why every row in the table above still reads 3 percent.",
+          "The installment change has a peso price. Convert 30,000 into a 12 month installment and the add on charges rise from 3,600 at the old 1 percent to 5,400 at the new 1.5 percent, an extra 150 a month. Zero percent installment promotions still exist, but anything with an add on rate just got more expensive to carry."
+        ],
+        "bullets": [
+          "Installment loans on a credit card may now carry a monthly add on rate of up to 1.5 percent, up from 1 percent since November 2020.",
+          "The cash advance processing fee may now reach PHP 300 per transaction, up from PHP 200.",
+          "The circular takes effect fifteen calendar days after publication in the Official Gazette or a newspaper of general circulation, and the new ceilings cover only new transactions from the effective date."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What the minimum payment really costs on a 50,000 balance",
+        "paragraphs": [
+          "The minimum amount due is designed to keep the account current, not to retire the balance. Run the arithmetic on a 50,000 balance at 3 percent a month, paying the higher of 3.5 percent of the balance or the PHP 1,000 floor each month, with no new spending and no fees:",
+          "Thirteen years and about 143,000 in interest on a 50,000 debt. The first payment alone, 1,750, sends 1,500 straight to interest and only 250 to principal. The same 50,000 paid at a fixed 2,500 a month clears in 31 months for about 27,497 in interest. The difference between those two payment plans is roughly 115,500, which is what the minimum due trap actually costs on this one balance."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Milestone",
+            "Balance left",
+            "Interest paid so far"
+          ],
+          "rows": [
+            [
+              "Start",
+              "50,000",
+              "0"
+            ],
+            [
+              "After 1 year",
+              "46,488",
+              "17,413"
+            ],
+            [
+              "After 3 years",
+              "40,188",
+              "48,656"
+            ],
+            [
+              "After 5 years",
+              "34,741",
+              "75,664"
+            ],
+            [
+              "After 10 years",
+              "22,322",
+              "127,877"
+            ],
+            [
+              "Paid off",
+              "month 158",
+              "143,030"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Revolving versus a balance transfer or a personal loan",
+        "paragraphs": [
+          "Banks sell balance transfers as the escape hatch from card interest, and their own published numbers show why. PNB's balance transfer sheet prices a 1 percent monthly add on and publishes the effective cost itself: 21.45718 percent a year on the 12 month term, with a PHP 250 processing fee and a PHP 10,000 minimum. Their worked sample moves 10,000 over 12 months at 933.33 a month, 11,200 all in, 1,200 in charges. Revolving that same 10,000 on a card at 3 percent burns 300 a month, 3,600 a year, on a balance that never shrinks if you only service the interest.",
+          "The math holds across the series. BPI's regular personal loan publishes an annual contract rate up to 31.76 percent, above the balance transfer and below the card. BPI's own installment service fee moved to PHP 700 for a balance transfer effective September 17, 2026, and UnionBank charges PHP 900 for its EasyTransfer, so the transfer fee is now a real line item to weigh. The rule that falls out: a balance transfer wins when the term is short enough that you actually clear the balance inside it, and loses when the transferred balance revives into fresh spending.",
+          "One caution from the same documents: a balance transfer is a loan with default clauses, not a rate cut. PNB's terms say two consecutive missed minimums make the whole outstanding balance immediately due. The cheaper rate is conditional on the payment discipline the transfer was meant to buy you."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where a card balance sits in your payoff order",
+        "paragraphs": [
+          "Ranked by cost, the card's 42.58 percent effective annual rate sits in the middle of the Philippine debt ladder, not on top. Above it sit the loan app balances: Tala discloses a maximum APR of 141.76 percent, and Home Credit's cash loan range runs to 8.99 percent a month, which outruns the card by a wide margin. Below it sit the bank personal loans at 21.46 to 31.76 percent effective, and below those the zero percent installments you are already amortizing.",
+          "That ordering is the avalanche method applied to real published rates: minimums on everything first, then every spare peso on the most expensive balance, which for many households is a loan app, then the card, then the personal loans. Paying the card before a 141.76 percent loan app balance feels productive and costs money. The companion guide on which debt to pay first walks the full ranking with your own numbers.",
+          "The savings side of the trade matters too. The highest published savings rate in the current series, 5.00 percent at BanKo, earns about 2,500 a year on a 50,000 deposit. The card burns 1,500 a month on the same 50,000. Keeping an emergency fund while the card revolves at 42.58 percent is paying 37.58 points a year for peace of mind; once the minimums are covered, the card is the better place for the money."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The banks' own worked examples, reproduced",
+        "paragraphs": [
+          "Both banks that publish worked samples compute exactly under the day count formulas stated above, which is the check that the rates in this guide behave the way the banks say they do.",
+          "BDO's sample starts with a 10,000 cash advance on the second day of a 31 day month: 10,200 including the fee, times 3 percent divided by 30, times 31 days, is 316.20. Month two stacks a retail 10,000 on top and the interest lines recompute to 241.87 plus 42.58 for 284.45. Four months of paying 2,000 a month cost 316.20, 284.45, 566.82 and 386.41, a total of 1,553.88 in interest on a balance that started at 10,000.",
+          "PNB's sheet prices a 10,000 balance at 3 percent a month or 36 percent a year, computed as 10 pesos a day: 21 days at the full balance costs 210.00, then 9 days on the 9,500 that remains after a 500 payment costs 85.50, for a total finance charge of 295.50 on one statement. Reproduced to the centavo."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What to do this December",
+        "paragraphs": [],
+        "bullets": null,
+        "numbered": [
+          "Pay the total amount due, not the minimum, whenever the cash exists. The interest on retail purchases is zero only when the statement is cleared.",
+          "If the balance is already revolving, fix a payment that beats the interest. On a 50,000 balance the interest alone is 1,500 a month, so anything under that amount makes the debt grow again next cycle.",
+          "Read the finance charge line on your own statement of account. It prints the rate your card actually carries, which is the number that outranks any guide, this one included.",
+          "Before you convert anything to an installment after the BSP change, price the add on: at 1.5 percent a month the charges on a 12 month plan are half again what they were under the old ceiling.",
+          "Skip the cash advance unless it is truly an emergency. The fee rises to PHP 300 at banks posting the December 10 date, and the 3 percent monthly interest starts from the day of availment, not from the statement.",
+          "If the balance will take years at minimums, price a balance transfer at your own bank's published effective rate and commit to the term. The published 21.46 percent on a 12 month transfer beats 42.58 percent revolving only if the term holds."
+        ],
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do all Philippine banks charge the same credit card interest rate?",
+        "a": "Almost. The banks verified for this guide all price the standard peso card at 3 percent a month, which is the BSP ceiling, but the effective rates differ because the computation bases differ: average daily balance at BPI, daily accrual at BDO and PNB, and card specific pricing at RCBC Bankard, whose Flex Gold Visa publishes 3.50 percent. One UnionBank document says 3.5 percent. Your own statement is the controlling copy."
+      },
+      {
+        "q": "Is 3 percent a month on a credit card legal?",
+        "a": "Yes. BSP Circular No. 1165 set the ceiling at 36 percent a year, 3 percent a month, in 2023, and the November 2026 Circular No. 1242 kept it while raising the installment add on and cash advance fee ceilings. Banks cannot charge more than the cap, and most charge exactly the cap."
+      },
+      {
+        "q": "Will I be charged interest if I pay the full statement balance?",
+        "a": "On retail purchases, no, as long as the full amount due lands by the payment date and no balance survives from the previous statement. A cash advance is the exception at every bank in the table: interest starts from the day of availment even if you pay the next statement in full."
+      },
+      {
+        "q": "Does paying the minimum amount due stop the interest?",
+        "a": "No. The minimum keeps the account out of late payment territory and nothing more. On a 50,000 balance the first minimum payment of 1,750 sends 1,500 to interest and 250 to principal, and at that pace the balance needs 158 months and about 143,000 in interest to die."
+      },
+      {
+        "q": "Is a balance transfer cheaper than revolving?",
+        "a": "On the published numbers, yes, by a wide margin, when you clear the term. PNB's own sheet prices the 12 month transfer at 21.46 percent effective a year against the card's 42.58 percent, and its sample turns 10,000 into 1,200 of charges over 12 months against 3,600 revolving. The catch is behavioral: the transferred balance must actually shrink, and the transfer fees, PHP 250 to PHP 900 across the banks read, belong in the comparison."
+      },
+      {
+        "q": "Which do I pay first, my credit card or my loan app?",
+        "a": "The most expensive rate wins, and the expensive end of the loan app ladder beats the card. Tala's disclosed maximum APR of 141.76 percent and Home Credit's top monthly rate of 8.99 percent both outrank 42.58 percent a year. Minimums on everything, then the loan app balance, then the card, then the cheaper bank loans."
+      }
+    ],
+    "ctaLead": "Put your card in a payoff order that beats the minimum due",
+    "ctaSub": "The statement rate only matters inside your own numbers. Line your card up against your loan apps and loans, get the order that saves the most interest and the exact date you are debt free. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];
