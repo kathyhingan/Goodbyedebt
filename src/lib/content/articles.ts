@@ -8035,4 +8035,196 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "Put your card in a payoff order that beats the minimum due",
     "ctaSub": "The statement rate only matters inside your own numbers. Line your card up against your loan apps and loans, get the order that saves the most interest and the exact date you are debt free. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "gcash-loan-application",
+    "title": "GCash Loan Application 2026: Requirements and How to Apply",
+    "description": "GCash loans are pre-qualified offers, not forms. The published requirements per product, the age bands that differ between GGives and GCredit, the ten step GLoan flow, and the overdue rule that blocks the next offer.",
+    "kicker": "Requirements, steps, and the offer screen",
+    "tldr": "GCash does not take loan applications the way a bank does. GLoan, GGives, and GCredit are pre-qualified offers, so the real application is a Fully Verified account, a verified email, and every GCash loan paid on time, then accepting the offer in the app and confirming the disclosure.",
+    "sections": [
+      {
+        "heading": "The three GCash loans, and the one road where you can actually apply",
+        "paragraphs": [
+          "GCash sells the idea of borrowing inside the wallet, but its own help center splits the Borrow tab into two different worlds. GLoan, GGives, and GCredit are pre-qualified offers for select users: you cannot fill out a form and ask for them, you can only check whether the offer is on your screen. Loan Finder, a fourth entry under Borrow, is the opposite: an open application form that forwards your details to partner banks and credit card issuers, where GCash only submits and the partner bank decides. A GCash loan application therefore means one of two things, and mixing them up is the first mistake most guides make.",
+          "This guide covers the three GCash loans: the published requirements, the exact application steps, and what happens after you confirm. The companion cost guide prices all three products in the same units; here we stay on the application ground."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "",
+            "GLoan",
+            "GGives",
+            "GCredit",
+            "Loan Finder"
+          ],
+          "rows": [
+            [
+              "How it starts",
+              "A pre-qualified offer appears, or it does not",
+              "A pre-qualified offer appears, or it does not",
+              "A pre-qualified offer appears, or it does not",
+              "You apply, any time"
+            ],
+            [
+              "Published age band",
+              "At least 21 years old",
+              "21 to 65 years old",
+              "21 to 64 years old",
+              "18 to 70 years old"
+            ],
+            [
+              "Who decides",
+              "GCash's system, weekly",
+              "GCash's system, weekly",
+              "GCash's system, weekly",
+              "The partner bank"
+            ],
+            [
+              "What you get",
+              "Cash in your wallet, 500 to 300,000 pesos, 1 to 24 months",
+              "GCash pays the merchant, 1,000 to 125,000 pesos, 2 to 24 months",
+              "A revolving line up to 50,000 pesos",
+              "A credit card or bank loan from the partner"
+            ],
+            [
+              "Activation steps after approval",
+              "10 taps to the money",
+              "3 taps to activate",
+              "4 taps to activate",
+              "The partner bank's own process"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The requirements every GCash loan shares",
+        "paragraphs": [
+          "Three of the four products share one eligibility floor, published in each product's own help center page. Before any GCash loan offer can exist, your account needs:",
+          "Verification is also a clock, not just a checkbox. The help center states that Bangko Sentral ng Pilipinas rules require you to verify within 12 months of creating the account. An unverified account keeps only basic services, and one left with a balance after suspension is charged a 30 peso monthly maintenance fee until the balance reaches zero or 10 years pass. An unverified wallet is not a paused wallet; it is an expiring one.",
+          "One shared fact sits outside eligibility but bites at payout: the loan money lands in your GCash wallet, so the wallet limits still govern it. Per the limits page updated effective October 1, 2026, a Fully Verified adult wallet holds up to 1,000,000 pesos at any time, with monthly incoming and outgoing caps of 1,000,000 and a daily outgoing cap of 500,000. A Basic wallet holds 10,000. For a first-time GLoan of a few thousand pesos these caps never bind, but they explain why a payout can fail to process on an account in poor standing even after an offer is accepted."
+        ],
+        "bullets": [
+          "A Fully Verified GCash account. Not the Basic tier. Full verification takes one valid government ID: you tap Profile, then Verify Now, scan the ID, take a selfie scan, and submit. GCash sends the result by SMS after about 3 days. The accepted IDs list is specific: a National ID in card, paper, or digital form, a Passport, an HDMF Pag-Ibig Loyalty Plus card, a Driver's License or BLTO license, a Postal ID, a PRC ID, a UMID, or an SSS ID. The ID must be the physical card, unexpired and undamaged; scanned or photocopied IDs are rejected, with the National ID the only exception.",
+          "Filipino citizenship and a Philippine mobile number. The GLoan page adds a note that matters to overseas users: GCash Overseas accounts on international numbers cannot access GLoan, GGives, or GCredit at all. These products live on Philippine-registered numbers only.",
+          "A verified GCash email address. Separate from account verification, and a step people skip because the wallet works without it.",
+          "An actively used account. Every product page lists active use as an eligibility condition, and the official advice names the activities: Pay Bills, Buy Load, Cash In, Send Money, GInsure, and GInvest."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "GLoan requirements: five published gates and one offer screen",
+        "paragraphs": [
+          "The GLoan help page lists five basic requirements: a Fully Verified account, Filipino citizenship, one valid government ID, age at least 21, and a verified GCash email address. That list is the easy part. The hard part is the sentence above it: GLoan is a pre-qualified loan for select users only, and GCash states plainly that a high GScore, long GCash use, or a previous loan does not guarantee eligibility.",
+          "The mechanics, as published:"
+        ],
+        "bullets": [
+          "The Borrow tab is the application. Tap Borrow, then GLoan. An eligible user sees a loan offer. An ineligible user sees a Welcome to GLoan screen with instructions to keep using GCash services.",
+          "Eligibility is rechecked weekly. GCash checks every week and sends an SMS when you qualify. There is no form to submit in the meantime.",
+          "There is no manual unlock. The help center's own FAQ says the offers are made by the system and cannot be unlocked manually, and that support cannot speed up the eligibility process. Anyone selling a GLoan unlock is selling nothing.",
+          "One active number per user. GLoan works on only one active GCash number. If you hold a loan on one number, you must pay it in full before applying on another.",
+          "Overdue balances close the door. All your GCash loan accounts, GLoan, GGives, GCredit, and Borrow Load, must be paid on time. Any overdue balance on any of them prevents you from applying for another GLoan. This is the published rule most applications trip on, because Borrow Load, the smallest of the four, is the easiest to forget.",
+          "A face scan can gate the application. For security, GLoan may require a face scan before you can continue. Five failed attempts lock you out for 24 hours."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "How to apply for GLoan, step by step",
+        "paragraphs": [
+          "Once the offer is on your screen, the application is ten taps, published as ten steps:",
+          "Two of those steps deserve a slow read. Step 8 is the disclosure statement, the document that shows your actual rate, your processing fee, and your total repayment, and also the place the help center points to for answering who the lender is: GLoan partners with third party financial institutions, your loan may sit with Fuse Financing Inc. or be transferred to a partner institution, and the disclosure statement names which. The terms do not change in a transfer, but the lender on your records does. Step 9 is the amount you will receive, which is smaller than the amount you borrowed, because the 3 to 5 percent processing fee is deducted from your proceeds. The difference between those two numbers is the real price of the loan, and the cost guide works that math in full.",
+          "After confirmation, the money arrives in your wallet within 24 hours, with confirmation by SMS and email. The disbursement notice email carries your payment schedule as a file, password protected, and the Loan Account ID you will need for every payment method later."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Tap Get Started.",
+          "Enter your loan amount, inside the range your offer specifies, in increments of 500 pesos.",
+          "Select an installment plan.",
+          "Select a loan purpose.",
+          "Tap Get this Loan.",
+          "Complete your personal information, tap Next.",
+          "Review your application, tap Submit.",
+          "Agree to the Disclosure Statement and the Terms and Conditions, tap Continue.",
+          "Check the amount you will receive, tap Continue.",
+          "Enter the 6-digit code sent to your number."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "GGives and GCredit: activation, not application",
+        "paragraphs": [
+          "GGives and GCredit follow the same pre-qualified pattern with their own published bands, and the bands are not the same.",
+          "Put the two side by side and the published age bands differ by one year at the top: GGives runs to 65, GCredit stops at 64. That is not a typo in one of the pages; it is how the two products are published, and it is exactly the kind of detail generic listicles flatten into a single 21 to 65 band. If you are 64 and your GCredit dashboard is empty while a friend your age still sees GGives offers, the published bands, not luck, are the reason."
+        ],
+        "bullets": [
+          "GGives: eligible if you are 21 to 65 years old, a Filipino citizen, a Fully Verified user, actively using GCash, with a valid government ID and a verified email. Activation is three steps: Borrow, then GGives, then Activate Now, review and complete your details, enter the 6-digit code. You can hold up to 5 active GGives loans at once if eligible, and fully paying one does not guarantee the next; every new loan passes another eligibility check.",
+          "GCredit: eligible if you are 21 to 64 years old, with the same citizenship, verification, activity, ID, and email conditions. Activation is four steps: confirm your email, check or update your details, review, submit."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "GScore: the score behind the offer, and its published limits",
+        "paragraphs": [
+          "GScore is GCash's activity score: it reflects how actively you use the wallet, computed from keeping funds in the wallet, paying bills, and using GSave, GInvest, and GInsure. It is unique to your mobile number, it cannot be transferred, and the system updates it every week. You can see it under Profile, then GScore.",
+          "What GScore does not do is equally published. The help center states that a high GScore does not guarantee eligibility or a higher credit limit, that no score or number assures unlocking a loan product, and that each product has its own specific policies. The official answer to the most common complaint, a high GScore with no offer, is that GLoan checks how you use GCash, your payment history, and other confidential factors together, so a high score alone is not automatic approval. The mirror complaint, an offer that disappeared, gets the same answer: eligibility changes with regular reviews of your profile and activity.",
+          "The published ways to help your score are ordinary: verify your account, cash in regularly and keep a healthy balance, use GCash for payments and bills, invest or open GSave, buy insurance on GInsure, and pay every GCredit, GGives, and GLoan due on time. No step is a switch. The offer remains a weekly system decision, and the limit on your screen cannot be requested upward; the help center says plainly that credit limits cannot be manually adjusted."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "After you accept: money in, dues out",
+        "paragraphs": [
+          "What arrives depends on the product. GLoan pays 500 to 300,000 pesos over 1 to 24 months, with a small Sakto variant of 100 to 500 pesos due about 21 days after disbursement. GGives pays partner merchants 1,000 to 125,000 pesos over 2 to 24 months. GCredit is a revolving line up to 50,000 pesos. The rate you were shown in step 8 applies, and the monthly rate is charged on the schedule in your disclosure statement; the published ranges and the flat charge trap behind them are the cost guide's subject.",
+          "Repayment has three published channels. The GLoan dashboard is instant: tap Pay Now, review the dues breakdown, enter the amount, pay. Pay Bills under the Fuse Financing, Inc. biller posts within 3 business days. Offline payment partners take the rest: BPI and Metrobank by Loan Account ID, BDO and Bayad Center by your GCash registered mobile number, all posting within 3 business days. If you pay through a slow channel, the wall between the payment and the posting is where late fees start, so the dashboard is the channel to use near a due date.",
+          "Then the debt angle, which is the part no GCash page will tell you: the new monthly due does not live alone. A GLoan installment joins whatever else you are paying, card minimums, Tala, BillEase, Home Credit, and the order you pay them in changes the total interest you will burn. If the reason for the application is to clear other debt, the payoff order matters more than the rate you were offered, and it is worth running the numbers before you accept rather than after. One missed due date costs 1 percent of the loan amount immediately, the daily penalty of 0.15 percent applies on terms longer than 3 months, and any overdue balance blocks the next offer across all four loan accounts."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Why you cannot make GCash say yes faster",
+        "paragraphs": [
+          "Every shortcut a user might try is already answered in the published FAQs. You cannot manually unlock GLoan; the system makes the offers. You cannot speed up eligibility; support cannot either. You cannot request a higher limit; the system sets it. You cannot rely on past eligibility; offers change with regular reviews. You cannot split yourself across numbers; GLoan binds to one active number, and a loan on one must be fully paid before another number can apply. What remains is the published loop: keep the account Fully Verified, keep the email verified, use the wallet ordinarily, pay every GCash loan account on time, and wait for the weekly check. The SMS, when it comes, is the application being approved."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you apply for a GLoan without an offer?",
+        "a": "No. GLoan is pre-qualified for select users only, and the help center is explicit that offers are made by the system and cannot be unlocked manually. The Borrow tab is the application: if it shows an offer, you can proceed through the ten steps; if it shows the Welcome to GLoan screen, the only published path is keeping the account active, fully verified, and free of overdue balances while the weekly check runs."
+      },
+      {
+        "q": "What are the requirements for a GCash loan?",
+        "a": "The shared floor is a Fully Verified account, Filipino citizenship, one valid government ID, a verified GCash email, active GCash use, and a Philippine mobile number. The published age bands differ by product: GLoan needs at least 21 years, GGives runs 21 to 65, GCredit runs 21 to 64, and Loan Finder, the road to partner bank loans, runs 18 to 70. No payslip, bank statement, collateral, or co-maker appears in any published requirement."
+      },
+      {
+        "q": "What GScore do you need for a GCash loan?",
+        "a": "GCash publishes no threshold. The help center states that no score or number assures unlocking a loan product and that a high GScore does not guarantee eligibility or a higher limit, because the evaluation also weighs how you use GCash, your payment history, and other confidential factors. The score updates weekly and is visible under Profile, then GScore, and paying every GCash loan due on time is one of its published inputs."
+      },
+      {
+        "q": "How long does a GCash loan application take?",
+        "a": "Verification itself takes about 3 days for the SMS result after you submit your ID and selfie. Once an offer exists, the accept to cash path is fast: the ten steps end with a 6-digit code, and the money reaches your wallet within 24 hours with SMS and email confirmation. A failed face scan pauses everything for 24 hours after five attempts, and payments through Pay Bills or offline partners post within 3 business days."
+      },
+      {
+        "q": "How do you pay a GLoan?",
+        "a": "Three ways, per the help center: instantly from the GLoan dashboard, through Pay Bills under the Fuse Financing, Inc. biller within 3 business days, or at offline partners, where BPI and Metrobank take your Loan Account ID and BDO and Bayad Center take your GCash registered mobile number. Your Loan Account ID and payment schedule live in the disbursement notice email, which arrives password protected the day the loan pays out."
+      },
+      {
+        "q": "Why did my GCash loan offer disappear?",
+        "a": "Eligibility changes with regular reviews of your profile and activity, so past approval is not a standing entitlement. The published blockers are concrete: any overdue balance on GLoan, GGives, GCredit, or Borrow Load prevents a new GLoan, offers follow the weekly check, and a loan on one number must be fully paid before that number's offer stream continues normally."
+      }
+    ],
+    "ctaLead": "Fit the new due into a payoff order that still works",
+    "ctaSub": "A fresh GLoan due joins your card, Tala, and BillEase payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];

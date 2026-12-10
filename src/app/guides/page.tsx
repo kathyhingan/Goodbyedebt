@@ -176,6 +176,7 @@ const groupMeta: {
       "home-credit-interest-rate",
       "sss-loan-condonation",
       "credit-card-interest-rate-philippines",
+      "gcash-loan-application",
     ],
   },
   {
