@@ -8227,4 +8227,236 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "Fit the new due into a payoff order that still works",
     "ctaSub": "A fresh GLoan due joins your card, Tala, and BillEase payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "home-credit-loan-application",
+    "title": "How to Apply for a Home Credit Loan: Requirements and Steps",
+    "description": "Who can apply (Filipino citizens 18 to 68, first timers start with installments), the primary and secondary ID lists with the address plus date of birth rule, the store and app flows, the cash loan offer gate, the 7 day claim rule, and where the new installment belongs in your payoff plan.",
+    "kicker": "The ID list, the steps, and the gates",
+    "tldr": "Filipino citizens 18 to 68 years old with one valid ID and a source of income can apply. First timers start with product installments, in the app or at a partner store, with approval in as fast as 1 minute and a down payment from 0 to 10 percent. Cash loans, HCQWARTA, and the card unlock for existing customers who pay on time.",
+    "sections": [
+      {
+        "heading": "What a Home Credit loan actually is",
+        "paragraphs": [
+          "Home Credit Philippines, formally HC Consumer Finance Philippines, Inc., is a consumer finance company that has operated in the country since 2013. It is registered with the Securities and Exchange Commission under registration number CS201301354, holds Certificate of Authority Number 1071 issued April 7, 2017, and states on its own pages that it is regulated by both the SEC and the Bangko Sentral ng Pilipinas. The company reports more than 13 million customers.",
+          "It sells four products, and the difference between them decides where you can apply:",
+          "That gate is the single most misunderstood part of the Home Credit application process. Search results and listicles describe the requirements as one list. In reality the installment route has open requirements you can walk in with today, and every money product behind it is invitation only until you have paid an installment plan on time. Home Credit's own requirements page says it directly: shopping in installments and paying on time helps you qualify in the future for Cash Loan, Home Credit Card, HCQWARTA, and more."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Product loan, which most people know as Home Credit installments. You buy an item such as a phone, appliance, or laptop, pay a down payment, and settle the balance monthly. It is the only Home Credit product open to first time applicants.",
+          "Cash Loan, a money loan of 3,000 to 150,000 pesos paid out to your bank account or as cash pickup. It is offered to existing customers with a good payment record.",
+          "HCQWARTA, a virtual credit line inside the app that pays for load, bills, and scan to pay purchases, then refills each time you settle the due date.",
+          "Home Credit Card, a Visa EMV Classic credit card accepted at over 400 partner stores, offered by invitation the same way."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "The requirements, per product",
+        "paragraphs": [
+          "Home Credit publishes different requirements per product, and the age band is the same across all of them: Filipino citizens from 18 to 68 years old. Here is the published picture, verified on the company's own pages:",
+          "For the product loan, the four published requirements are:",
+          "Two details in that list get lost in most secondhand writeups. First, no credit history is needed: the company's own FAQ says you can apply without one as long as your requirements are complete, and every application remains subject to approval. Second, existing customers do not wait for an old loan to die: customers with ongoing installments are qualified to re-apply, and those with ending loans can re-apply as well.",
+          "For the Cash Loan, the requirements shrink to two because the gate has already been paid: you must be an existing Home Credit customer in good standing, and you still need the same age band and one valid ID. The company's guide updated November 5, 2026 adds that availing other Home Credit products and paying on time raises your chances of getting a cash loan offer."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Filipino citizenship and age. You must be a Filipino citizen from 18 to 68 years old.",
+          "One primary ID. It must contain your current address, and the Help Center adds the second half: it must also show your date of birth. If the primary ID is missing either one, a second document bearing the missing information is required.",
+          "A source of income. Employment, business, pension, and remittances all count. The FAQ confirms self employed applicants, students with income, and retirees qualify on the same basis.",
+          "A down payment. The Help Center puts the minimum at 0 to 10 percent of the item price, depending on the item and the offer, and you may pay above the minimum for lighter monthly installments."
+        ],
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Product",
+            "Who can apply",
+            "Amount or limit",
+            "Terms",
+            "Where you apply"
+          ],
+          "rows": [
+            [
+              "Product loan (installments)",
+              "First timers and existing customers, 18 to 68",
+              "Up to 80,000 pesos on the item price",
+              "6 to 24 months",
+              "18,000+ partner stores or the app"
+            ],
+            [
+              "Cash Loan",
+              "Existing customers with good standing",
+              "3,000 to 150,000 pesos",
+              "6 to 48 months",
+              "App, partner store, or the hotline"
+            ],
+            [
+              "HCQWARTA",
+              "Existing customers",
+              "A virtual credit line for load, bills, and QRPh",
+              "Reusable each due date",
+              "Bundled with a product loan offer or at a store"
+            ],
+            [
+              "Home Credit Card",
+              "First timers via the product loan route or existing customers",
+              "Visa EMV Classic credit line",
+              "Revolving",
+              "Offer arrives by SMS, call, or email"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The valid IDs Home Credit accepts",
+        "paragraphs": [
+          "Home Credit publishes two ID tiers, and picking the wrong tier is the most common reason an application stalls. The lists below come from the company's own pages, verified live:"
+        ],
+        "bullets": [
+          "Postal ID, the old version",
+          "NBI Clearance",
+          "Barangay Certificate",
+          "Phone bill",
+          "Water bill",
+          "Electricity bill",
+          "Mobile, internet, or cable bill"
+        ],
+        "numbered": null,
+        "subheadings": [
+          {
+            "text": "Primary IDs, one of these is required:",
+            "paragraphs": []
+          },
+          {
+            "text": "Secondary IDs, used only when needed:",
+            "paragraphs": [
+              "The catch sits on the PRC ID. Home Credit treats it as a primary ID, but because it carries no address, the company requires a secondary ID showing your address if the PRC ID is your primary. A passport raises the same problem in practice: it proves identity but not a Philippine address, so bring a utility bill in your name with it.",
+              "The Help Center rule is the one to plan around: your primary ID must indicate both your address and your date of birth. If it shows neither or only one, a second document covering the missing field is required at presentation. Check your ID before you queue, not at the counter."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for Home Credit installments, step by step",
+        "paragraphs": [
+          "There are two working routes, and both end at the same place: a signed contract, a down payment, and the item in your hands."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Download the Home Credit app, register, and check your eligibility. If you are eligible, an offer card appears on the home screen; the company's flow starts by tapping that banner. No offer card means you are not eligible for pre-approval yet.",
+          "Complete the pre-approval form in the app. The company's guide says a sales agent will contact you for the remaining steps on applications started online.",
+          "Bring the same valid ID you used in the app to your chosen partner store. The associate processes the final application against your pre-approval, and approval on the store flow stays subject to the same checks."
+        ],
+        "subheadings": [
+          {
+            "text": "The store route, the standard flow:",
+            "paragraphs": []
+          },
+          {
+            "text": "The app pre-approval route:",
+            "paragraphs": [
+              "Whichever route you take, three money facts apply before you sign. The up front cost is the down payment, from 0 to 10 percent of the price at minimum, plus a processing fee of 3 percent of the financed amount, published by the company's own application guide. The term runs 6 to 24 months on the product loan. And the interest is not always zero: select items carry 0 percent installment offers, and the rest are priced per item, per down payment, and per term. The installment calculator on the company's site prices a sample in seconds, but the final down payment and monthly depend on your eligibility, which is exactly what the app offer shows.",
+              "One more thing worth knowing before you fall in love with a flagship phone: the installment ceiling is 80,000 pesos per the product page, so items above that line are outside the published range regardless of your eligibility."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for the Home Credit Cash Loan",
+        "paragraphs": [
+          "The Cash Loan is the money loan, and the application is gated differently: you cannot apply cold. First, the offer.",
+          "Offers arrive through four channels: a call, an SMS, a push notification, or an offer card in the app. If none of them has arrived, you do not have a cash loan offer, and applying harder does not create one. The published path is to build the record first: start with a product loan, pay every installment on time, and check the app regularly.",
+          "Once the offer exists, the application runs through one of three published channels:",
+          "The published numbers on the cash loan page: amounts from 3,000 to 150,000 pesos, a monthly interest rate starting at 2.32 percent with the actual rate varying by amount, term, and customer, payment plans from 6 to 48 months per the company's updated November 5, 2026 guide, and approval in as fast as 1 minute with the money disbursed right after. Nine in ten applications are completed digitally per the same page.",
+          "Disbursement runs two ways: a bank transfer to your enrolled account, or cash pickup at partner disbursement outlets. The claim rules matter: bring one valid ID with a valid address and your reference number, and claim within seven days, because the contract is cancelled if the cash is not claimed within that window.",
+          "If your application is rejected, the company's own FAQ sets the reapply rule: you can try again only once you receive another offer. That is not a punishment, it is the same gate working in reverse, and the record you build between offers is what changes the next one."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Download and log in to the Home Credit app, then follow the offer.",
+          "Visit a partner store.",
+          "Call the hotline printed in the SMS, email, or push notification."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Applying online, and what the agent call does",
+        "paragraphs": [
+          "The online route is real, but it is a pre-approval plus assisted completion, not a fully self serve checkout. The company's own guide for online applicants lists three things that happen when you apply online: you download the My Home Credit app, you prepare two valid IDs containing your current address with at least one primary and one secondary, and a sales agent contacts you to finish the application.",
+          "That two ID line is stricter than the store minimum of one. Read them together and the pattern is consistent: the store route leans on the associate checking your primary ID in person, while the online route front loads more proof because nobody is face to face. If you apply online, carry a secondary document such as a utility bill even when your primary ID looks complete.",
+          "The website also runs a contact form on the product loan page where you leave your details and an agent assists you, which is the same assisted completion in another door. None of the published flows disburse money on a website form alone; the money products move only after the app or store flow confirms eligibility."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What happens after you are approved",
+        "paragraphs": [
+          "Home Credit publishes four ways to pay the monthly installment, and the first one removes the due date problem entirely:",
+          "Then the consequence side, which almost no secondhand guide states plainly because it comes from the terms rather than the marketing: the company's disclosure page states that if payments are overdue, your device may be temporarily locked, while keeping emergency contacts, customer support, and payment apps reachable, and payments can be made directly from the lock screen. The lock targets financed devices specifically, which is why a phone bought on installments is the riskiest item to fall behind on.",
+          "Home Credit also sells HC Protect add-ons at application time: borrower protection with installment waivers during hospitalization, device protection for accidental damage, appliance protection, loan extra care with payment holidays and due date changes, and home protection at 1,188 pesos a year covering up to 50,000 pesos against typhoon, fire, earthquake, and burglary. These are optional, priced add-ons, not requirements, and each one trades a small monthly add for a specific failure mode."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Auto debit arrangement. Your monthly installment is deducted from your enrolled bank account automatically.",
+          "In the app. Pay the cash loan or installment bill inside the Home Credit app.",
+          "On the website. Mastercard or Visa debit cards, or bank accounts with the payment partners.",
+          "Over the counter. Payment partner stores nationwide, offline."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Rejected or no offer yet: what actually moves approval",
+        "paragraphs": [
+          "Home Credit's own materials give three honest levers, and none of them is a trick:",
+          "And if there is no offer in the app, that is information, not a dead end. The company's own flow states that no loan offer on the home screen means you are not eligible yet, and the published fix is the same in every version: complete a product loan, pay on time, and wait for the offer channels to fire."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Complete the requirements exactly. The primary ID with address and date of birth, the income source, and the down payment. Applications with incomplete requirements are the controllable failure.",
+          "Be accurate. The company's guide warns that fake IDs, someone else's identity, or inaccurate income details lead to automatic disapproval or permanent blocking from future loans. That permanent word is the reason to never stretch an income declaration.",
+          "Build the record. The product loan is the entry door precisely because it is available without a credit history. Pay it on time and the other products open: the requirements page names the sequence, installments first, then Cash Loan, Home Credit Card, HCQWARTA, and more."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Where the new installment belongs in your payoff plan",
+        "paragraphs": [
+          "A Home Credit installment looks small on a receipt and behaves like any other debt on a balance sheet: a fixed monthly payment with a rate attached. The company's published range for installments runs 1.49 to 8.99 percent a month, and the average effective rate behind their own worked example is 3.89 percent a month, which our Home Credit interest rate guide verifies against the company's disclosure. Against a credit card at 3 percent monthly, that places many Home Credit plans above the card line, which is exactly the comparison most applicants never run before signing.",
+          "So run it. Add the installment you are about to take, or the one you already carry, next to your card, Tala, and every other debt, and get the payoff order that saves the most interest plus the exact month the last balance clears. The loan payment table in our Home Credit loan calculator guide shows the per term math, and the payoff planner turns the whole set into one ordered plan. Free on up to two debts, no bank linking, nothing to pay before you see the numbers."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I apply for a Home Credit loan with no credit history?",
+        "a": "Yes. The company's own FAQ says you can apply for installments without a credit history as long as your requirements are complete, and every application remains subject to approval. The product loan is the only product open to first time applicants."
+      },
+      {
+        "q": "What are the Home Credit requirements for installments?",
+        "a": "Filipino citizenship at 18 to 68 years old, one primary ID showing your current address and date of birth, a source of income from employment, business, pension, or remittances, and a down payment from 0 to 10 percent of the item price at minimum."
+      },
+      {
+        "q": "Why do I have no cash loan offer in the Home Credit app?",
+        "a": "The Cash Loan is offered to existing customers with a good payment record. Offers arrive by call, SMS, push notification, or in the app, and no offer means you are not eligible yet. The published path to one is a product loan paid on time."
+      },
+      {
+        "q": "How long does Home Credit approval take?",
+        "a": "The product loan banner reads approval in as fast as 1 minute, and the company's guide for online applicants says less than 5 minutes after completing the application process. The cash loan page states approval in as fast as 1 minute with disbursement right after."
+      },
+      {
+        "q": "What happens if I miss a Home Credit payment?",
+        "a": "The disclosure page states that a device financed through Home Credit may be temporarily locked when payments are overdue, with emergency contacts, support, and payment apps still reachable. Payments can be made from the lock screen, in the app, on the website, over the counter, or by auto debit."
+      },
+      {
+        "q": "How much is the Home Credit down payment?",
+        "a": "The Help Center puts the minimum at 0 to 10 percent of the item price, depending on the item and the available offer, and you may pay above the minimum for lighter monthly installments. The final down payment depends on your eligibility, which the app offer shows before you commit."
+      }
+    ],
+    "ctaLead": "Fit the new installment into a payoff order that still works",
+    "ctaSub": "A fresh Home Credit installment joins your card, Tala, and BillEase payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];
