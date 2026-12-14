@@ -8459,4 +8459,224 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "Fit the new installment into a payoff order that still works",
     "ctaSub": "A fresh Home Credit installment joins your card, Tala, and BillEase payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "pagibig-mpl-application",
+    "title": "Pag-IBIG MPL Application: Fill Up Form HQP-SLF-065 Step by Step",
+    "description": "The current MPL form (HQP-SLF-065, V11 10/2026) field by field: the 12 monthly savings gate, the 90 percent TAV entitlement, the 1.4583 percent monthly rate, the Certificate of Net Pay, and the Virtual Pag-IBIG upload set.",
+    "kicker": "The current form, the real numbers, the two filing routes",
+    "tldr": "The Pag-IBIG salary loan is officially the Multi-Purpose Loan, filed on form HQP-SLF-065 (V11, 10/2026). Fill it in capital letters, print it back to back, attach proof of income, and submit at a branch or through Virtual Pag-IBIG. The current form requires 12 monthly savings, not 24.",
+    "sections": [
+      {
+        "heading": "The form people call the salary loan form is the MPL form",
+        "paragraphs": [
+          "Pag-IBIG Fund has no product called a salary loan. What employed members actually file is the Multi-Purpose Loan, or MPL, and the paper it travels on is the Multi-Purpose Loan Application Form, document code HQP-SLF-065. The version in force today carries the version line V11, 10/2026 in its corner. Members searching for the salary loan form land on the right document: the MPL is the short-term cash loan for employed, self-employed, and OFW members, and for salaried borrowers it is repaid through salary deduction, which is why the old name refuses to die.",
+          "You can get the form two ways, and the form's own instructions say so: pick up the Multi-Purpose Loan Application Form at any Pag-IBIG Fund branch, or download it from the Pag-IBIG website. The downloadable file is a two page PDF meant to be printed on one sheet. Branches may hand you an older printout if their stock is stale, so it is worth pulling the file yourself and checking the version line before you fill anything in."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The three print rules the form opens with",
+        "paragraphs": [
+          "The instructions block at the top of the form sets three rules, and applications get bounced for ignoring them:",
+          "The top of the form also carries two small checkboxes that are easy to miss: one for a name extension such as Jr. or II, and one for the maiden middle name of married women, plus a no middle name checkbox. Tick whichever applies before you write anything else."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Accomplish the form in one copy only, printed back to back on a single sheet of paper. Two separate sheets is the most common printing mistake.",
+          "Type or print all entries in block or capital letters.",
+          "Every data field is mandatory. Where a field genuinely does not apply to you, write N/A rather than leaving it blank."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Who can file under the current form",
+        "paragraphs": [
+          "The guidelines printed on the back of the current form list four gates. All four must hold at the moment you apply.",
+          "First, savings: at least twelve monthly membership savings. The form adds two riders. If you withdrew your savings through membership maturity or optional withdrawal, you must have accumulated twelve new monthly savings, or the equivalent, counted from the cut-off date of that withdrawal. And if you have fewer than twelve monthly savings, you can still qualify when your total accumulated savings is at least equal to twelve months of savings at the rate that applies to you. This is the single most stale fact in the MLS search results: guides still quoting the older form versions demand twenty four monthly contributions. The current form says twelve.",
+          "Second, status: you must be an active Pag-IBIG Fund member at the time of loan application. The form states it exactly that way. Independent guides that track the program read this as at least one contribution within the last six months before applying, and twelve months for OFWs, which matches how Pag-IBIG's own FAQ pages have described activity in the past. Treat the six month reading as the standard interpretation, not as text printed on the form.",
+          "Third, standing: if you have an existing MPL, Calamity Loan, or HELPs, none of those accounts may be in default as of the date of application.",
+          "Fourth, income: you must have sufficient proof of income. The form does not name the documents; the accepted list depends on how you earn, covered below."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "How much you can borrow and what it really costs",
+        "paragraphs": [
+          "The approved amount is the lowest of three numbers, and knowing all three before you write the desired amount down is what keeps expectations realistic.",
+          "The first is your desired loan amount, which the form lets you set as the maximum loan amount or a specific figure.",
+          "The second is your loan entitlement: ninety percent of your Total Accumulated Value, or TAV. If you carry an existing MPL, Calamity Loan, or HELPs, the loanable amount drops to the difference between that ninety percent ceiling and the outstanding balance of the existing loans. The form also caps all short-term loan programs in aggregate at ninety percent of TAV.",
+          "The third is capacity to pay: the loan can never push your net take home pay below the minimum required by the General Appropriations Act or your company policy, whichever applies. For salaried employees this is enforced by the employer, who signs an agreement on the front of the form to deduct the amortization and, if the deduction would breach the take home pay floor, to authorize Pag-IBIG to compute a lower loanable amount.",
+          "The interest line is the one most guides get wrong. The current form states the rate as 1.4583 percent per month, on a diminishing balance method, with interest charged during the grace period, amortized over your chosen term. Twelve of those monthly rates add up to about 17.5 percent a year on paper, but compounding makes the effective annual cost about 19 percent. The term options are one, two, or three years, with a two month grace period on every term. If you leave the term checkboxes blank, the form's own rule kicks in: the default term is two years.",
+          "The monthly payments that the rate produces are fixed, and they are worth seeing before you file:",
+          "The 45,000 row is what a member with a 50,000 peso TAV can borrow at the ninety percent ceiling with no existing short-term loans. Take that 45,000 over two years and the total interest is 8,657.27 pesos on top of the principal; over three years it is 13,161.02. Take 100,000 over two years and the interest is 19,238.37, over three years 29,246.72. The one year term is the cheapest of the three in total interest, and the two month grace period does not change the monthly amount, it only pushes the first payment out."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan amount",
+            "1 year (12 months)",
+            "2 years (24 months)",
+            "3 years (36 months)"
+          ],
+          "rows": [
+            [
+              "10,000 pesos",
+              "914.42 monthly",
+              "496.83 monthly",
+              "359.02 monthly"
+            ],
+            [
+              "45,000 pesos",
+              "4,114.89 monthly",
+              "2,235.72 monthly",
+              "1,615.58 monthly"
+            ],
+            [
+              "100,000 pesos",
+              "9,144.20 monthly",
+              "4,968.27 monthly",
+              "3,590.19 monthly"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The front page, field by field",
+        "paragraphs": [
+          "The front page is one dense block, and every field on it is mandatory or gets an N/A. Work it in this order so nothing gets skipped.",
+          "The identity block: last name, first name, name extension, middle name, the maiden middle name checkbox for married women, date and place of birth, your complete mother's maiden name, sex, marital status, citizenship, and email address. The application number and your Pag-IBIG MID number sit at the top; the branch fills the application number, you supply the MID number.",
+          "The address block: permanent home address with unit or house number, street, subdivision, barangay, municipality or city, province, and ZIP code, plus cell phone and home telephone numbers. The present home address has a same as permanent checkbox. Then your TIN and your SSS or GSIS number.",
+          "The employment block: employer or business name and address, your employee ID number, date of employment, nature of work, and business telephone number. There is a separate table for previous employment, with employer name, address, and from and to dates, and the form tells you to use another sheet if the list does not fit.",
+          "The loan choices: the loan term checkboxes for one, two, or three years; the desired loan amount as maximum or a specific figure; and the loan purpose. The purpose checkboxes split into housing related, which is only minor home improvement or renovation, and non housing related: livelihood or additional capital for a small business, tuition or educational expenses, payment of utility or credit card bills, purchase of appliance and furniture or electronic gadgets, vacation or travel, special events, car repair, and health and wellness, plus an others line. Note what is on that list: paying credit card bills is an approved purpose, which makes the MPL a genuine consolidation candidate for expensive revolving debt. The source of fund checkboxes are employment or salary, business income, freelance or contract of service, or others.",
+          "The signature block: you sign, and beside the signature you write your payroll account or disbursement card, with the name of the bank or branch and the account or card number. The authorization text next to it says that if the loan is approved, Pag-IBIG may credit the proceeds through that payroll account or disbursement card.",
+          "The employer agreement box: your employer agrees to collect the monthly membership savings and the loan amortization from your salary and remit both to Pag-IBIG Fund before the 15th of each month for the life of the loan. This is the box that makes the MPL work like a salary loan for employed members, and it is also why your employer certifies the application."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The back page: the Certificate of Net Pay",
+        "paragraphs": [
+          "The reverse side carries the guidelines and the Certificate of Net Pay. The certificate is filled out by your employer, or by the authorized signatory, specifically in the absence of other proof of income for an employed member. It records the month, basic salary, allowances, deductions, and the resulting net monthly income, with an issued date and a certification under pain of perjury that the figures are true and correct.",
+          "For employed members the practical alternative is the published checklist route: one accomplished MPLAF, one photocopy of a valid ID accepted by Pag-IBIG, and proof of income, where the certificate on the back of the form or a photocopy of your latest one month payslip authenticated by the company's authorized signatory does the job. Self-employed members and OFWs need the income documents that match how they earn, such as income tax returns with business registration papers for the self-employed, or an employment contract or certificate of employment for OFWs. Bring the disbursement card or payroll account photocopy as well when the proceeds are meant to land in a card account."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where to file: branch, employer, or Virtual Pag-IBIG",
+        "paragraphs": [
+          "The form's own instructions describe the branch route: accomplish one copy, then submit it with the required documents to any Pag-IBIG Fund branch, personally or through your employer. Processing starts only when the requirements are complete, so a missing certificate or ID photocopy is what turns a two week file into a month long one. Ask for the acknowledgment receipt at the counter and keep it until the loan is credited.",
+          "The online route runs through Virtual Pag-IBIG's short-term loan application, and its five screens are worth walking through before you start so you have everything ready.",
+          "The page's own application guide is strict about the uploaded form: it must show the required information, your signature, your employer's signature if you are employed, and two witnesses. That last detail is easy to miss, and an unsigned or unwitnessed upload is the online equivalent of an incomplete file at the counter.",
+          "After you submit, the page issues a reference number. Keep it: it is how you check the application status. Pag-IBIG sends an SMS update once the loan is approved and the proceeds have been credited to your card.",
+          "There is a third route for employees whose employers are enrolled in Virtual Pag-IBIG for Employers: the application is completed and certified online, and the employer's certification replaces the paper chase. Pag-IBIG's FAQ page describes this channel for members holding the Loyalty Card Plus, and it is worth one question to HR before you print anything: if the company is enrolled, the whole application may stay digital."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Identity verification: your Pag-IBIG MID number, last name, first name, middle name, name extension, and birthdate. The page validates the MID number against its records.",
+          "Choose your loan: select Multi-Purpose Loan as the loan type, pick your loan term, and enter your Philippine mobile number and email address.",
+          "One time PIN: enter the OTP sent to your registered mobile number.",
+          "Card details: choose your card type, which today means a Pag-IBIG Loyalty Card Plus from Asia United Bank or UnionBank, or a LandBank cash card, and enter the card number. This is the account the proceeds will be credited to.",
+          "Supporting documents: upload a photo or scan of the loan application form front side and reverse side, one valid ID with photo, and a selfie while showing the front of that valid ID. Files can be jpg, jpeg, png, bmp, or pdf, and each one has a 3 MB maximum."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "After submission: payments, penalties, default, and renewal",
+        "paragraphs": [
+          "The repayment rules live in the same guidelines block, and they are the terms you are agreeing to when you sign.",
+          "Payments are equal monthly amounts that cover principal and interest over the term, made through salary deduction whenever feasible. Self-employed members, OFWs, and other individual payors pay over the counter or through other approved channels. Payments are due on or before the 15th of each month, starting on the third month from the disbursement voucher or check date, which is how the two month grace period shows up in practice. If the 15th falls on a non-working day, the payment moves to the first working day after it. You may pay the loan off in full before maturity, and any amount paid above the required amortization is applied to the succeeding amortizations rather than parked.",
+          "The form even fixes the order of application when money is short: penalties first, then interest, then principal. If salary deduction becomes impossible, through suspension from work, a leave of absence without pay, or a take home pay that has fallen below the floor, you must pay the Fund directly.",
+          "Penalties are cheap to describe and expensive to ignore: one twentieth of one percent of any unpaid amount, charged for every day of delay. On a 5,000 peso installment that is 2.50 pesos a day, 75 pesos for a month of lateness. There is a second penalty rate for employer non-remittance, one tenth of one percent per day, and the form says the borrower is charged that higher rate only when the delay was the employer's fault.",
+          "Default is defined without the need for demand: willful misrepresentation in any loan document, failure to pay any three consecutive monthly amortizations, failure to pay any three consecutive monthly savings, or violation of Fund policies. The effect is that the whole outstanding balance becomes due and demandable, and Pag-IBIG can offset it against your TAV without asking.",
+          "Renewal has its own clock: you may renew the MPL after paying the equivalent of four monthly amortizations, and never earlier than the sixth month after the disbursement date of the current loan, provided you still meet the eligibility gates. If you fully pay early, you can apply for a new loan anytime. Members with more than one employer get exactly one outstanding MPL and must choose which employer deducts it."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Old form advice versus the current form",
+        "paragraphs": [
+          "A large share of the pages still ranking for this form describe a different document. The differences are not cosmetic; they change who qualifies and how much they can borrow.",
+          "The fix is mechanical. Download the form fresh from the Pag-IBIG website rather than reusing a saved PDF, look at the version line in the corner, and read the guidelines block on the back before you fill in the term and amount boxes. If the paper in your hands does not say twelve monthly savings and ninety percent of TAV, it is the wrong paper, and a branch can decline it for being outdated."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "What the form says",
+            "Current form, V11 (10/2026)",
+            "What stale guides still quote"
+          ],
+          "rows": [
+            [
+              "Monthly savings to qualify",
+              "12 monthly savings, or total savings equal to 12 months at your rate",
+              "24 monthly contributions"
+            ],
+            [
+              "Loan entitlement",
+              "90 percent of TAV, less outstanding short-term loans",
+              "80 percent of TAV"
+            ],
+            [
+              "Term options",
+              "1, 2, or 3 years",
+              "2 or 3 years only"
+            ],
+            [
+              "Default term if unchecked",
+              "2 years",
+              "3 years"
+            ],
+            [
+              "Interest as printed",
+              "1.4583 percent a month, diminishing balance",
+              "10.5 percent a year, 17.5 percent framing"
+            ],
+            [
+              "Version line to check",
+              "HQP-SLF-065 (V11, 10/2026)",
+              "V06 or V08 printouts"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the Pag-IBIG salary loan still available?",
+        "a": "Not under that name. The product employed members used to call the salary loan is the Multi-Purpose Loan, filed on form HQP-SLF-065. The search results that say salary loan are describing this same loan: it is short-term, uncollateralized, and for salaried members it is collected through salary deduction. File the MPL and you have filed the salary loan."
+      },
+      {
+        "q": "Can I apply for a Pag-IBIG MPL fully online?",
+        "a": "Yes, through the Virtual Pag-IBIG short-term loan application, as long as you hold a Pag-IBIG Loyalty Card Plus or a partner cash card for the proceeds, and you can produce the accomplished form, one valid ID, and a selfie with that ID in digital form. If your employer is enrolled in Virtual Pag-IBIG for Employers, the application and the employer certification both happen online without printed papers."
+      },
+      {
+        "q": "What interest rate does the Pag-IBIG MPL really charge?",
+        "a": "The current form states 1.4583 percent per month on a diminishing balance, with interest during the grace period. That monthly rate sums to about 17.5 percent a year nominally, and compounds to about 19 percent effective. The older published framing of 10.5 percent a year belonged to previous form versions, and pages that still quote it are describing an outdated document."
+      },
+      {
+        "q": "How much can I borrow if my TAV is 50,000 pesos?",
+        "a": "The entitlement is ninety percent of TAV, so 45,000 pesos before deductions, reduced by any outstanding MPL, Calamity Loan, or HELPs balances, and then limited again by your capacity to pay. Borrowing the full 45,000 over two years costs 2,235.72 pesos a month and 8,657.27 pesos in total interest, over three years 1,615.58 a month and 13,161.02 in interest."
+      },
+      {
+        "q": "What happens if I miss a Pag-IBIG MPL payment?",
+        "a": "A penalty of one twentieth of one percent of the unpaid amount accrues per day of delay, about 2.50 pesos a day on a 5,000 peso installment. Three consecutive missed amortizations, or three consecutive missed monthly savings, put the loan in default without demand, and the full balance becomes due and demandable, with Pag-IBIG able to offset it against your TAV. If a month goes wrong, pay before the third miss and call the Fund about the arrears."
+      }
+    ],
+    "ctaLead": "See what this amortization does to your payoff plan",
+    "ctaSub": "A Pag-IBIG MPL installment joins your card, loan app, and BNPL payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];

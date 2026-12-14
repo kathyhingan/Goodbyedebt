@@ -178,6 +178,7 @@ const groupMeta: {
       "credit-card-interest-rate-philippines",
       "gcash-loan-application",
       "home-credit-loan-application",
+      "pagibig-mpl-application",
     ],
   },
   {
