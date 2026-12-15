@@ -179,6 +179,7 @@ const groupMeta: {
       "gcash-loan-application",
       "home-credit-loan-application",
       "pagibig-mpl-application",
+      "sss-salary-loan-application",
     ],
   },
   {

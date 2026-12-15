@@ -8679,4 +8679,240 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See what this amortization does to your payoff plan",
     "ctaSub": "A Pag-IBIG MPL installment joins your card, loan app, and BNPL payments. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "sss-salary-loan-application",
+    "title": "SSS Salary Loan Requirements and How to Apply in 2026",
+    "description": "The current SSS salary loan requirements under Circular 2025-004: 36 or 72 posted contributions, the DAEM disbursement account, online only filing in My.SSS, and the real cost at 8 and 10 percent worked out.",
+    "kicker": "Requirements, the DAEM account, and the online application",
+    "tldr": "An SSS salary loan requires 36 posted monthly contributions with 6 inside the last 12 months for a one-month loan, 72 for two months, plus age under 65, no past due loans, and an active My.SSS disbursement account. Filing is online only through My.SSS or the MySSS app, and an initial loan costs 8 percent a year on the diminishing balance.",
+    "sections": [
+      {
+        "heading": "What the current rules are and where they live",
+        "paragraphs": [
+          "The Guidelines of the SSS Salary Loan Program were issued as Circular No. 2025-004 under Social Security Commission Resolution No. 179-s.2025 (3 April 2025) and Resolution No. 301-s.2025 (4 June 2025). The circular took effect on 16 June 2025. The full text sits on the official Salary Loan page of the SSS website, and the circular PDF itself is downloadable from the same domain.",
+          "The repealing clause matters for anyone holding an old guide: Circular 2022-015 (the addendum on short term member loans), Circular 2019-014 (real time loan processing), and every salary loan circular back to 1998, including the old 6 to 8 percent tiered rates and the co-maker rule, are all repealed. If a requirements page cites Circular 2022-015 or quotes one interest rate for every borrower, it predates the current program."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The contribution requirement: 36 or 72, with 6 inside the last year",
+        "paragraphs": [
+          "The heart of the SSS loan eligibility checklist is the contribution count, and it doubled at both levels under the new circular:",
+          "Both counts are counted for employed members, kasambahay or household employees, self-employed members, voluntary members including the non-working spouse, and land-based OFWs. Self-employed, voluntary, non-working spouse and land-based OFW members carry one extra gate: at least 6 posted monthly contributions under their current coverage or membership type before the month of application.",
+          "For employed members there is a requirement nobody checks until it fails: the employer must be updated in the payment of contributions and loan remittances. The circular defines updated as all required monthly reports of contributions and loan amortizations for the last two months before the filing month submitted and paid. A behind employer can freeze an otherwise perfect application, which is why the first move before applying is confirming your posted contributions inside My.SSS, not counting years in your head."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan size",
+            "Posted contributions needed",
+            "Recent activity gate"
+          ],
+          "rows": [
+            [
+              "One-month loan",
+              "36 posted monthly contributions",
+              "6 of them within the last 12 months before the filing month"
+            ],
+            [
+              "Two-month loan",
+              "72 posted monthly contributions",
+              "6 of them within the last 12 months before the filing month"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The rest of the eligibility checklist",
+        "paragraphs": [
+          "Beyond contributions, a member-borrower must clear six conditions at the moment of application:",
+          "One condition worth internalizing before you apply: cancellation of the salary loan is not allowed. Once granted, your exit is paying the outstanding balance, penalty and interest, in full. There is no return window, so apply for an amount your payroll can carry."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Legal age and under 65 years old.",
+          "No final benefit granted, such as permanent total disability or retirement, unless it was already cancelled before applying through re-employment, resumption of self-employment, or recovery from total disability.",
+          "No past due Salary Loan, Salary Loan Early Renewal Program (SLERP), Educational Assistance Loan Program (EALP), or other short term or long term member loans as the SSS determines. A past due salary loan blocks everything until it is settled, restructured, or condoned.",
+          "No disqualification due to fraud committed against the SSS.",
+          "Updated contact information in the SSS database, changeable inside My.SSS or through a Member Data Change Request Form (SS Form E-4) at a branch.",
+          "An active disbursement account enrolled through the Disbursement Account Enrollment Module (DAEM) in the My.SSS portal."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "The DAEM account: the real document requirement",
+        "paragraphs": [
+          "Under the current rules the loan proceeds are released through exactly two channels: an active UMID ATM card, or an active single account in a PESONet participating bank enrolled through DAEM. That enrollment is the closest thing the modern process has to a document requirement, and the 2026 SSS Citizens Charter spells out what it takes:",
+          "There is no fee for enrollment, and the servicing branch evaluates the submission before the account goes active. The charter prices each portal step at one to two minutes, but branch evaluation of the account itself is a wait you cannot shortcut, so enroll the disbursement account days before you plan to file the loan.",
+          "One snag is documented in Circular 2022-019: if the portal responds to your loan or claim submission with an on screen message directing you to a branch for proof of account verification, online filing stays blocked until you show up with your SS or UMID card or PhilID, or any two valid IDs, the original proof of account, and a screenshot of that message. The branch verifies the account and the submission path reopens."
+        ],
+        "bullets": null,
+        "numbered": [
+          "A proof of account as an electronic copy: passbook, ATM card, validated deposit slip, bank certificate or statement issued within the current year, transaction receipt, or a screenshot of your online or mobile banking account. The mobile app variant of the same checklist adds a foreign remittance receipt.",
+          "One government issued identification card or document uploaded alongside it, from a long official list that includes the SS ID, UMID card, PhilID, passport, driver's license, postal ID, PRC professional ID, NBI clearance, voter's ID, and others.",
+          "A chest level selfie of you holding the identification card and the uploaded proof of account."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "What you no longer need",
+        "paragraphs": [
+          "Here is the part almost every older guide gets wrong. Under the retired branch filing process, an applicant prepared the Member Loan Application Form, an SSS digitized ID or E-6 acknowledgment stub with two valid IDs, and letters of authority for representatives. That document list does not appear anywhere in the current published rules, because the published filing path is online only: the SSS Salary Loan page states that a member files through a My.SSS account on the SSS website or through the MySSS mobile application, with no branch alternative named.",
+          "The paper form still exists: the downloadable Member Loan Application (edition 12-2016) sits in the SSS website's upload archive, and its own instructions already carry the current 36 contribution text. But the published path is the portal, and whether a branch would still accept a paper filing for any specific case is the branch's call, not the guide's promise. Treat the form as a worksheet for your details at most."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "What stale guides still quote",
+            "What Circular 2025-004 actually says"
+          ],
+          "rows": [
+            [
+              "One interest rate: 10 percent a year",
+              "8 percent a year for an initial loan and for a clean renewal; 10 percent only for a renewal after a penalty condonation within the past five years"
+            ],
+            [
+              "Requirements: Member Loan Application Form, SS digitized ID or E-6, two valid IDs, letters of authority",
+              "No document list for filing; the DAEM enrollment needs a proof of account, one government ID, and a chest level selfie"
+            ],
+            [
+              "Filing at an SSS branch, or online if registered",
+              "Online only through My.SSS or the MySSS mobile app; the published page names no branch path"
+            ],
+            [
+              "Payment deadlines set by the last digit of your SS or employer number",
+              "On or before the last day of the month following the applicable month"
+            ],
+            [
+              "Authority: Circular 2022-015",
+              "Circular 2022-015 is repealed, along with every salary loan circular back to 1998"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How much you can borrow and what reaches your account",
+        "paragraphs": [
+          "The entitlement formula did not change: a one-month loan equals the average of your 12 latest posted Monthly Salary Credits under the Regular SS Program, rounded to the next higher MSC, or the amount you applied for, whichever is lower. A two-month loan is twice that average. Because the Regular SS MSC tops out at 20,000, the practical ceiling is 20,000 for a one-month loan and 40,000 for two months, no matter how high your salary climbs.",
+          "Three deductions come off before disbursement:",
+          "On the circular's own sample, a 20,000 loan at the 8 percent rate nets 19,598.36: the 200 service fee and 201.64 of advance interest never reach your account. Budget against the net figure, not the approved one."
+        ],
+        "bullets": null,
+        "numbered": [
+          "A service fee of 1 percent of the loan amount.",
+          "Pro-rated interest from the date of granting up to the end of the month before the first amortization month. The circular's own sample computes 46 days on a 20,000 loan as 201.64 at 8 percent, or 252.05 at 10 percent.",
+          "The outstanding balance of any previous short term member loans."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "What it costs",
+        "paragraphs": [
+          "The rate now depends on your renewal history:",
+          "The 8 percent applies to an initial loan and to any renewal where you have not availed of a penalty condonation in the past five years. The 10 percent applies to a renewal following a condonation inside that window. Both are computed on the diminishing principal balance over 24 equal monthly amortizations, and the rate is subject to adjustment with notice, so the exact annual effective interest rate for your loan appears in the Disclosure Statement displayed during the application.",
+          "Computed from the 20,000 sample: the first month's 904.55 payment splits into 133.33 interest and 771.21 principal, and the interest share falls every month after. The condonation priced into a renewal costs about 440 more in total interest on a 20,000 loan than the clean 8 percent schedule, a permanent surcharge on your record for five years, which is one more reason the condonation program in our separate guide deserves a careful read before you avail of it.",
+          "Late amortizations bear a penalty of 1 percent per month, computed and charged for every day of delay. If the loan remains unpaid after its term, a 10 percent annual interest and a 1 percent monthly penalty apply until fully paid, and the SSS can deduct the outstanding balance, interest and penalties included, from any benefit due to you or your beneficiaries, including final claims."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Borrowed amount",
+            "At 8 percent, monthly payment",
+            "Total interest",
+            "At 10 percent, monthly payment",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "20,000",
+              "904.55",
+              "1,709.10",
+              "922.90",
+              "2,149.56"
+            ],
+            [
+              "40,000",
+              "1,809.09",
+              "3,418.20",
+              "1,845.80",
+              "4,299.13"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to apply for an SSS salary loan online",
+        "paragraphs": [
+          "The official instruction is one sentence: file the application online through the SSS website by accessing your My.SSS account, or through the MySSS mobile application. Working backward from the published rules and the enrollment mechanics, the preparation sequence is:",
+          "For employed members the application is not finished when you submit: your employer must log in to their own My.SSS account and electronically certify that you are presently employed, that your net take home pay is sufficient to cover the monthly amortization, and that they will collect through payroll deduction and remit to the SSS. The employer also undertakes to deduct the full loan balance from your final compensation if you separate. An employer without a working My.SSS account stalls the application at the certification step, so raise the loan before you file, not after.",
+          "Self-employed, voluntary, non-working spouse and land-based OFW members file the same way and then pay their amortizations themselves using a Payment Reference Number at any SSS branch with tellering or any SSS accredited collecting agent. There is no published release timeline for the proceeds; what is published is the two channel disbursement rule, so the DAEM account status is the honest bottleneck to watch."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Confirm your posted contributions inside My.SSS and your loan eligibility against the 36 or 72 counts above.",
+          "Update your contact information if it has moved, inside My.SSS or with the E-4 form.",
+          "Enroll or confirm your disbursement account in DAEM: proof of account, one government ID, the chest level selfie, then wait out the branch evaluation.",
+          "Open the salary loan application service in the portal or the app, review the loanable amount displayed and your enrolled disbursement account, and submit.",
+          "Review the Loan Disclosure Statement, which carries your exact effective interest rate, amortization schedule and charges, before finalizing.",
+          "Keep the transaction number from the confirmation screen and the notification sent to your registered email."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Paying it back and renewing",
+        "paragraphs": [
+          "The repayment mechanics are unchanged by the circular but worth stating plainly. The loan is payable in 24 equal monthly amortizations, and the first amortization falls on the second month following the month of approval. Each month's payment is due on or before the last day of the following month: an applicable month of March is due by 30 April, April by 31 May, May by 30 June. If that deadline lands on a weekend or holiday, payment moves to the next working day.",
+          "Payments made through any channel are applied in a fixed order: penalty first, then interest, then principal. Overpayments are validated and either applied to the active loan in that order or refunded on request.",
+          "Renewal is allowed after six months from the date of loan approval, provided the existing loan is not past due and the last three monthly amortizations were paid within their due dates before the month of renewal. A fully paid loan can be renewed immediately on the same clean payment condition; if any of the last three amortizations was late, renewal waits three months from the date of full payment. The new loan's net proceeds must come to at least 2,000 pesos, or 100 pesos for kasambahay, after the charges and the old balance are deducted. The same renewal rules apply to loans granted before the circular took effect.",
+          "Default has a hard trigger: the loan is in default when total unpaid principal, interest and penalties exceed six monthly amortizations, or when a balance remains after the loan term. The full balance then becomes due and demandable without demand or notice, and the SSS deducts it from benefits. That is the structural reason a salary loan should never sit in your head as flexible debt."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where the salary loan sits in your payoff plan",
+        "paragraphs": [
+          "Priced at 8 percent a year on a diminishing balance, the salary loan costs an effective 8.30 percent a year once monthly compounding is counted. A Philippine credit card at the 3 percent monthly ceiling costs an effective 42.58 percent. On borrowed money alone, the card is about 5.1 times as expensive. The gap is starker in month one on a 20,000 balance: 600 of card interest against the salary loan's 133.33.",
+          "So the payoff order is not close. Every spare peso belongs on the credit card or any loan app balance first, while the salary loan runs on its fixed payroll deduction and costs almost nothing by comparison. Our guide on owing the SSS, a credit card, and relatives at the same time works the full ordering, and our salary loan cost calculator turns the 8 and 10 percent schedules into exact figures for your own amount.",
+          "Two situations flip the script. If the salary loan itself is already past due, it is the blocking debt: nothing renews, and the condonation program or full settlement comes first. And if you are staring at a renewal decision, remember the condonation surcharge: a renewal priced at 10 percent is still cheaper than every loan app and most cards, but it is about 440 pesos more expensive on a 20,000 loan than a clean renewal, so protect the 8 percent rate by keeping the last three amortizations on time."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many contributions do I need for an SSS salary loan?",
+        "a": "Thirty six posted monthly contributions for a one-month loan and seventy two for a two-month loan, with six of them inside the last twelve months before the month you file. Self-employed, voluntary, non-working spouse and land-based OFW members additionally need six posted contributions under their current membership type."
+      },
+      {
+        "q": "Can I still file the paper SSS loan form at a branch?",
+        "a": "The published filing path is online only, through My.SSS on the SSS website or the MySSS mobile app. The paper Member Loan Application still downloads from the SSS site and its instructions already carry the current contribution counts, but the branch document requirements older guides quote are not part of the published rules, and accepting a paper filing for a specific case is the branch's decision."
+      },
+      {
+        "q": "Why is my SSS salary loan amount lower than expected?",
+        "a": "Three deductions come off before disbursement: the 1 percent service fee, pro-rated interest from the release date to the end of the month before your first amortization, and the outstanding balance of any earlier short term member loans. The entitlement itself is also capped by the 20,000 Monthly Salary Credit under the Regular SS Program."
+      },
+      {
+        "q": "What happens if I pay my SSS salary loan late?",
+        "a": "A late amortization bears a penalty of 1 percent per month, charged for every day of delay. After the loan term passes, 10 percent annual interest plus the 1 percent monthly penalty apply until fully paid, the balance can be deducted from your benefits, and a default of more than six unpaid monthly amortizations makes the full balance due immediately."
+      },
+      {
+        "q": "How soon can I renew my SSS salary loan?",
+        "a": "Six months after the loan approval date, provided the loan is not past due and your last three monthly amortizations were paid on time. A fully paid loan renews immediately if those last three payments were clean; if any was late, renewal opens three months after full payment."
+      }
+    ],
+    "ctaLead": "See where this payment sits in your payoff plan",
+    "ctaSub": "A salary loan amortization lands in your payroll every month, but your card and loan app balances still set the pace. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
 ];
