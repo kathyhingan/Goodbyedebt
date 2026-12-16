@@ -180,6 +180,7 @@ const groupMeta: {
       "home-credit-loan-application",
       "pagibig-mpl-application",
       "sss-salary-loan-application",
+      "pagibig-calamity-loan-application",
     ],
   },
   {

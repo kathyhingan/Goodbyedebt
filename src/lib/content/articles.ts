@@ -2444,7 +2444,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
       {
         "heading": "The real price of each of the three debts",
         "paragraphs": [
-          "Pag-IBIG Multi-Purpose Loan. You borrow against your own savings, up to 90 percent of your Total Accumulated Value, subject to the lowest of three tests: the amount you asked for, your entitlement, and capacity to pay, which means the amortization cannot push your net take-home pay below the floor set by the General Appropriations Act or your company policy. Terms run one, two, or three years. There is a two month grace period before the first payment, but the form is explicit that interest runs during the grace period, so the loan is not free while it waits. Amortization is normally taken straight from your salary through your employer, which is the structural detail that changes how you run the payoff plan below. Miss a payment and the penalty is 1/20 of 1 percent of the unpaid amount for every day of delay, about 1.5 percent a month, higher than the loan's own monthly interest. The Calamity Loan is a separate program on the same savings base, up to 80 percent of Total Accumulated Value, at the lower 5.95 percent rate when a calamity window is open.",
+          "Pag-IBIG Multi-Purpose Loan. You borrow against your own savings, up to 90 percent of your Total Accumulated Value, subject to the lowest of three tests: the amount you asked for, your entitlement, and capacity to pay, which means the amortization cannot push your net take-home pay below the floor set by the General Appropriations Act or your company policy. Terms run one, two, or three years. There is a two month grace period before the first payment, but the form is explicit that interest runs during the grace period, so the loan is not free while it waits. Amortization is normally taken straight from your salary through your employer, which is the structural detail that changes how you run the payoff plan below. Miss a payment and the penalty is 1/20 of 1 percent of the unpaid amount for every day of delay, about 1.5 percent a month, higher than the loan's own monthly interest. The Calamity Loan is a separate program on the same savings base, up to 90 percent of Total Accumulated Value under Circular 470, at the lower 5.95 percent rate when a calamity window is open.",
           "BillEase. A standard cash loan or buy-now-pay-later plan runs 3.49 percent a month on the declining balance, with an EasyPace option up to 24 months at 4.16 percent a month. There is a 0 percent offer at select partner merchants, and it is real, but it is conditional: the balance has to be cleared inside the grace structure, commonly 3 or 6 months, and if it is not, the standard 3.49 percent applies retroactively from the first installment. Read that last clause twice before you count on the 0 percent headline.",
           "Bank personal loan. Commonly 14 to 18 percent a year, charged monthly on the declining balance, so about 1.17 to 1.5 percent a month. It requires a credit check and an application, and banks weigh your existing obligations, so qualification is a live condition, not a formality. The upside of the product is a fixed amortization with a defined end date, which is exactly what a revolving balance never has."
         ],
@@ -2556,7 +2556,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
           "The grace period is not free. Interest runs at 1.4583 percent a month during the two month grace, so the balance is not standing still before the first payment. Budget for the full amortization from the start rather than treating the grace period as money saved.",
           "The late penalty outruns the loan. 1/20 of 1 percent per day of delay is about 1.5 percent a month on the unpaid amount, more than the loan's own monthly rate. Skipping the MPL to fund a higher-rate balance is a losing trade the moment it becomes habitual, because penalties at that rate can put the MPL back at the top of the ranking.",
           "The aggregate cap shapes what you can borrow. MPL and Calamity Loan are separate programs and you can hold both, but combined short-term loans cannot exceed 90 percent of your Total Accumulated Value, and the loanable amount is reduced by any existing MPL, Calamity Loan, or HELPs balance. That matters for planning: if you are already borrowing against savings, the next loan you qualify for may be smaller than the headline suggests.",
-          "The Calamity Loan is the version of this money worth waiting for. Same savings base, 5.95 percent a year when a calamity window is declared for your area, and it can run 24 or 36 months. If you have an MPL at 1.4583 percent a month and your area opens a calamity window, the honest arithmetic says the cheaper program is worth the paperwork."
+          "The Calamity Loan is the version of this money worth waiting for. Same savings base, 5.95 percent a year when a calamity window is declared for your area, and it can run 12, 24, or 36 months. If you have an MPL at 1.4583 percent a month and your area opens a calamity window, the honest arithmetic says the cheaper program is worth the paperwork."
         ],
         "bullets": null,
         "numbered": null,
@@ -3563,7 +3563,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
         "heading": "When the MPL is still the right move",
         "paragraphs": [
           "The exception to \"never prepay the cheap loan\" is when the MPL replaces a debt instead of joining it. The three condition test from the personal loan versus credit card guide applies unchanged:",
-          "One more door worth checking first: if a calamity window is open where you live and you qualify, the Calamity Loan charges 5.95 percent a year, less than half the MPL's effective cost, with up to 80 percent of TAV available. The MPL is the everyday option precisely because it does not need a disaster; when the cheaper sibling is open, use it."
+          "One more door worth checking first: if a calamity window is open where you live and you qualify, the Calamity Loan charges 5.95 percent a year, less than half the MPL's effective cost, with up to 90 percent of TAV available under Circular 470. The MPL is the everyday option precisely because it does not need a disaster; when the cheaper sibling is open, use it."
         ],
         "bullets": [
           "The rate is clearly below what you are replacing. At 1.4583 percent a month against a card at the 3 percent cap, GCredit at 4.15, BillEase at 3.49, or Tala in double digits, the gap is wide. Against a bank personal loan at 14 to 18 percent a year it narrows or flips, and the full comparison in the Pag-IBIG plus BillEase plus bank loan guide does that math line by line.",
@@ -8914,5 +8914,282 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     ],
     "ctaLead": "See where this payment sits in your payoff plan",
     "ctaSub": "A salary loan amortization lands in your payroll every month, but your card and loan app balances still set the pace. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
+  },
+  {
+    "slug": "pagibig-calamity-loan-application",
+    "title": "Pag-IBIG Calamity Loan Application: Form, Requirements, 90-Day Window",
+    "description": "The Pag-IBIG calamity loan under Circular 470: 90 percent of savings at 5.95 percent, 12 monthly savings, the HQP-SLF-066 form field by field, both filing routes, and the live windows with their 90 day deadlines.",
+    "kicker": "The current rules, the form, and the 90 day window",
+    "tldr": "The Pag-IBIG Calamity Loan lends up to 90 percent of your Regular Savings at 5.95 percent a year, but it opens only after your area is declared under a state of calamity, and only for 90 days from that declaration. As of December 16, 2026, Isabela members outside Santiago City can file until February 10, 2027.",
+    "sections": [
+      {
+        "heading": "What the calamity loan is and what opens it",
+        "paragraphs": [
+          "The Pag-IBIG Calamity Loan is a short term loan against your own Regular Savings, the pot built from your monthly membership savings, your employer counterpart, and the dividends credited on both. The Fund calls that pot the Total Accumulated Value, or TAV. It is not free relief money and it is not an advance on your contributions; it is a loan you repay with interest, priced like an emergency instrument precisely because it is meant to follow a disaster.",
+          "Two things make it different from every other loan on this site. First, it only exists inside a window. The program is permanent, but the window is local and temporary: Circular 470, the Enhanced Guidelines on the Pag-IBIG Fund Calamity Loan Program, limits the program to member victims in areas declared under a state of calamity, and it gives you 90 days from the declaration to file. Second, the price is half of anything similar. The circular sets the rate at 5.95 percent a year, with interest during the grace period, amortized over the term you choose.",
+          "The circular itself is the document that matters. The Pag-IBIG Board of Trustees approved the guidelines on March 12, 2025, the Chief Executive Officer signed the circular on April 30, 2025, and it has been in force since mid May 2025. Its repealing clause kills Circular No. 449, the older calamity guidelines that set an 80 percent ceiling and a 24 monthly savings gate. Every page that still quotes those two numbers is describing a dead rule, and there are still a lot of those pages, including some with 2026 dates on them.",
+          "The declaration that opens a window comes from one of two places, in the circular's own words: the Office of the President or the Sangguniang Bayan. In practice that means a national proclamation or a provincial, city, or municipal declaration under the disaster law. The covered causes are enumerated in the circular: typhoon, storm surge, tornado, landslide, earthquake, tsunami, volcanic eruption, and the El Nino and La Nina phenomena, plus man made hazards. Anything else, say a fire or a crop infestation, opens only if the Fund runs its own assessment and the Board approves covering it. El Nino matters here: the live window in December 2026 exists because of a drought declaration, not a typhoon."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Is it still available in December 2026",
+        "paragraphs": [
+          "As of December 16, 2026, there is exactly one live, named window, and it covers one province. Isabela was placed under a state of calamity after El Nino driven drought damaged about P2.88 billion in crops across roughly 125,000 hectares of farmland. The provincial board approved the declaration unanimously on November 12, 2026, and set it to run for one year. Pag-IBIG's Cauayan branch opened calamity loan applications for qualified members across the whole province except Santiago City, with a filing deadline of February 10, 2027, which is the 90th day after the November 12 declaration.",
+          "The branch officials who announced the opening put the current terms on the record: up to 90 percent of total accumulated savings at 5.95 percent a year, an active membership with at least a year of contributions, and a reactivation path for members whose savings stopped, who can requalify by resuming payments. The proceeds land in a Pag-IBIG Loyalty Card Plus.",
+          "Everywhere else, the honest answer is that the loan is closed until your own area is declared. Pangasinan shows how these windows lapse: a province wide declaration on August 31, 2026 opened a new 90 day filing period that ran to the end of November, and it is gone now. The Mindanao earthquake window announced in June 2026 is likewise past its period.",
+          "Because Pag-IBIG does not publish a single master list of open areas, checking four places is the whole skill:",
+          "If nothing is open where you live, the Multi-Purpose Loan is the always-open sibling, and the difference between them is bigger than most people expect. That comparison sits near the end of this guide."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Your provincial, city, or municipal hall, whose sanggunian passes the declaration and publishes the resolution with its date.",
+          "Pag-IBIG's own announcements, which name the event and the areas when a window opens.",
+          "The Philippine Information Agency's regional offices, which carry the branch level notices.",
+          "The Virtual Pag-IBIG application itself, whose calamity loan path asks you to pick from the loan schemes that are open. If your area is not on the list, your window is not open, and the hotline at (02) 8724-4244 can confirm it."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Who qualifies under Circular 470",
+        "paragraphs": [
+          "The circular states six conditions, and the 2025 rewrite changed the two that trip people most:",
+          "One reading note that the fine print resolves: Virtual Pag-IBIG describes the calamity loan as available to members whose area of residence is declared, while the circular also carries the workplace condition. The circular is the governing document, and it is why the workplace variant exists even though the online service page only names residence."
+        ],
+        "bullets": null,
+        "numbered": [
+          "At least 12 monthly membership savings. This is the headline change from the repealed rules, which required 24. The circular adds two riders that keep edge cases inside the program. If you withdrew your savings at membership maturity or through optional withdrawal, you can still apply after re-accumulating 12 monthly savings from the cutoff. And if you have not reached 12 months of savings, you can still qualify when your total accumulated savings are worth at least 12 monthly savings at your rate.",
+          "Active membership at the time of application. For members in the Philippines that means at least one monthly saving inside the last 6 months. For OFW members the recency window is 12 months.",
+          "No default on existing short term loans. If you carry an MPL, a Calamity Loan, or a HELPs balance, none of those accounts may be in default as of the application date. Current balances are fine; defaulted ones block the new application.",
+          "Residence in the declared area. The circular's first location condition is membership residence in the calamity stricken area.",
+          "Or a workplace in the declared area. The circular separately allows members whose place of work is declared under a state of calamity, subject to the approval of the Management. The workplace route is discretionary in a way the residence route is not, so treat it as possible rather than promised.",
+          "Sufficient proof of income. The certificate of net pay printed on the back of the application form, filled out by an employer, is the standard proof for employed members; the self employed use tax and business documents, and OFWs use contracts or certificates from the past 12 months."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "How much you can borrow",
+        "paragraphs": [
+          "The loanable amount is the lowest of three numbers:",
+          "Worked example, with no existing balances: 100,000 pesos of savings supports a 90,000 peso entitlement. A member with the same savings and a 30,000 peso MPL outstanding can borrow 60,000. And the ceiling is shared: in no case can the aggregate of your MPL, HELPs, and Calamity Loan balances exceed 90 percent of your TAV, so a member fully drawn on the MPL side has no calamity room at all until balances come down."
+        ],
+        "bullets": [
+          "Your desired loan amount, the figure you write on the form. The form has a Maximum Loan Amount checkbox that tells Pag-IBIG to compute the largest figure your profile supports.",
+          "Your entitlement: 90 percent of your TAV, minus the outstanding balance of any MPL, Calamity Loan, or HELPs you still owe.",
+          "Your capacity to pay: the amount that keeps your net take home pay above the floor set by the General Appropriations Act or your employer's policy, whichever applies. The application agreement on the form itself authorizes Pag-IBIG to compute a lower loanable amount when the amortization would breach that floor."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What it costs: the rate, the terms, the grace period",
+        "paragraphs": [
+          "The circular prices the loan at 5.95 percent a year with interest during the grace period, amortized in equal monthly payments over the term. On a diminishing balance that nominal rate works out to about 6.11 percent effective per year, which is why this loan undercuts everything else in the market: the SSS salary loan charges 8 percent, the MPL's published equivalence is 10.5 percent a year, and credit cards are capped at 36 percent.",
+          "The term options are one, two, or three years, with a three month grace period before the first payment. Two details inside that rule are worth flagging. If you leave the loan term blank on the form, the default is two years under the current form revision; the older form revision defaulted to three years, and some guides still describe that behavior. And the circular words the first payment as commencing on the fourth month from the date on the disbursement voucher or check, due on or before the 15th of each month, rolling to the next working day when the 15th lands on a non working day. Some Pag-IBIG pages describe the same mechanic as an initial payment due on the third month after release. The circular's wording governs, and your approved schedule prints the actual first due date, so read that line on your documents rather than counting months in your head.",
+          "Here is the plain annuity math at 5.95 percent a year, which is the floor of what the loan can cost:",
+          "Because the circular charges interest during the three month grace period but does not publish how that accrual is folded into the schedule, treat these figures as the no-grace-interest baseline and expect your approved amortization to come out slightly higher. The total interest over the term at this baseline runs 2,926.93 pesos on a 90,000 peso loan over 12 months, 5,683.86 over 24, and 8,493.69 over 36. The payment mechanics sit in the promissory note you sign: payments apply first to penalties, then interest, then principal, overpayments advance to succeeding amortizations, early full payment is allowed, and the penalty for late payment is 1/20 of 1 percent of any unpaid amount per day of delay. Employers who deduct but fail to remit carry their own 1/10 of 1 percent per day penalty, and salary deduction penalties reverse to the employer when the employer's fault caused the lapse."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan amount",
+            "12 months",
+            "24 months",
+            "36 months"
+          ],
+          "rows": [
+            [
+              "90,000",
+              "7,743.91",
+              "3,986.83",
+              "2,735.94"
+            ],
+            [
+              "60,000",
+              "5,162.61",
+              "2,657.89",
+              "1,823.96"
+            ],
+            [
+              "45,000",
+              "3,871.96",
+              "1,993.41",
+              "1,367.97"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The application form, field by field",
+        "paragraphs": [
+          "The operative form is the Calamity Loan Application Form, coded HQP-SLF-066, revision V11 dated 05/2025, downloadable from the Pag-IBIG website. The instructions on its face are strict and they are the most common avoidable rejection: accomplish one copy only, print it back to back on a single sheet, use block or capital letters throughout, and fill every field or write N/A where a field genuinely does not apply.",
+          "The fields that decide your application:",
+          "The back of the form carries the parts people skip and regret. The employer's section is a remittance agreement: your employer agrees to deduct the amortization and your membership savings and remit both by the 15th of each month, and signs off under penalty terms if it fails. The Certificate of Net Pay sits there too, the proof of income document your employer certifies. The promissory note requires your signature over your printed name and the signatures of two witnesses, under a certification made under pain of perjury. There is also a payroll account and disbursement card block for the account that receives the proceeds, an optional authority letting your employer deduct any outstanding balance from future separation or retirement benefits, and a short survey asking how you learned about the program.",
+          "One quietly useful rule from the guidelines: if only your address or contact details need updating, the application form itself serves as the update record, and you do not need to file a separate Member's Change of Information Form. Anything beyond address and contact changes still needs that separate form."
+        ],
+        "bullets": [
+          "Name of typhoon or calamity. The form asks you to write the event that declared your area. This field ties your file to a specific declaration, which is why applying outside a window is impossible: there is no event name to write.",
+          "Loan term checkboxes: one, two, or three years. Leave it blank and the two year default applies.",
+          "Desired loan amount: the Maximum Loan Amount checkbox, or a specific figure.",
+          "Loan purpose checkboxes, in two groups. Non housing related: home enhancement, tuition or educational expense, health and wellness, livelihood. Housing related: house repair, minor home improvement, or others.",
+          "Employment block: employer or business name and address, employee ID, date of employment, plus previous employment details on an extra sheet when needed."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Applying online through Virtual Pag-IBIG",
+        "paragraphs": [
+          "Virtual Pag-IBIG's short term loan application runs through five screens: identity verification with your Pag-IBIG MID number, name, and birthdate; the loan application details; a one time PIN sent to your registered mobile number; your disbursement card details; and the supporting document uploads.",
+          "The published preparation list for that flow has four items:",
+          "Two published constraints shape who can actually file online. Pag-IBIG's Citizen's Charter entry for the online calamity loan describes it as available to formally employed members with a Virtual Pag-IBIG account and an issued Loyalty Card Plus, with a seven working day processing standard. Members outside that profile, the self employed, voluntary members, and OFWs, file at a branch, which is the route the form's own instructions describe. And the calamity loan path inside the application asks you to choose from the loan schemes currently open; that dropdown is the closest thing Pag-IBIG has to a live window list, and an empty result for your province means the window is not open for you yet."
+        ],
+        "bullets": null,
+        "numbered": [
+          "Photos of the loan application form, front and back, with your signature, your employer's signature if you are employed, and two witnesses. The upload of an application form applies only to Multi-Purpose Loan and Calamity Loan applications; the SAFE loan is the one product that does not need it.",
+          "Your cash card: a Pag-IBIG Loyalty Card Plus issued through AUB or UnionBank, or a LandBank cash card. This is the account the proceeds credit to, and the Cauayan branch announcement for the live Isabela window names the Loyalty Card Plus as the proceeds channel.",
+          "One valid ID, submitted as a clear photocopy or scan.",
+          "A selfie of you holding that valid ID."
+        ],
+        "subheadings": null
+      },
+      {
+        "heading": "Applying at a branch or through your employer",
+        "paragraphs": [
+          "The form's filing instructions are three steps: secure the form from any branch or download it, accomplish one copy, and submit it with the required documents to any Pag-IBIG branch. Processing starts only when the documents are complete, which is the whole reason this section exists: a missing certificate of net pay signature or an unsigned witness line parks your file at the back of the queue inside a window that is closing at 90 days regardless.",
+          "Employed members can route the paperwork through their HR office, since the employer signs the remittance agreement and the certificate of net pay anyway. The branch interview for the current Isabela window put ordinary files at two to three working days once documents are complete, with the seven working day charter standard covering the online route. During disasters Pag-IBIG also deploys its Lingkod Pag-IBIG on Wheels mobile branches into affected communities, which matters when the nearest branch is itself flooded.",
+          "Payment afterward runs on rails you already have: salary deduction for employees, over the counter or virtual channels for everyone else, and Virtual Pag-IBIG for advancing payments or settling early."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Calamity loan or MPL: the actual comparison",
+        "paragraphs": [
+          "Both loans borrow against the same savings base at 90 percent of TAV, both take 12 monthly savings with the same equivalence riders, and both run 12, 24, or 36 month terms with a two year default when the term is left blank. They are separate programs: the circular states you may hold a calamity loan alongside an MPL or a HELPs balance, subject to the aggregate 90 percent cap and the no-default rule. The differences are the price, the clock, and the renewal rule:",
+          "The decision rule falls out of that table. If a window is open where you live and you clear the six conditions, the calamity loan is the cheaper money by roughly a third of the MPL's effective cost, and it exists precisely for the moment your budget is already wrecked. If no declaration covers your area, the MPL is the option that does not need a disaster, and there is no waiting for one that may not come. The field by field MPL walkthrough lives in the Pag-IBIG MPL application guide, the payment math for both sits in the Pag-IBIG calamity loan calculator guide, and the page that runs this comparison inside a full payoff plan is the MPL, BillEase, and bank loan guide."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Rule",
+            "Calamity Loan (Circular 470)",
+            "MPL (Circular 469)"
+          ],
+          "rows": [
+            [
+              "Interest as printed",
+              "5.95 percent a year",
+              "1.4583 percent a month, 10.5 percent a year framing"
+            ],
+            [
+              "Effective cost on a diminishing balance",
+              "About 6.11 percent a year",
+              "About 18.97 percent a year"
+            ],
+            [
+              "When you can file",
+              "Only inside 90 days from a declaration covering your area",
+              "Any time, year round"
+            ],
+            [
+              "Renewal",
+              "Any time another calamity hits the same area",
+              "After 4 amortizations, not earlier than the 6th month"
+            ],
+            [
+              "The gate",
+              "An official declaration that names your area",
+              "None beyond eligibility"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The 80 percent pages you will still meet",
+        "paragraphs": [
+          "Search the topic today and the top results disagree about the two numbers that matter most. The disagreement has a clean explanation: the current rules date to May 2025, and the pages written before them were never updated. Here is the audit as of December 16, 2026:",
+          "The cost of trusting the stale pages is not abstract. A member who reads 80 percent and 24 monthly savings stops reading at the qualification line, because 24 months of savings reads like a wall. Under the real rule the wall is half as high, the ceiling is a tenth higher, and the recency requirement is one payment in six months. Quoting the repealed numbers turns eligible people away from the cheapest formal credit in the country at the exact moment they need it. Moneymax's version also tells readers no payslip is needed for the application, which the current form contradicts: proof of income is an eligibility condition, and the certificate of net pay printed on the form is how employed members prove it."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Claim still circulating",
+            "Where it still sits",
+            "Circular 470 says"
+          ],
+          "rows": [
+            [
+              "Up to 80 percent of your savings",
+              "Moneymax's calamity guide, Rappler's explainer, a municipal government checklist page",
+              "90 percent of TAV"
+            ],
+            [
+              "24 monthly savings to qualify",
+              "The same three pages",
+              "12 monthly savings, or the savings equivalent"
+            ],
+            [
+              "5 savings in the last 6 months",
+              "Moneymax and the municipal checklist",
+              "1 monthly saving in the last 6 months, 12 for OFWs"
+            ],
+            [
+              "Deadlines anchored to 2023 and 2024 storms",
+              "Moneymax cites typhoons Egay and Falcon, Rappler works a Carina example from July 2024",
+              "Each window runs 90 days from its own declaration, and every 2023 and 2024 window has lapsed; the live one in December 2026 is Isabela until February 10, 2027"
+            ],
+            [
+              "The pre 2025 form revision",
+              "Moneymax cites a 2023 form version",
+              "The operative form is HQP-SLF-066 (V11, 05/2025)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Paying it back without digging the hole deeper",
+        "paragraphs": [
+          "A disaster loan solved one problem and created a monthly payment, and the months after a calamity are exactly when the rest of your debts are least forgiving. The 5.95 percent rate means this should be the last balance you attack, not the first: an avalanche order that puts a 24 percent credit card ahead of a 6.11 percent effective calamity loan saves real money, and a snowball order that clears small balances first buys the cash flow you need to keep the calamity loan current, because three missed amortizations put the whole balance due and let Pag-IBIG offset it against your savings.",
+          "The free Goodbye Debt plan runs that ordering for you. Line the calamity loan amortization up with your card, loan app, and BNPL payments, see which debt to attack first and the exact date each one dies, and adjust the plan when a new window or a new balance lands. It is free on up to two debts, no bank linking, no card required."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the Pag-IBIG calamity loan still available right now?",
+        "a": "Only where a window is open. As of December 16, 2026, the live window covers Isabela province except Santiago City, open until February 10, 2027 under the El Nino declaration. The Pangasinan and Mindanao windows of 2026 have lapsed. Check your LGU's declaration, Pag-IBIG's announcements, the loan scheme list inside Virtual Pag-IBIG, or call (02) 8724-4244."
+      },
+      {
+        "q": "Can I apply for a calamity loan if I already have an MPL?",
+        "a": "Yes, if the MPL is not in default. The circular treats the Calamity Loan, MPL, and HELPs as separate programs you may hold at the same time. Your entitlement shrinks by the outstanding balances, and the combined short term loans can never exceed 90 percent of your TAV."
+      },
+      {
+        "q": "How many monthly savings do I need for the calamity loan?",
+        "a": "Twelve, not the 24 that older guides quote. Two riders widen the door: members who withdrew their savings requalify after 12 new monthly savings from the cutoff, and members short on months still qualify when their total savings equal 12 monthly savings at their rate. You also need at least one monthly saving in the last 6 months, or 12 months for OFWs."
+      },
+      {
+        "q": "When does my first payment start?",
+        "a": "The circular starts payments on the fourth month from the date on your disbursement voucher or check, due on or before the 15th of each month, after a three month grace period. Some Pag-IBIG pages describe the first payment as due in the third month after release. Your approved schedule prints the first due date, and that printed date is the one that governs."
+      },
+      {
+        "q": "How long does processing take?",
+        "a": "The Citizen's Charter's published standard for the online calamity loan route is seven working days, and branch staff put complete files at two to three working days. Processing starts only when your documents are complete, so a missing signature or certificate costs you days inside a window that expires on a fixed date."
+      }
+    ],
+    "ctaLead": "See where this payment sits in your payoff plan",
+    "ctaSub": "A calamity loan amortization lands in your payroll every month, but your card and loan app balances still set the pace. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
 ];
