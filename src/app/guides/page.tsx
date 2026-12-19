@@ -181,6 +181,7 @@ const groupMeta: {
       "pagibig-mpl-application",
       "sss-salary-loan-application",
       "pagibig-calamity-loan-application",
+      "unionbank-personal-loan-interest-rate",
     ],
   },
   {

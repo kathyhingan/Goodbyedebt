@@ -9192,4 +9192,238 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See where this payment sits in your payoff plan",
     "ctaSub": "A calamity loan amortization lands in your payroll every month, but your card and loan app balances still set the pace. Line every debt up in one plan, see which to attack first and the exact date each one dies. Free on up to two debts, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "unionbank-personal-loan-interest-rate",
+    "title": "UnionBank Personal Loan Interest Rate: Published ACR, Fees, and the Card Math",
+    "description": "UnionBank publishes one cash loan product: the Personal Loan, average ACR 26.9 percent, sample EIR 31.98 percent including fees, a P1,750 disbursement fee, up to 2 million pesos. Every published number, the missing salary loan, and the math against a 3 percent monthly card.",
+    "kicker": "The published ACR, and what the bank does not sell",
+    "tldr": "UnionBank sells one cash loan product and publishes its numbers: an average Annual Contractual Rate of 26.9 percent, a sample effective rate of 31.98 percent, a 1,750 peso disbursement fee, up to 2 million pesos over 12 to 60 months. There is no UnionBank salary loan. Here is every published figure, and the math against a 3 percent monthly card.",
+    "sections": [
+      {
+        "heading": "What UnionBank actually sells right now",
+        "paragraphs": [
+          "Strip away the third party guides and UnionBank's public cash lending page has three items on it as of December 19, 2026:",
+          "The 2019 era articles that rank for \"UnionBank cash salary loan\" are product archaeology. One of the two most visible ones 404s outright when fetched; the other calls Quick Loans \"the salary loan offer of the UnionBank Philippines.\" Neither describes anything you can apply for on the bank's site today. The requirements, the rates, and the application steps people quote from those pages belong to a product line the bank has retired or renamed."
+        ],
+        "bullets": [
+          "The Personal Loan. The bank's headline product: up to 2 million pesos, no collateral or guarantor, repayment terms up to 5 years, and the bank's own claim of cash in as fast as 5 minutes from approval. This is the product every UnionBank loan question resolves to.",
+          "EasyCash. An installment facility for existing UnionBank credit cardholders: cash charged against the card and paid back in installments. Minimum 10,000 pesos, a 900 peso processing fee per approved transaction, plans up to 60 months, no documents required per the bank's page. This is a card feature, not a standalone loan.",
+          "Nothing called a salary loan. The path unionbankph.com/salaryloans, which the bank's own site structure still references, serves a maintenance screen today: \"UnionBank website will be back soon! Our website is currently undergoing maintenance.\" A site search maps the phrase salary loan to the Personal Loan page. The beta host that old search results point to does not resolve at all."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The rate: 26.9 percent ACR average, and what that means",
+        "paragraphs": [
+          "The bank does not publish a monthly add on rate anywhere on the page, the portal, or the current terms and conditions. It publishes two other numbers, and the difference between them is the whole story of what the loan costs:",
+          "Two details worth knowing before you compare quotes. First, the ACR basis counts every month as 30 days on a 360 day year, which is why the bank also charges a separate initial interest for the actual days between loan approval and your first statement date. Second, the bank's worked illustration for a March 24 availed loan carries an EIR of 31.22 percent, slightly below the 31.98 standard sample, because the day count of that specific example changes the initial interest. Both figures are the bank's own; the 31.98 sample is the one to quote.",
+          "A stale number is still circulating in recent looking guides: a 1.29 percent monthly add on rate for the UnionBank Personal Loan, quoted by comparison pages as recently as December 5, 2026. The string add on appears nowhere in any current UnionBank Personal Loan source this guide verified. The 1.29 percent figure belongs to an older pricing structure, and to the Quick Loan product's third party descriptions, not to today's Personal Loan sheet."
+        ],
+        "bullets": [
+          "Average Annual Contractual Rate (ACR) of 26.9 percent. The bank labels its entire installment table with this figure: \"These are estimated amortizations based on average Annual Contractual Rate (ACR) of 26.9%.\" The terms and conditions define ACR as interest computed on a 360 day year, monthly, with each month counted as 30 days. The application portal adds the range your actual rate can land in: \"UnionBank Personal Loan offers an annual loan rate of 25% to 36% for new to UnionBank customers, with repayment terms of up 1 to 5 years.\" The exact ACR arrives in your Disclosure Statement after approval.",
+          "Effective Interest Rate (EIR) of 31.98 percent on the sample loan. The bank's own definition line: the EIR includes the monthly interest, the disbursement fee and the documentary stamp tax, and \"is computed at 31.98% using a sample loan amount of P200,000 at 36 months and 26.9% ACR.\" This is the number to compare across lenders, because it folds the fees into the cost of money. The gap between 26.9 and 31.98 is what the fees add."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The bank's own installment table, reproduced",
+        "paragraphs": [
+          "The page's calculator publishes estimated monthly installments at the 26.9 percent average ACR for ten loan sizes from 100,000 to 2,000,000 pesos. The 100,000 peso table, exactly as the bank prints it:",
+          "Computed from the bank's own cells: the 12 month row costs 115,162.32 in total payments on a 100,000 peso loan, so 15,162.32 of interest; the 60 month row costs 182,853.60 in total, so 82,853.60 of interest. Same loan, same rate label, five times the interest cost, purely because of the term. The bank's 200,000 peso tab publishes the same cells doubled (60 months P6,095.12, 12 months P19,193.72), which is the doubling you would expect from a level amortization."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan term",
+            "Monthly installment",
+            "Interest rate (p.a)"
+          ],
+          "rows": [
+            [
+              "12 months",
+              "P9,596.86",
+              "ACR 26.9%"
+            ],
+            [
+              "24 months",
+              "P5,432.95",
+              "ACR 26.9%"
+            ],
+            [
+              "36 months",
+              "P4,077.16",
+              "ACR 26.9%"
+            ],
+            [
+              "48 months",
+              "P3,422.56",
+              "ACR 26.9%"
+            ],
+            [
+              "60 months",
+              "P3,047.56",
+              "ACR 26.9%"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The fees, and the bank's own worked example",
+        "paragraphs": [
+          "The bank's fee table, exactly as published:",
+          "The documentary stamp tax computes simply: at 1.50 pesos per 200 pesos of loan, a 200,000 peso loan carries 1,000 tax units, which is 1,500 pesos. The bank's own worked example agrees to the peso.",
+          "That worked example is the most useful few sentences on the page, because it shows exactly how the first bill is built. Quoted from the bank: \"To illustrate, for a loan amount of P200,000 with an ACR of 26.9% with a corresponding EIR of 31.22% availed on March 24, with a statement cycle date of April 12, an initial interest will be charged with an amount of P2,839.44 plus fixed charges of P1,750 and documentary stamp tax of P1,500 (as necessary).\" Reproduced: 19 actual days pass between a March 24 approval and an April 12 first statement, and 200,000 pesos at the monthly ACR equivalent (26.9 divided by 12, or 2.2417 percent a month) times 19 over 30 lands on 2,839.44 exactly. So your first statement carries the 1,750 fee, the 1,500 tax, and 2,839.44 of initial interest before your first real installment even appears. On this loan structure, borrowing 200,000 costs about 4,089 pesos before the first monthly payment is due."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Fee",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Disbursement Fee",
+              "P1,750 for each disbursement"
+            ],
+            [
+              "Documentary Stamp Tax",
+              "P1.50 for every P200 of the amount"
+            ],
+            [
+              "Closure Handling Fee",
+              "4% of the unbilled principal you prepay"
+            ],
+            [
+              "Monthly Late Charge",
+              "P500 or 6% of the Overdue Amount, whichever is higher"
+            ],
+            [
+              "Returned Check Fee",
+              "P1,500 per returned or bounced check"
+            ],
+            [
+              "Default interest",
+              "Monthly revolving rate of 2.42% at 60 days past due, compounded monthly"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Who qualifies, and what you must submit",
+        "paragraphs": [
+          "The eligibility list is short and one item does most of the filtering:",
+          "The credit card requirement is the real gate, and it is the item most third party guides omit. You cannot walk in off the street with a payslip alone; the bank lends against an existing card relationship it can already price. The income floor of 250,000 gross annual (about 20,833 a month before tax) sits below many bank personal loan floors, but it exists on top of the card requirement, not instead of it.",
+          "The document list, exactly as the bank publishes it:"
+        ],
+        "bullets": [
+          "One valid government issued ID with photo and signature.",
+          "For the employed: your latest complete 1 month payslip issued within the last 2 months (all of them, if you receive two or more payslips a month), or a Certificate of Employment with Salary issued within the last 2 months, or your latest ITR with BIR stamp.",
+          "For self employed: the latest income tax return of your business (Form 1701, all pages) and the latest Audited Financial Statements with the independent auditor's report, balance sheets, and tax receipt with bank stamp, all pages.",
+          "The duly accomplished application form, filled out online or downloaded.",
+          "Foreign nationals: a valid passport or ACR, plus one of the listed proofs of local residency (immigrant certificate, ACR I Card with permanent or long validity visa, work permit with more than 1 year validity, or, for employees of top 2000 companies, an HR letter confirming name, position, and term)."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "How the application works, and the limits buried in the fine print",
+        "paragraphs": [
+          "The application runs online: you fill the form on the bank's site, upload the documents, and the bank calls you to arrange disbursement. The bank's headline claim is cash in as fast as 5 minutes from approval. Disbursement lands either as credit to a nominated bank account or as a manager's check delivered to your billing address, and repayment is set up as an auto debit arrangement against a UnionBank deposit account. The application portal itself opens with the gating question about being a principal cardholder before it quotes you anything.",
+          "Two limits from the current terms and conditions (the September 2025 edition) matter if you plan to use this loan as a rolling facility: you may avail cash at installment terms of up to 96 percent of your credit limit, with a maximum of 4 outstanding loan availments at any time. So even a well qualified borrower cannot stack this product indefinitely; the fourth concurrent draw is the ceiling."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "UnionBank Personal Loan versus paying your card first",
+        "paragraphs": [
+          "Now the comparison this series exists for, argued from published numbers on both sides. The card side is regulated and stable: BSP rules cap credit card finance charges at 3 percent of the unpaid balance per month (36 percent a year), a ceiling kept at the October 2026 review, with card installment add on rates now capped at 1.5 percent monthly and cash advance fees at 300 pesos per transaction.",
+          "Effective annual cost, computed: a card charging 3 percent a month compounds to about 42.58 percent a year on a revolving balance. The UnionBank Personal Loan's own sample EIR is 31.98 percent. On the bank's published installment cells, a 200,000 peso balance moved into a 36 month Personal Loan costs 8,154.32 a month (twice the bank's published 100,000 peso cell), totaling 293,555.52, or 93,555.52 of interest and fees baked into the amortization. The same 200,000 left on a 3 percent monthly card accrues 6,000 pesos of interest in the first month alone, 216,000 over that same 36 months if you only ever cover the interest, with the principal untouched. The loan's monthly payment is smaller than the card's monthly interest, and it ends. That is the entire argument, and it comes straight from the two lenders' published numbers.",
+          "Three honest caveats before the verdict. First, this comparison only exists if you qualify: the principal cardholder requirement and the 250,000 income floor screen out exactly the borrowers the comparison would help most, and for them the app loan stack at 4 to 12 percent a month remains the more expensive reality. Second, 31.98 percent is cheaper than a card, not cheap; if you can clear the card in full this cycle, do that and skip the loan entirely. Third, the loan is a one time consolidation tool, not a buffer: the 4 percent closure fee on unbilled principal makes rapid prepayment partially self defeating, and the 96 percent credit limit and 4 availment caps cap how much you can move.",
+          "The verdict, in order: if you carry a card balance you cannot clear soon and you qualify for this loan, moving the balance to the Personal Loan saves roughly a third of the effective annual rate and gives the debt an end date. If you do not qualify, the payment order still matters more than the product, and a free payoff plan that sequences your existing debts by rate will usually save more than any single refinance. And if the plan is to borrow fresh money at 26.9 to 31.98 percent effective for spending, no comparison rescues it; at that rate the loan is the most expensive thing in your budget and the first thing a payoff plan should target."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "",
+            "UnionBank Personal Loan, 200,000 at 36 months",
+            "Credit card balance, 200,000 at 3 percent a month"
+          ],
+          "rows": [
+            [
+              "Monthly outlay",
+              "P8,154.32 (bank's published amortization)",
+              "P6,000 interest alone, minimum drifts"
+            ],
+            [
+              "Effective annual rate",
+              "31.98% (bank's sample EIR)",
+              "about 42.58% (computed from the 3% monthly cap)"
+            ],
+            [
+              "End date",
+              "Month 36, fixed",
+              "None, unless you pay above minimum"
+            ],
+            [
+              "Upfront cost",
+              "P1,750 fee plus P1,500 DST",
+              "None on an existing balance"
+            ],
+            [
+              "Prepayment cost",
+              "4% closure fee on unbilled principal",
+              "None"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where the search results mislead, quickly",
+        "paragraphs": [
+          "Three traps in the current results, all verified this week:"
+        ],
+        "bullets": [
+          "Wrong bank. Most \"UnionBank loan calculator\" results are calculators for Union Bank of India, Union Bank of Nigeria, or a US credit union, quoting 9 to 13 percent annual rates and rupee or dollar amounts. None of it is UnionBank of the Philippines, and none of those rates exist here.",
+          "Stale rate. The 1.29 percent monthly add on figure, still quoted by a comparison page updated December 5, 2026, is a retired structure. The bank publishes ACR and EIR only.",
+          "Invented minimum. A loan marketplace's partner page lists a 50,000 peso minimum loan. The bank's own calculator starts at 100,000 and its pages state no minimum amount. Quote the bank, not the marketplace."
+        ],
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does UnionBank have a salary loan?",
+        "a": "Not under that name as of December 19, 2026. The bank's salary loan path serves a maintenance page, its site search maps the phrase to the Personal Loan, and the 2019 guides describing a cash salary loan quote a retired product framing. The product behind every UnionBank salary loan question today is the Personal Loan, with the rates and fees in this guide."
+      },
+      {
+        "q": "What do you need to qualify for a UnionBank Personal Loan?",
+        "a": "Five things as published: age 21 to 65, Philippine residency (or local resident foreigner status with a Philippine billing address), a TIN, a credit card where you have been the principal cardholder for at least 3 months, and at least 250,000 pesos gross annual income. Documents: one valid government ID plus your latest payslips, certificate of employment, or ITR; self employed applicants add the 1701 and audited financial statements."
+      },
+      {
+        "q": "What is the real interest rate on a UnionBank Personal Loan?",
+        "a": "The bank publishes an average ACR of 26.9 percent, a range of 25 to 36 percent annually for new customers at the application portal, and a sample EIR of 31.98 percent including fees on a 200,000 peso loan at 36 months. Your exact ACR and EIR arrive in the Disclosure Statement after approval. There is no published monthly add on rate; figures quoting one are stale."
+      },
+      {
+        "q": "How fast does a UnionBank Personal Loan get released?",
+        "a": "The bank's own page claims cash in as fast as 5 minutes from approval, with disbursement by credit to your nominated bank account or a delivered manager's check. The practical bottleneck is the document check: incomplete payslips or an unsigned form are what slow applications down."
+      },
+      {
+        "q": "Can you pay off a UnionBank Personal Loan early?",
+        "a": "Yes, at a cost: a Closure Handling Fee of 4 percent of the unbilled principal you prepay. The terms also cap the facility at 96 percent of your credit limit and 4 outstanding availments. If early payoff is the goal, weigh the closure fee against the interest the prepayment kills; on a loan at this rate, prepaying late in the term usually costs more in fees than it saves."
+      }
+    ],
+    "ctaLead": "See what your debt costs per month, free",
+    "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
 ];
