@@ -9426,4 +9426,195 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See what your debt costs per month, free",
     "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "gcredit-limit-gscore",
+    "title": "GCredit Limit and GScore: What GCash Publishes, and the Unlock Scores It Does Not",
+    "description": "GCredit gives up to PHP 50,000 at 5 to 7 percent monthly, powered by CIMB, and GCash publishes no unlock GScore and no score to limit table. Every published number, the increase rules, the late ladder, and the math against carrying a balance.",
+    "kicker": "The published limit, and the tables no official page wrote",
+    "tldr": "GCredit is a CIMB powered credit line inside GCash: up to PHP 50,000, 5 to 7 percent a month by GCash's published band (CIMB's disclosure says 3 to 7 prorated), no fees, and a limit assigned per user. GCash publishes no unlock GScore, no score to limit table, and accepts no increase requests. Here is everything published, and the tables no official page wrote.",
+    "sections": [
+      {
+        "heading": "What GCredit is, and who gets one",
+        "paragraphs": [
+          "GCredit is a credit line inside GCash that covers payments when your wallet balance runs out. The help center's own framing: \"With GCredit, you can get up to PHP 50,000 for payments and bills when your GCash balance is not enough. Interest changes and starts the day after your purchase.\" The same page lists what the product carries: no fees, no extra requirements unless CIMB asks, interest when you repay, and the power behind it: \"Powered by CIMB Bank.\" CIMB's Product Disclosure Sheet adds that no collateral or guarantor is needed, and GCash's own marketing page repeats the ceiling: a mobile credit line of up to PHP 50,000.",
+          "Eligibility is published as a may, not a will. The application page lists the gates: \"You may be eligible if you: Are 21 to 64 years old / Are a Filipino citizen / Are a Fully Verified GCash user / Actively use GCash / Have a valid government ID / Have a verified GCash email.\" The qualification page is blunter about the rest: \"GCredit is offered only to selected users. Your eligibility is based on: Your overall GCash profile / Your GCash account activity / Your payment history for GLoan, GCredit, GGives, and Borrow Load / Other confidential criteria that we cannot share.\" The offer itself \"is reviewed regularly and is not guaranteed.\"",
+          "One boundary discrepancy is worth footnoting because two official pages disagree: the GCash help center and the CIMB disclosure sheet publish the 21 to 64 age band, while CIMB's product page FAQ and one GCash revocation page write 65. If you are 64, the live product documents say you still qualify; the other pages say the account closes over 64. The stricter published pair (21 to 64) is the one that appears twice."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The GScore: what it is, and what it refuses to promise",
+        "paragraphs": [
+          "The GScore is GCash's activity score, and the help center defines it narrowly: \"GScore shows how active you are in using GCash. It is unique to your mobile number or SIM, and cannot be transferred.\" It is computed from wallet activity: keeping funds in the wallet, paying bills, and using GSave, GInvest, and GInsure. \"The system updates your GScore every week.\"",
+          "What the GScore is not is a published number with published mechanics. The same help page refuses the two promises every search result makes: \"A high GScore DOES NOT guarantee eligibility or a higher credit limit as other factors affect eligibility,\" and, in its own bullet list, \"No score / number that assures you to unlock or be eligible for loan products.\" No official GCash or CIMB page states a numeric scale for the score, a floor, a ceiling, or a band. The only numeric GScore threshold ever printed on an official source this verification found is 525, and it comes from a CIMB interest rebate promo whose campaign period ran August 16 to October 31, 2021: \"(c) Must have a GScore of 525 and above.\" That is a promo eligibility line for a rebate, not the current unlock rule, and treating it as one is the oldest trap in this cluster.",
+          "The six published levers for the score are modest and verifiable: verify your account, cash in regularly and keep a healthy balance, use GCash for payments and bills, invest or create a GSave account, buy insurance on GInsure, and pay GCredit, GGives, and GLoan dues on time while maximizing the credit line. The page prefaces all six with \"There's no sure way to increase your GScore.\""
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The limit: up to PHP 50,000, assigned per user",
+        "paragraphs": [
+          "Three official sources carry the same ceiling. The help center: \"up to PHP 50,000.\" GCash's marketing page: a credit line of up to PHP 50,000. CIMB's disclosure sheet: \"GCredit can give you up to PHP 50,000 Credit Line.\" The ceiling is real; what sits under it is individual.",
+          "CIMB's terms are explicit about how the number under the ceiling is set. Clause 10: \"The credit limit to be assigned to the Applicant will depend on the Applicant's credit score and is subject to the Bank's credit underwriting policy.\" Clause 13 goes further: \"The Bank may at any time modify, change, increase or decrease Applicant's GCredit limit based on the Bank's further assessment of the Applicant's credit score.\" That is an individually underwritten line that can move in either direction, in writing, at any time.",
+          "GCash's own help page closes the door most search results pretend is open. It states the limit is reviewed from time to time based on how you use GCash and pay your dues, that you will be notified if it changes, and: \"Even if you have a high GScore or have used GCash for a long time, a higher limit is not guaranteed. Your limit may go up or down after each review.\"",
+          "The only official peso floor found anywhere is promo scoped: a GCash promotions page posted May 25, 2026 lists \"transactions ranging from PHP 1,000 up to PHP 50,000 (subject to the personal approved limit)\" for its partner merchant list. The 1,000 floor belongs to that promo, not to the product generally. Your actual limit is the one printed in your app, and nothing published lets anyone compute it from a score."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The rate: two published bands, and the number that actually binds",
+        "paragraphs": [
+          "Two official rate bands exist, and they differ. The GCash help center: \"GCredit interest ranges from 5% to 7%, based on how active you are on GCash. The more you use GCash, the lower your rate can be.\" CIMB's disclosure sheet: \"3% to 7% monthly which will be prorated to the number of days,\" with the product page headline \"as low as 3% monthly interest rate which is prorated.\" A GCash promo page adds a third framing: \"Rates begin at 5% monthly.\"",
+          "The reconciliation is in the terms. CIMB's clause 19 binds the per user number: interest is paid \"at the fixed interest rate agreed upon with the Bank and as stated in the Application form (as can been in the GCash App) of the Applicant. The interest will be calculated on a daily balance basis and capitalized at the end of each billing cycle.\" The bands bracket what that fixed rate can look like; your application form states the one that binds you. Interest starts the day after you use GCredit, and the help center carries the rule that makes the product usable as a bridge: \"If you pay your GCredit dues on the same day as the transaction, no interest will be charged.\"",
+          "The help center's worked example, reproduced: a 1,000 peso transaction on October 1 at 5 percent monthly, borrowed 9 days. Daily interest is 5 percent over 30 days, printed as 0.17 percent per day, and \"Total interest: PHP 1,000 x 0.17% x 9 days = PHP 15,\" for a total outstanding of 1,015. The printed 0.17 percent is display rounding; the exact basis gives 0.1667 percent daily and lands on PHP 15.00 exactly. Same day payment would have made it PHP 0."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What carrying a GCredit balance costs",
+        "paragraphs": [
+          "Here is the math the search results skip. GCredit's monthly band of 5 to 7 percent sits far above the BSP's credit card ceiling of 3 percent a month (36 percent a year, retained at the October 2026 review). Compounded, 5 percent a month is an effective 79.59 percent a year, and 7 percent a month is 125.22 percent. A credit card at its cap costs 42.58 percent effective. The cheapest published GCredit rate still costs about 1.9 times the most expensive legal credit card rate.",
+          "Carried balances, computed from the published bands: 10,000 pesos left on GCredit for 12 months accrues about 7,959 pesos of interest at 5 percent a month and about 12,522 at 7 percent. The full 50,000 line carried one month at 7 percent costs 3,500 pesos. And the minimum amount due is a treadmill: CIMB's disclosure sets the MAD at 10 percent of unpaid charges plus interest and penalty fees. Pay only that on a 10,000 balance at 6 percent a month, and after 36 months you have paid about 10,649 pesos of interest, more than the original principal, while still owing about 1,835. At 7 percent the same treadmill costs about 14,050 in interest with about 2,574 still owed. That simulation is the optimistic floor: it assumes every minimum lands on time and the late fee ladder never starts.",
+          "Used as intended, as a same day or few day bridge, GCredit is close to free and there is nothing to optimize. Carried for months, it is the most expensive published credit in this series, more expensive per peso than every bank personal loan and every card at the cap. The payoff rule falls out of the published numbers: if a GCredit balance is being carried, it is the first payment a payoff plan should target, ahead of anything cheaper."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "",
+            "GCredit balance carried",
+            "Credit card balance at the BSP cap"
+          ],
+          "rows": [
+            [
+              "Published monthly rate",
+              "5% to 7% (GCash); 3% to 7% prorated (CIMB)",
+              "3% ceiling"
+            ],
+            [
+              "Effective annual rate",
+              "79.59% to 125.22% (computed)",
+              "42.58% (computed)"
+            ],
+            [
+              "10,000 carried 12 months",
+              "about 7,959 to 12,522 pesos interest",
+              "about 4,306 pesos interest"
+            ],
+            [
+              "Same day payoff",
+              "PHP 0",
+              "Interest free if paid within the grace window"
+            ],
+            [
+              "Fees",
+              "None published",
+              "Processing fees capped by BSP rules"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Missing a payment: the ladder, the block, and the three month lines",
+        "paragraphs": [
+          "The first mechanism is automatic: \"If you miss the due date, we'll auto-deduct the payment from your GCash wallet.\" Then the published consequences stack. CIMB's disclosure sheet prints the late fee ladder exactly:",
+          "The same sheet warns that failure to pay the full outstanding amount on time may result in the account being blocked until full payment is received, and that on default CIMB may cancel the credit facility, declare sums due, and offset unpaid amounts from CIMB deposit accounts. The help center adds the account level lines: GCredit may be deactivated when unpaid for more than 3 months past the due date (reactivation runs through support, with the team reaching out within 2 days), and an account with dues 3 months past due \"will be permanently revoked,\" which closes reactivation but not the debt: \"you can still pay for your GCredit dues.\" Accounts also close when the user turns over the published age band or is a foreign national.",
+          "One caution about older guides: several long standing GCredit help articles describing the penalty schedule and a minimum due escalation to 15 percent have been deleted, and their figures survive only in search snippets. No live official page carries that 15 percent escalation today. The live published penalty content is the ladder above and the 10 percent minimum due; anything quoting the deleted pages is quoting cached text. Non payment also feeds back into the score system: the help center states that not paying on time makes you ineligible for future credit transactions until the total amount due is paid."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Days late",
+            "Additional late fee",
+            "Total late fee charges"
+          ],
+          "rows": [
+            [
+              "1 to 30",
+              "PHP 200",
+              "PHP 200"
+            ],
+            [
+              "31 to 60",
+              "PHP 300",
+              "PHP 500"
+            ],
+            [
+              "61 to 90",
+              "PHP 400",
+              "PHP 900"
+            ],
+            [
+              "90+",
+              "PHP 600",
+              "PHP 1,500"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Raising the limit: the door that is not there",
+        "paragraphs": [
+          "There is no request path. GCash's help page states it does not accept requests to increase the credit limit; the limit is reviewed from time to time based on GCash use and payment record, changes arrive as a notification, and the same page's disclaimer covers the direction: \"Your limit may go up or down after each review.\" CIMB's FAQ adds the only soft lever on the bank side: \"You can increase your credit limit by ensuring you have a good payment history and by submitting additional requirements when prompted.\"",
+          "That leaves the six published GScore levers as the entire official playbook: verify the account, keep a healthy wallet, pay bills with GCash, use GSave and GInvest, buy GInsure, and pay every GCash credit line on time. None of them promises anything, in GCash's own words. Some third party guides describe an increase button or a request schedule in the app; the current official pages describe no such control, and the review based mechanics above are what the pages actually say. The practical summary: the limit moves when CIMB's review moves it, and the only published way to influence the review is the payment record."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where the search results mislead, quickly",
+        "paragraphs": [
+          "Four traps in the current results, all checked against the official sources on December 20, 2026:"
+        ],
+        "bullets": [
+          "Invented score to limit tables. One page publishes a full table from GScore 350 to 700 with tiers up to \"Up to PHP 50,000\" and claims activation \"once they cross the 380-400 mark.\" Another prints a \"0 to 1000\" GScore scale with bands to \"850+,\" hedged as \"rough ranges based on what users have reported.\" A third maps \"more than 600 points\" to a 10,000 peso limit and a \"maximum Gscore of 750\" to the cap. No official page publishes a score scale, a band, or a per score limit; CIMB's clause 10 assigns the limit by underwriting. All three tables contradict the published mechanics.",
+          "Stale caps. Pages dated 2023 and January 2024 still print a 30,000 peso maximum. The live ceiling on three official sources is 50,000.",
+          "Single rates. A 2024 dated guide pegs the rate \"at 5% per month\" flat. The live sources publish a band set per user (5 to 7 percent on the GCash page, 3 to 7 percent prorated on CIMB's sheet) plus the fixed rate on your own application form.",
+          "Unlock scores. Thresholds of 400, 400 to 500, and 600 circulate with no official basis. The only official number ever printed, 525, is a 2021 promo criterion for an interest rebate, not an unlock score."
+        ],
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "What GScore do you need to unlock GCredit?",
+        "a": "None is published. GCash's help page states outright that no score or number assures unlock or eligibility, and that the offer is reviewed regularly and not guaranteed. GCredit is offered to selected users who meet the published gates (21 to 64, Filipino, fully verified, active, valid ID, verified email) plus criteria GCash says it cannot share. Your own offer, if one exists, appears in the app; no external table can predict it."
+      },
+      {
+        "q": "How much GCredit do you get at a 400 GScore?",
+        "a": "There is no published answer, because no published mapping exists. CIMB's terms assign each limit by credit score and underwriting, and GCash's pages refuse any score to limit promise. The tables in the search results that assign specific limits per score range are invented. The only published numbers are the ceiling, up to PHP 50,000, and the promo scoped 1,000 peso floor. Your actual limit is the one shown in your app."
+      },
+      {
+        "q": "Can you increase your GCredit limit?",
+        "a": "Not by request. GCash states it does not accept increase requests and reviews limits from time to time based on GCash use and payment record, with no guarantee: the limit may go up or down after each review. CIMB's FAQ names payment history and submitting additional requirements when prompted as the levers on its side. The six published GScore habits are the only official ways to influence that review."
+      },
+      {
+        "q": "What is the interest rate on GCredit?",
+        "a": "Two published bands: 5 to 7 percent a month by GCash activity level on the help center, and 3 to 7 percent monthly prorated on CIMB's disclosure sheet, with the binding number being the fixed rate stated on your own application form, computed on a daily balance and capitalized each cycle. Interest starts the day after you use GCredit, and paying the same day as the transaction charges no interest at all."
+      },
+      {
+        "q": "What happens if you do not pay GCredit?",
+        "a": "The wallet is auto deducted first. Then CIMB's late fee ladder adds 200 pesos at 1 to 30 days late, rising to 1,500 pesos cumulative at 90 plus, and the account can be blocked until full payment. GCash may deactivate the account when unpaid more than 3 months past due, and permanently revoke it at 3 months past due, which ends reactivation but not the obligation. Unpaid dues also make you ineligible for future credit transactions until the total amount due is paid."
+      },
+      {
+        "q": "Is GCredit cheaper than a credit card?",
+        "a": "Same day, yes: free beats any card. Carried, no. At the published 5 to 7 percent monthly band, a carried GCredit balance costs an effective 79.59 to 125.22 percent a year against the BSP capped card's 42.58 percent. The cheapest published GCredit rate still costs about twice the most expensive legal credit card money. As a bridge it is the best deal in this series; as a carried balance it is the first thing a payoff plan should attack."
+      }
+    ],
+    "ctaLead": "See what your debt costs per month, free",
+    "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
 ];

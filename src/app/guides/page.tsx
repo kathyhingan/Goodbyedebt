@@ -182,6 +182,7 @@ const groupMeta: {
       "sss-salary-loan-application",
       "pagibig-calamity-loan-application",
       "unionbank-personal-loan-interest-rate",
+      "gcredit-limit-gscore",
     ],
   },
   {
