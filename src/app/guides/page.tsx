@@ -183,6 +183,7 @@ const groupMeta: {
       "pagibig-calamity-loan-application",
       "unionbank-personal-loan-interest-rate",
       "gcredit-limit-gscore",
+      "cashalo-loan-cost",
     ],
   },
   {

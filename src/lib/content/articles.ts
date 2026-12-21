@@ -1017,7 +1017,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "title": "Cashalo Loan Application: Step-by-Step Guide",
     "description": "Documents, timeline, and why the headline daily rate understates the real cost of a CashaLoan.",
     "kicker": "Requirements plus real cost",
-    "tldr": "Apply through the Cashalo app with one valid government ID, proof of income, and a bank or e-wallet account matching your registered mobile number. Approval commonly arrives within a day, with funds released up to 3 business days after that, and the real cost depends on reading the combined interest and service fee structure, not just the headline rate.",
+    "tldr": "Apply through the Cashalo app with one valid government ID, proof of income, and a bank or e-wallet account matching your registered mobile number. Approval commonly arrives within a day, with funds credited in 1 to 3 days after that, and the real cost depends on reading the combined interest and service fee structure, not just the headline rate.",
     "sections": [
       {
         "heading": "What you need before you start",
@@ -1043,7 +1043,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
           "Upload your proof of income document for your employment type.",
           "Choose your loan amount and term from what you are offered; first-time borrowers are typically offered a smaller amount and smaller limits that grow with on-time repayment history.",
           "Submit the application and wait for an SMS notification with the decision, commonly within a day.",
-          "Once approved, funds are released to your linked bank account or e-wallet, typically within 3 business days, sometimes faster."
+          "Once approved, funds are released to your linked bank account or e-wallet, credited in 1 to 3 days on the site's own figure, typically less than 24 hours per the application banner, and in real time per the store listings."
         ],
         "subheadings": null
       },
@@ -1051,8 +1051,8 @@ export const ARTICLE_LIST: GuideArticleData[] = [
         "heading": "The rate structure, and why the headline number can mislead you",
         "paragraphs": [
           "This is the part worth reading slowly, because it is also the clearest real-world lesson in why \"the advertised rate\" and \"what you actually pay\" are not always the same number. Cashalo's cost is commonly split into two separate charges: a daily interest rate and a separate daily service fee, both calculated on your outstanding balance, rather than one single combined monthly rate the way a bank or BillEase prices a loan.",
-          "A published worked example makes this concrete: a 2,000 peso loan over a 90 day term, charged roughly 0.2 percent interest a day plus roughly 0.3 percent service fee a day, works out to somewhere in the neighborhood of 900 pesos in combined interest and fees over the full term, on top of the original 2,000 pesos borrowed. That is a real cost of roughly 45 percent of the principal over three months, which annualizes to a far higher effective rate than a single quoted \"monthly\" or \"annual\" number would suggest if you only read the headline.",
-          "This is not unique to Cashalo; several Philippine lending apps use a similar daily rate plus daily fee structure. The regulatory ceiling under current rules caps the combined daily rate at 0.5 percent and effectively around 15 percent a month, 180 percent a year, for this category of lender; that ceiling tells you the legal maximum, not necessarily what you will be quoted, but it is a useful sanity check against any offer you receive."
+          "The published worked example, printed on both store listings and reproduced exactly: a 2,000 peso loan over a 90 day term, charged 0.2 percent interest a day plus a 0.2 percent service fee a day, totals 360 pesos of interest and 360 pesos of service fee, or 720 pesos in combined charges on top of the original 2,000 pesos borrowed, for a total repayment of 2,720 pesos. That is a real cost of 36 percent of the principal over three months, which annualizes to a far higher effective rate than a single quoted \"monthly\" or \"annual\" number would suggest if you only read the headline.",
+          "This is not unique to Cashalo; several Philippine lending apps use a similar daily rate plus daily fee structure. The current disclosure, identical on the Play listing and the App Store listing as of December 21, 2026, summarizes it as a 0.4 percent daily EIR, a 12 percent monthly EIR, and a maximum APR of 144 percent including all fees. Loans of 10,000 pesos or less with terms of 4 months or shorter are also protected by the SEC caps in force since April 1, 2026: 6 percent monthly interest, 12 percent total monthly cost, a 5 percent monthly late penalty, and total charges that can never exceed 100 percent of what you borrowed. Those ceilings tell you the legal maximum, not necessarily what you will be quoted, but they are a useful sanity check against any offer you receive."
         ],
         "bullets": null,
         "numbered": null,
@@ -1066,23 +1066,23 @@ export const ARTICLE_LIST: GuideArticleData[] = [
           "rows": [
             [
               "Daily interest",
-              "About 0.2 percent a day",
-              "About 360 pesos"
+              "0.2 percent a day",
+              "360 pesos"
             ],
             [
               "Daily service fee",
-              "About 0.3 percent a day",
-              "About 540 pesos"
+              "0.2 percent a day",
+              "360 pesos"
             ],
             [
               "Combined interest and fees",
               "",
-              "About 900 pesos"
+              "720 pesos"
             ],
             [
               "Total repayment",
               "",
-              "About 2,900 pesos"
+              "2,720 pesos"
             ]
           ]
         }
@@ -1100,7 +1100,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
       {
         "heading": "Cashalo's products, and which one you are actually being offered",
         "paragraphs": [
-          "Cashalo runs two connected products, and the cost structure differs between them, so knowing which one is in your app matters before comparing anything. CashaLoan is the cash loan: a fixed amount disbursed to your bank account or e-wallet, repaid over a fixed term, priced with the daily interest and service fee structure described above. Shop Now is the BNPL product: a purchase at a Cashalo partner merchant split into installments, commonly with promotional 0 percent or low-rate offers tied to short terms at specific merchants. A 0 percent Shop Now offer cleared on schedule is the cheapest thing in Cashalo's lineup, and a CashaLoan at the combined daily rates is the most expensive, which is why the two should never be compared as if they were one product."
+          "Cashalo runs two connected products, and the cost structure differs between them, so knowing which one is in your app matters before comparing anything. Cash Loan is the cash loan: 1,000 to 13,000 pesos disbursed to your bank account or e-wallet, repaid as a single payment over a 61 to 180 day term, priced with the daily interest and service fee structure described above. Cashalo Credit Line is the newer product: a spending limit of up to 200,000 pesos usable at QR Ph merchants with one monthly bill, at 0 percent interest when you pay the monthly bill in full by the 15th, with no processing, annual, monthly, or transaction fees. A Credit Line bill cleared in full on schedule is the cheapest thing in Cashalo's lineup, and a Cash Loan at the published daily rates is the most expensive, which is why the two should never be compared as if they were one product."
         ],
         "bullets": null,
         "numbered": null,
@@ -1109,7 +1109,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
       {
         "heading": "What happens if you miss a Cashalo payment",
         "paragraphs": [
-          "A missed payment adds a penalty, commonly a fixed fee or a percentage of the amount due depending on your loan's terms, and repeated missed payments can affect your standing for future Cashalo offers and your credit record, since licensed lending apps report to credit bureaus. Because both the interest and the service fee accrue daily on your outstanding balance, every extra day you carry a past-due balance adds cost beyond the penalty itself, which makes a Cashalo delinquency more expensive per day than a delinquency on a flat monthly rate lender. If a payment will be hard to cover, contacting Cashalo before the due date, to ask about restructuring or a revised schedule, is a meaningfully better position than missing it first."
+          "A missed payment adds a penalty charged on the amount past due at the rate in your loan agreement, and for loans of 10,000 pesos or less and 4 months or shorter the SEC caps that penalty at 5 percent per month on the overdue amount. Repeated missed payments can affect your standing for future Cashalo offers and your credit record, since Cashalo reports your borrower standing to the CIC. On loans inside the SEC cap window, all charges combined can never exceed 100 percent of what you borrowed, so the worst case has a hard published floor. If a payment will be hard to cover, contacting Cashalo before the due date, to ask about restructuring or a revised schedule, is a meaningfully better position than missing it first."
         ],
         "bullets": null,
         "numbered": null,
@@ -1121,7 +1121,7 @@ export const ARTICLE_LIST: GuideArticleData[] = [
         "bullets": null,
         "numbered": [
           "Check your total due in the app before your due date, since the daily accrual means the exact figure moves until you settle.",
-          "Pay through the app's payment channels (GCash, Maya, banks, or payment centers), keeping the confirmation receipt until the payment posts.",
+          "Pay through a published channel: bills payment in GCash, Maya, ShopeePay, GoTyme, Maribank, PalawanPay, or Cebuana Xpress with biller CASHALO, over the counter at 7-Eleven through the Cliqq kiosk and cashier, or at ECPay outlets, keeping the confirmation receipt until the payment posts.",
           "Pay in full on or before the due date when possible; because both charges accrue daily, early settlement genuinely reduces total cost.",
           "Confirm the payment posted and your balance shows zero, then keep the settlement confirmation for your own records.",
           "If you need more time, contact support before the due date rather than after, since a revised schedule agreed in advance is treated differently from a missed payment."
@@ -9612,6 +9612,343 @@ export const ARTICLE_LIST: GuideArticleData[] = [
       {
         "q": "Is GCredit cheaper than a credit card?",
         "a": "Same day, yes: free beats any card. Carried, no. At the published 5 to 7 percent monthly band, a carried GCredit balance costs an effective 79.59 to 125.22 percent a year against the BSP capped card's 42.58 percent. The cheapest published GCredit rate still costs about twice the most expensive legal credit card money. As a bridge it is the best deal in this series; as a carried balance it is the first thing a payoff plan should attack."
+      }
+    ],
+    "ctaLead": "See what your debt costs per month, free",
+    "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
+  {
+    "slug": "cashalo-loan-cost",
+    "title": "Cashalo Interest Rate: What a Cash Loan Really Costs",
+    "description": "Cashalo publishes a 0.2 percent daily interest plus a 0.2 percent daily service fee on its cash loan: 12 percent monthly effective, 144 percent max APR, 1,000 to 13,000 pesos over 61 to 180 days. The official sample reproduced, the effective annual math per term, the SEC cap bands, and the stale review pages named.",
+    "kicker": "The published rates, and the reviews stuck on retired numbers",
+    "tldr": "Cashalo's cash loan publishes 0.2 percent daily interest plus a 0.2 percent daily service fee: 12 percent monthly effective, 144 percent maximum APR including fees, on 1,000 to 13,000 pesos over 61 to 180 days, repaid in one payment. This guide reproduces the official sample, computes the effective annual cost per term, and names the stale figures still circulating in the reviews.",
+    "sections": [
+      {
+        "heading": "What Cashalo is, and who is behind it",
+        "paragraphs": [
+          "Cashalo is a lending app operated by Paloo Financing, Inc., doing business under the name and style as Cashalo. The company footer on cashalo.com carries the registration block, and both store listings repeat it: SEC Registration No. CS201800209, Certificate of Authority No. 1162, regulated by the Securities and Exchange Commission with its contact email published. The Play listing adds the ownership line: Tilt Finance, formerly Empower Finance, is the ultimate parent of Paloo Financing Inc. The app is developed under the Tilt Finance name in both stores, and the site describes the operation the same way: Cashalo is operated by Paloo Financing, Inc., a company registered with and regulated by the Philippine SEC.",
+          "The scale is real: the Play listing shows 10M+ downloads and a 4.7 rating on about 272,000 reviews as of December 21, 2026, and the App Store listing shows 4.6 on about 39,000 ratings. Both listings also state the plumbing that matters for a borrower's credit record: the app reports to the CIC, the Credit Information Corporation, so payment behavior lands in the national credit database, and Cashalo describes itself as NPC regulated for data privacy. The help center repeats the safety line most borrowed money should hear: Cashalo will never ask for your OTP, password, or PIN by SMS, email, phone, social media, or any agent.",
+          "One structural fact matters before any rate comparison: the cash loan is app only. Applications are not taken by email, chat, or social media, and the help center states that no agent or third party can apply for you. Everything below prices that app's cash loan."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The published cost: two daily rates, one monthly figure",
+        "paragraphs": [
+          "The current disclosure, identical on the Play listing and the App Store listing as verified on December 21, 2026, states the price in two daily parts plus three summary figures:",
+          "The site's own rate answer pins the effective figure to the SEC rulebook: starting April 1, 2026, and in line with SEC Memorandum Circular No. 14 (2025), Cashalo loans meeting three conditions carry an effective rate of 12 percent per month, which the page breaks into the 0.2 percent daily interest and the 0.2 percent daily service fee. The conditions are the loan amount at 10,000 pesos or less, the term at 4 months or shorter, and the loan usable for any legal purpose with no collateral.",
+          "Two help center lines define how the bill is assembled. First, the offer is individual: \"There isn't one rate for everyone. Your rate, fees and terms come with the offer on your account and show in the app before you confirm.\" Second, the arithmetic is additive, not deductive: \"Total amount due = principal + interest + service fee,\" with interest added on top and nothing deducted from the money you receive, the policy the help center calls No Kaltas. The same article notes the principal can include a processing fee and an insurance premium if the offer carries them, which is why the app's own breakdown screen, not any external calculator, states your real number."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Cost line",
+            "Published value",
+            "Where it is published"
+          ],
+          "rows": [
+            [
+              "Daily interest",
+              "0.2 percent a day",
+              "Play and App Store sample computation"
+            ],
+            [
+              "Daily service fee",
+              "0.2 percent a day",
+              "Play and App Store sample computation"
+            ],
+            [
+              "Daily EIR (combined)",
+              "0.4 percent",
+              "Play and App Store"
+            ],
+            [
+              "Monthly EIR",
+              "12 percent",
+              "Play and App Store"
+            ],
+            [
+              "Maximum APR",
+              "144 percent, including all fees",
+              "Play and App Store"
+            ],
+            [
+              "Loan range",
+              "1,000 to 13,000 pesos",
+              "cashalo.com and both store listings"
+            ],
+            [
+              "Terms",
+              "61 to 180 days",
+              "Play and App Store"
+            ],
+            [
+              "Repayment",
+              "A single payment, due date shown before you confirm",
+              "cashalo.com"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The worked sample, reproduced exactly",
+        "paragraphs": [
+          "Cashalo's published example, from both store listings: a 2,000 peso loan over 90 days carries interest of 0.2 percent per day for 360 pesos and a service fee of 0.2 percent per day for another 360 pesos, for a total repayment of 2,720 pesos. Reproduced on the published basis, 2,000 times 0.002 equals 4.00 pesos per day per charge, 8.00 pesos per day combined, 90 days is 720.00 pesos of charges, and 2,000 plus 720 is 2,720.00. The sample computes exactly, which is the simplest integrity check a lender's pricing can pass.",
+          "Because the price is 0.4 percent of the principal per day, every cost scales linearly in both directions. The table below is computed on that published basis, not quoted from Cashalo, for the amounts and terms the published ranges allow:",
+          "Each cell is principal plus 0.4 percent of principal times the number of days. The per month framing is the one to remember: every extra 30 days costs another 12 percent of the amount borrowed. A 10,000 peso loan stretches from 90 days to 180 days adds 3,600 pesos of charges. A 13,000 peso loan taken at the 180 day maximum carries 9,360 pesos of charges on top of 13,000 borrowed."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Amount",
+            "61 days",
+            "90 days",
+            "120 days",
+            "180 days"
+          ],
+          "rows": [
+            [
+              "1,000 pesos",
+              "1,244",
+              "1,360",
+              "1,480",
+              "1,720"
+            ],
+            [
+              "5,000 pesos",
+              "6,220",
+              "6,800",
+              "7,400",
+              "8,600"
+            ],
+            [
+              "10,000 pesos",
+              "12,440",
+              "13,600",
+              "14,800",
+              "17,200"
+            ],
+            [
+              "13,000 pesos",
+              "16,172",
+              "17,680",
+              "19,240",
+              "22,360"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the effective annual really is",
+        "paragraphs": [
+          "The 144 percent maximum APR printed in the listings describes the annualized daily cost, but a Cashalo cash loan is a single payment loan: you receive the full amount once and repay everything once, on one due date. The effective annual rate that a payoff plan should compare against other debts is therefore the term return compounded over a year, and it is computed, not published, from the published structure:",
+          "The counterintuitive direction is real: the longest term has the lowest effective annual rate because the same daily price has more time to compound per peso of total cost, yet the 180 day loan still costs 72 percent of the principal in absolute charges, the most money of any term. Cheaper per year, more expensive in pesos.",
+          "Against the rest of the series: the BSP caps credit card monthly interest at 3 percent, an effective 42.58 percent a year, retained at the October 2026 review. The shortest published Cashalo term computes to an effective annual about 6.3 times that card cap. GCash GLoan, the other big app lender benchmark this series has computed, lands between 47.7 and 270.6 percent effective annual depending on its published monthly band and fees. Cashalo at its published rate sits inside that GLoan band and far above any bank personal loan in this series, several of which compute under 35 percent effective.",
+          "The practical reading: a Cashalo loan is a short bridge priced like one. It is not the most expensive structure a Filipino borrower can legally hold, but nothing about the 12 percent monthly figure is a rounding error, and the single payment structure means the entire bill, principal plus charges, lands on one due date rather than spreading into installments."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Term",
+            "Charges as percent of principal",
+            "Effective annual (computed)"
+          ],
+          "rows": [
+            [
+              "61 days",
+              "24.4 percent",
+              "269.3 percent"
+            ],
+            [
+              "90 days",
+              "36.0 percent",
+              "248.0 percent"
+            ],
+            [
+              "120 days",
+              "48.0 percent",
+              "229.5 percent"
+            ],
+            [
+              "180 days",
+              "72.0 percent",
+              "200.3 percent"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The SEC rate cap: which Cashalo loans it protects",
+        "paragraphs": [
+          "The caps table on Cashalo's own rate cap page, published for rules starting April 1, 2026:",
+          "The page states the caps apply to new, renewed, or restructured loans from April 1, 2026 that meet all three conditions: 10,000 pesos or less, 4 months or shorter, no collateral, general purpose. Cashalo's own example of the last cap is explicit: borrow 1,000 and you will never pay more than 1,000 in charges on top of it.",
+          "Mapping those conditions onto Cashalo's published ranges shows the cap's edges, and this is the part no search result currently spells out. Cashalo's published terms run 61 to 180 days, and the cap covers terms of 4 months or shorter, which is 120 days on the calendar convention the published 12 percent band itself uses. So:",
+          "A 10,000 peso loan at 120 days pays 4,800 pesos of charges at the published rate, which is inside both the 12 percent monthly cost line and the 100 percent total line. The same amount at 180 days pays 7,200 pesos of charges, 72 percent of principal, still under the 100 percent line but outside the circular's protection window entirely. And a 13,000 peso loan, the top of the published range for good paying customers, is never cap covered because the amount alone disqualifies it. The lender's disclosure still prints 144 percent maximum APR across the range, and Cashalo's rate cap page commits to the rules in one line: yes, always.",
+          "One more published anchor on the regulatory side: the help center's pricing article states Cashalo's rates and fees are aligned with SEC Memorandum Circular No. 3, Series of 2022, and BSP Circular No. 1133, Series of 2021, with the MC 14 caps layered on top for qualifying short term loans from April 1, 2026."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan",
+            "Inside the SEC cap?"
+          ],
+          "rows": [
+            [
+              "10,000 pesos or less, 61 to 120 days",
+              "Yes: all four caps apply"
+            ],
+            [
+              "10,000 pesos or less, 121 to 180 days",
+              "No: the term exceeds 4 months"
+            ],
+            [
+              "10,001 to 13,000 pesos, any term",
+              "No: the amount exceeds 10,000"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Requirements, briefly",
+        "paragraphs": [
+          "The application itself has its own guide in this series, so this section carries only the eligibility facts that decide whether a rate quote can exist for you at all. Cashalo's help center states the gates: 18 or older, a Filipino citizen, and a regular income from employment, business, or self-employment, with working students who have part time jobs eligible and Filipinos working abroad eligible once the app is installed in the Philippines. One valid government ID from a published list: PhilSys National ID, Philippine passport, UMID, SSS ID, or Philippine driver's license. Proof of income documents are named per employment type, and the help center marks the extra documents on the Submit more info screen as optional, to be skipped when they do not apply. The disbursement account must be yours: a bank account or a fully verified GCash or Maya wallet whose number matches your Cashalo signup number. There is no fee or downpayment to apply; the help center repeats that anyone offering to apply for you, or asking for a fee to release a loan, is running a scam.",
+          "Approval is subject to review, and the ceiling is capped for good paying customers at 13,000 pesos on the site's own language, so a first offer can land well below it. The cash loan site page also lists the current product siblings: the Cash Loan at up to 13,000 and the Cashalo Credit Line, covered below, which changes the comparison set entirely."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Timing: what the pages publish about speed",
+        "paragraphs": [
+          "Three published speed claims exist and they do not contradict, but they measure different things. The cash loan page's FAQ: approval as fast as 1 working day, with proceeds credited in 1 to 3 days. The application banner: minimum disbursement time is typically less than 24 hours, with processing time varying per user depending on cut off. The store listings: disbursement via GCash, Maya, GoTyme, BPI, BDO and other banks and e-wallets in real time. The consistent reading: the decision is same or next working day, the money moves in real time once released, and the 1 to 3 day window is the site's conservative end to end figure. None of these is a guarantee, and the help center states plainly that every application is assessed by a system that cannot promise approval in advance."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Repayment: one due date, many channels",
+        "paragraphs": [
+          "The repayment structure is a single payment: the due date is shown in the app before you confirm, and the help center's repayment article states the early payment rule in one line: you can pay early, in full or in part, at any time, and paying early helps you avoid late fees. The biller name is CASHALO everywhere, with your Loan ID and registered mobile number as the identifiers.",
+          "The channels, from the help center's own how to pay article:",
+          "Two operational lines are worth knowing before choosing a channel. Some 7-Eleven branch payments post until the next business day, up to 3 days over a weekend or holiday, so keep the receipt until the payment shows in the app. And from November 15, 2026, virtual accounts can no longer be used to pay a Cashalo loan; any older guide that describes paying through a virtual account number is describing a retired rail."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Channel",
+            "Path"
+          ],
+          "rows": [
+            [
+              "GCash, Maya, ShopeePay, GoTyme, Maribank, PalawanPay, Cebuana Xpress",
+              "Bills payment, biller CASHALO"
+            ],
+            [
+              "7-Eleven",
+              "Cliqq kiosk: Pay Bills, Loans, CASHALO, then the cashier"
+            ],
+            [
+              "ECPay outlets",
+              "Over the counter"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Paying late: what the published rules say",
+        "paragraphs": [
+          "The late fee starts if the loan is not fully paid by the due date. The help center's penalty article describes the mechanics without a peso table: late penalties are charged on the amount that is past due, at the rate in your loan agreement, until you pay or the maximum set by your loan agreement and SEC rules is reached. For loans inside the SEC cap window, that maximum is 5 percent per month on the overdue amount. The same article names the one lever that always works: even a partial payment lowers your balance and the fee that builds on it.",
+          "The 100 percent total charges cap makes the worst case computable for covered loans. A 2,000 peso loan can never accumulate more than 2,000 pesos in interest, fees, and penalties combined, so the maximum total repayment on that loan is 4,000 pesos, however long it drags. That ceiling is the single most borrower friendly published rule in this series' lending app set, and it is also the reason the term cap matters: a 13,000 peso loan, never cap covered, has no such published total line, only the 144 percent maximum APR and whatever its agreement states.",
+          "On collections conduct, the help center states that overdue loans are followed up by the team, that loan details stay confidential and are not discussed with family, friends, or employers, and that borrowers worried about how they are being contacted should report the date, time, and number through the app."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Is Cashalo legit?",
+        "paragraphs": [
+          "The legitimacy checklist reads clean on every layer that can be checked publicly. Entity: Paloo Financing, Inc., SEC Registration No. CS201800209, Certificate of Authority No. 1162, printed on the lender's own site footer and repeated in both store listings. Regulator: the SEC, with the lending arm's query email published on the footer. Data: NPC regulated language and encrypted transit declarations in the Play data safety section. Credit reporting: the listings state the app continuously shares good borrower standing with the CIC. Scale: 10M+ downloads and hundreds of thousands of reviews, which proves distribution, not safety, but the store age combined with the registration block rules out the fly by night pattern this series warns about.",
+          "Two legitimacy adjacent notes belong here. First, the best protection in this cluster is Cashalo's own anti scam line, repeated across its help center: never send money to a personal account or personal GCash number, never pay a fee to apply or to release a loan, and treat anyone asking for your OTP, password, or PIN as a scam. Second, a lender being legit is not a statement that its credit is cheap: this guide's effective annual table is the honest cost of that legitimacy, and 200 to 270 percent a year is expensive money by any measure."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where the search results mislead",
+        "paragraphs": [
+          "The current page one results for this cluster carry a striking amount of dead data, all checked against the primary sources on December 21, 2026:",
+          "The pattern across all three is the same one this series documents on GCredit and UnionBank: an app lender's pricing moved, the reviews did not. Every rate figure above should be read against the two stores' own disclosure screens, which refresh with each release, the most recent dated December 15, 2026 on Play."
+        ],
+        "bullets": [
+          "ploan.ph's Cashalo page publishes an entire retired disclosure: a starting interest rate of 3.95 percent annual, an APR band of 3.95 to 49.68 percent, loan amounts of 1,000 to 10,000, terms from 15 to 45 days, an age gate of 21 plus, and a worked sample using a 0.3 percent daily service fee that totals 2,900 pesos on the 2,000 over 90 days example. The live store listings and site publish none of these figures: no annual rate band, terms of 61 to 180 days, amounts to 13,000, age 18 plus, a 0.2 percent daily service fee, and a 2,720 peso total on the same example. The same page's cons list calls the cost up to 5 percent monthly, which is the SEC late penalty cap, not the interest rate, and states the maximum loan is only 7,000 pesos, which no live Cashalo page states.",
+          "loanappreview.com's Cashalo review states a loan range of 1,000 to 25,000 pesos, an age requirement of 21 years or above, and an overall 25,000 peso ceiling reached across repeat loans. The 25,000 figure matches an older iOS era disclosure that the current App Store listing no longer carries: read in a live browser on December 21, 2026, the App Store prints the same 13,000 ceiling, 61 to 180 day terms, and 144 percent maximum APR as the Play listing. The 21 plus age contradicts the help center's 18 or older line. The page also quotes first, second, and third loan offer ranges as borrower reported patterns; Cashalo publishes no such ladder.",
+          "comparita.ph's Cashalo review states that unlike some competitors Cashalo requires income documents. The help center marks the Submit more info documents as optional and to be skipped when they do not apply; income documents beyond the profile are requestable, not a published requirement for every applicant."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The Credit Line: the 0 percent product nobody compares",
+        "paragraphs": [
+          "Cashalo's homepage currently lists a second product, and it changes every comparison on this page when it applies. The Cashalo Credit Line offers up to 200,000 pesos of spending limit usable at QR Ph merchants, with one monthly bill, and the published pricing line is stark: pay your monthly bill in full by the 15th for 0 percent interest, with no processing, annual, monthly, or transaction fees. The homepage marks it as available for new Cashalo customers, with the offer shown in the app.",
+          "The comparison rule falls straight out of the published numbers. As a revolving charge paid in full monthly, the Credit Line is the cheapest published credit on this page, at zero. The Cash Loan, at 12 percent of principal per 30 days with a single payment due date, is the expensive side of the same app. The mistake to avoid is carrying one product's habits into the other: the Credit Line rewards paying the monthly bill in full before the 15th, and the Cash Loan rewards the shortest term your paydays can cover, because every extra 30 days costs 12 percent of principal."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The payoff math",
+        "paragraphs": [
+          "Where a Cashalo balance belongs in a payoff order is computable from the published structure. A 10,000 peso cash loan at the 90 day term costs 3,600 pesos of charges, 36 percent of principal, due in one payment. The same 10,000 on a credit card at the BSP cap accrues about 306 pesos in the first month, on a declining balance with installments. The Cashalo bill is roughly 12 times the card's first month bill, and it is all due at once.",
+          "That produces the ranking this series uses: an unpaid Cashalo loan near its due date is not just expensive, it is lumpy, and a missed due date starts a 5 percent monthly penalty on the overdue amount on top of the accrued price. In avalanche terms the annualized rate already puts it near the top of any Filipino debt stack; in cash flow terms the single due date adds a timing risk no installment lender carries. Pay it before it becomes late, and if the choice is between paying Cashalo late or carrying a cheaper balance one more cycle, the published numbers say pay Cashalo."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Cashalo legit?",
+        "a": "Yes on every publicly checkable layer: Paloo Financing, Inc. is SEC registered with Registration No. CS201800209 and Certificate of Authority No. 1162, printed on cashalo.com and both store listings; the app reports borrower standing to the CIC; and the Play data safety section declares encrypted transit and no third party data sharing. Legit does not mean cheap: the published rate structure computes to 200 to 270 percent effective annual by term."
+      },
+      {
+        "q": "What is the interest rate on Cashalo?",
+        "a": "The published structure is 0.2 percent daily interest plus a 0.2 percent daily service fee, which the listings summarize as a 0.4 percent daily EIR, 12 percent monthly EIR, and a maximum APR of 144 percent including all fees. For loans of 10,000 pesos or less and 4 months or shorter, SEC Memorandum Circular No. 14 (2025) caps the total monthly cost at 12 percent and the monthly interest at 6 percent, effective April 1, 2026. Your binding number is the one shown on your own offer screen before you confirm."
+      },
+      {
+        "q": "How much can I borrow from Cashalo?",
+        "a": "The published range is 1,000 to 13,000 pesos, with the site's own language capping the top at good paying customers and loan approval subject to review. First offers are typically smaller than the ceiling and no published ladder states how a limit grows. The 25,000 and 7,000 maximums circulating in review pages match no live Cashalo page."
+      },
+      {
+        "q": "What happens if I pay Cashalo late?",
+        "a": "A late fee starts when the loan is not fully paid by the due date, charged on the amount past due at the rate in your loan agreement, capped for covered loans at 5 percent per month on the overdue amount. On loans inside the SEC cap window, all charges combined can never exceed 100 percent of what you borrowed, so a 2,000 peso loan can never cost more than 4,000 pesos total. Partial payments lower the balance the fee builds on, and Cashalo states it will not discuss your loan with family, friends, or employers."
+      },
+      {
+        "q": "How do I pay a Cashalo loan?",
+        "a": "Through bills payment in GCash, Maya, ShopeePay, GoTyme, Maribank, PalawanPay, or Cebuana Xpress with biller CASHALO, over the counter at 7-Eleven through the Cliqq kiosk and cashier, or at ECPay outlets, always with your Loan ID and registered mobile number. You can pay early, in full or in part, at any time. Virtual accounts stopped working for Cashalo payments on November 15, 2026."
+      },
+      {
+        "q": "How fast does Cashalo release the money?",
+        "a": "As published: approval as fast as 1 working day with proceeds credited in 1 to 3 days on the cash loan page, disbursement typically less than 24 hours on the application banner, and real time crediting to GCash, Maya, GoTyme, BPI, BDO and other banks and e-wallets on the store listings. Every application is still individually assessed and approval is not guaranteed."
       }
     ],
     "ctaLead": "See what your debt costs per month, free",
