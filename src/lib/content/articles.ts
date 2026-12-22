@@ -9954,4 +9954,307 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See what your debt costs per month, free",
     "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "digido-loan-cost",
+    "title": "Digido Interest Rate: What a Digido Loan Really Costs",
+    "description": "Digido publishes a 0 percent first loan and a 36 percent maximum APR on repeat loans of 1,000 to 25,000 pesos over 90 to 180 days, with a 250 peso processing fee included and a 15 day interest free window. The official sample reproduced, the effective annual cost computed, the SEC cap bands mapped, and the invented review figures named.",
+    "kicker": "The published rates, and the reviews that invented theirs",
+    "tldr": "Digido's Google Play listing publishes a 0 percent first loan and a 36 percent maximum APR on repeat loans of 1,000 to 25,000 pesos over 90 to 180 days, with a 250 peso processing fee included in the total and a 15 day interest free window. This guide reproduces the official sample, computes the effective annual cost, and names the invented figures in the reviews.",
+    "sections": [
+      {
+        "heading": "What Digido is, and who is behind it",
+        "paragraphs": [
+          "Digido is operated by Digido Finance Corp., a financing company regulated by the Securities and Exchange Commission. The entity block is consistent across every live source checked for this guide: the site footer and the info page print SEC Registration No. CS202003056 and Certificate of Authority No. 1272, and the Play listing repeats the same two numbers in its operator line. The footer also prints the support channels: support@digido.ph, (02) 8876 8484 and 0917 307 3081, contact time Monday to Friday, 8am to 5pm, plus the SEC's own contact center line and query email for verifying lenders.",
+          "The Play listing, rendered live on December 22, 2026, shows 5M+ downloads and a 3.5 rating on about 64,900 reviews, with the listing last updated on October 28, 2025. The registered address on the listing is Units P107003R, P107007R and P107008R, Level 7, Cyberpark Tower 1, 60 General Aguinaldo Avenue, Cubao, Quezon City. The site's own footer links to the SEC's List of Recorded Online Lending Platforms as its registration evidence; that SEC page sits behind a bot wall that returned 403 to scripted fetches on the verification date, so membership on the list is cited from the lender's own link, and the registration numbers above remain the checkable public anchor.",
+          "One store fact matters before any rate discussion: the iOS side of this app is currently dark. A search of the App Store's public API for the Philippines on December 22, 2026 returns no official Digido Finance app at all; the top hit for the name is a different product called Digido Cash published by PLPI FINANCE, INC., a name collision of exactly the kind that earns fake app advisories in this cluster. Anyone shopping for this lender on iPhone should treat any Digido named app as unverified until it resolves to Digido Finance Corp., and the Android listing as the only store disclosure verifiable today."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The published cost: three sources, three shapes",
+        "paragraphs": [
+          "The price of a Digido loan is published in three places, and they do not read the same way:",
+          "Three published conflicts sit inside that table, and each one changes what a borrower should expect. First, the interest free window: the site's headline says 7 days, the store's representative example says 15 days, and the info FAQ states the 0 percent with no day count at all. Second, the rate ceiling: the site's own FAQ caps regular customer pricing at 1.5 percent per day, which computes to 45 percent in a 30 day month and 547.5 percent annualized on simple interest, while the store listing caps everything at 36 percent APR per annum. A 1.5 percent per day figure and a 36 percent per annum figure cannot both describe the same loan; the store disclosure is the regulated document, the site line is the looser one. Third, the term floor: the Play listing states a 90 day minimum period, while the info page's cooling-off answers describe a 3 business day cancellation window and the site homepage advertises 4 minute funding, neither of which changes the published minimum term of the loan itself.",
+          "What no source publishes is a rate table. The store's floating band means your actual rate is set per offer, and the info page says the repayment amount is available in the credit calculator before you apply. The binding number is the one on your own offer screen."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Source",
+            "What it publishes"
+          ],
+          "rows": [
+            [
+              "Play listing",
+              "Minimum APR 0 percent, first online peso loan only; Maximum APR 36 percent; minimum period 90 days; maximum period 180 days; all applicable fees, including a processing fee of 250 pesos, already included in the total cost of loan"
+            ],
+            [
+              "Play listing, representative example",
+              "The first 15 days carry 0 percent per day; the next 165 days carry a floating rate from 0 to 36 percent per annum"
+            ],
+            [
+              "digido.ph homepage",
+              "First loan with 0 percent interest rate for 7 days; up to 25,000 pesos for up to 180 days for repeated loans"
+            ],
+            [
+              "digido.ph info page",
+              "New customers: the interest rate is 0 percent. Regular customers: the rate depends on the term and amount, but does not exceed 1.5 percent per day"
+            ],
+            [
+              "digido.ph info page",
+              "Loanable amount 1,000 to 25,000 pesos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The worked sample, reproduced exactly",
+        "paragraphs": [
+          "The Play listing publishes one worked example: you apply for 20,000 pesos and choose repayment over 6 months, your monthly payments will be only 5,000 pesos per month, and your total cost of the loan will be 23,850 pesos, with all applicable fees, including a processing fee of 250 pesos, already included in the total cost.",
+          "The total computes exactly, but not against the monthly payment the same sentence quotes. The listing's stated formula is: amount to be returned equals loan amount plus overpayment amount, where the overpayment equals the loan amount times the loan period times the rate. On the published 36 percent maximum APR, that is 3 percent of the original principal per month, flat: 20,000 times 0.03 times 6 months equals 3,600 pesos of interest, plus the 250 peso processing fee, for an overpayment of 3,850 and a total of 23,850. The published total reconciles to the peso on the published maximum rate and the published fee.",
+          "The monthly payment line does not reconcile: 23,850 over 6 months is 3,975 pesos per month, not the 5,000 the sentence quotes. A 5,000 monthly payment for 6 months returns 30,000, which would imply 10,000 pesos of overpayment, an 8.33 percent monthly flat rate, and an effective cost far above the 36 percent ceiling the same listing prints. This is the lender's own worked example contradicting itself inside one sentence, and it is worth knowing before trusting any single number in an app store listing."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The cost table at the published maximum (computed)",
+        "paragraphs": [
+          "Because the published formula is flat, every cost scales linearly with amount and months. The table below is computed on the published basis, the 36 percent maximum APR as 3 percent of the original principal per month plus the 250 peso processing fee, for the amounts and terms the published ranges allow. Digido publishes no such table:",
+          "Each cell is principal plus 3 percent of principal per month plus the 250 peso fee. Two readings matter. The per month framing: every extra 30 days costs another 3 percent of what you borrowed, so a 25,000 peso loan stretched from 90 to 180 days adds 2,250 pesos. The small loan framing: the flat 250 peso fee is a quarter of a 1,000 peso loan, which is why the smallest loans carry the highest relative costs in this table.",
+          "The representative example's 15 day interest free window trims that same 3 percent monthly rate for half a month: 150 pesos on a 10,000 peso loan, 300 pesos on the 20,000 sample. Whether the window applies to your offer is a term of your own agreement, not a published guarantee; the listing's worked example charges all 6 months."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Amount",
+            "3 months (90 days)",
+            "4 months (120 days)",
+            "6 months (180 days)"
+          ],
+          "rows": [
+            [
+              "1,000 pesos",
+              "1,340",
+              "1,370",
+              "1,430"
+            ],
+            [
+              "5,000 pesos",
+              "5,700",
+              "5,850",
+              "6,150"
+            ],
+            [
+              "10,000 pesos",
+              "11,150",
+              "11,450",
+              "12,050"
+            ],
+            [
+              "25,000 pesos",
+              "27,500",
+              "28,250",
+              "29,750"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the effective annual really is",
+        "paragraphs": [
+          "The 36 percent maximum APR describes a flat add on: interest accrues on the original principal every month even as your outstanding balance falls with each payment. The effective annual rate on the money you actually hold is therefore computed, not published, and it lands well above the printed figure:",
+          "Each effective figure solves the installment stream that repays 20,000 style principal with equal monthly payments; on the published 20,000 over 6 months example, the payment stream of 3,975 pesos per month computes to 5.27 percent effective monthly, an 85.3 percent effective annual, and a 63.29 percent nominal APR. The pattern is the flat rate trap this series has now measured on three lenders: the printed rate understates the effective cost because you service interest on money you have already repaid. Loans of 1,000 pesos are the extreme case, where the 250 peso fee alone pushes the effective annual above 260 percent.",
+          "Against the rest of the series: the BSP caps credit card monthly interest at 3 percent, an effective 42.58 percent a year, retained at the October 2026 review. GCash GLoan, the biggest app lender benchmark, computes between 47.7 and 270.6 percent effective annual across its published band. Cashalo's cash loan publishes a 144 percent maximum APR and computes to 200 to 269 percent effective by term. Digido at its published maximum sits below Cashalo's published ceiling and above the card cap by roughly a factor of two, with the first loan at 0 percent as the cheapest published money in this series' lending app set, if it is repaid on time."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan",
+            "Months",
+            "Total cost (computed)",
+            "Effective monthly (computed)",
+            "Effective annual (computed)"
+          ],
+          "rows": [
+            [
+              "5,000 pesos",
+              "3",
+              "5,700",
+              "6.85 percent",
+              "121.4 percent"
+            ],
+            [
+              "5,000 pesos",
+              "6",
+              "6,150",
+              "6.26 percent",
+              "107.1 percent"
+            ],
+            [
+              "10,000 pesos",
+              "3",
+              "11,150",
+              "5.65 percent",
+              "93.3 percent"
+            ],
+            [
+              "10,000 pesos",
+              "6",
+              "12,050",
+              "5.60 percent",
+              "92.4 percent"
+            ],
+            [
+              "25,000 pesos",
+              "3",
+              "27,500",
+              "4.92 percent",
+              "78.0 percent"
+            ],
+            [
+              "25,000 pesos",
+              "6",
+              "29,750",
+              "5.21 percent",
+              "83.9 percent"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The SEC rate cap: which Digido loans it protects",
+        "paragraphs": [
+          "The relevant rulebook is SEC Memorandum Circular No. 14 (2025), in force for new, renewed, and restructured loans from April 1, 2026, which caps covered loans at 6 percent monthly interest, 12 percent total monthly cost including fees, 5 percent monthly late penalties, and total charges that can never exceed 100 percent of what you borrowed. The caps apply to loans of 10,000 pesos or less, terms of 4 months or shorter, no collateral, general purpose.",
+          "Mapping those conditions onto Digido's published ranges shows the edges. Digido's published terms run 90 to 180 days, and the cap window closes at 4 months, which is 120 days on the calendar convention the published 12 percent band uses:",
+          "The published maximum structure sits comfortably inside the caps where they apply. A 10,000 peso loan at 120 days under the published maximum carries 1,450 pesos of interest and fees, 14.5 percent of principal, far under the 100 percent total line, and its computed effective monthly cost of 5.65 percent is under the 12 percent monthly cost cap. The 100 percent worst case line therefore also holds: a covered Digido loan can never accumulate more than its own principal in combined charges, however long it drags."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Loan",
+            "Inside the SEC cap window?"
+          ],
+          "rows": [
+            [
+              "10,000 pesos or less, 90 to 120 days",
+              "Yes: all four caps apply"
+            ],
+            [
+              "10,000 pesos or less, 121 to 180 days",
+              "No: the term exceeds 4 months"
+            ],
+            [
+              "10,001 to 25,000 pesos, any term",
+              "No: the amount exceeds 10,000"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Requirements, disbursement, and the cooling off window",
+        "paragraphs": [
+          "The published eligibility gates are short. From the Play listing and the info page: a Filipino citizen aged 21 to 70 with a valid government ID and an active mobile number. One valid ID is the only requirement; the info page adds that supporting documents like a payslip, COE, ITR, company ID, or DTI registration for the self employed will help your approval chances, and that repeat borrowers can be approved automatically with no new documents unless validation requires them. The homepage adds that loans are available even without bank accounts, which the disbursement rail supports.",
+          "Disbursement, as published: the site's how to take page offers a bank account, an e wallet, or remittance centers, and the info page states the money is sent immediately after signing the contract, with arrival depending on your bank at 1 to 2 days, and GCash transfers taking no more than 24 hours within working days. The homepage's in only 4 minutes line is a marketing claim about approval speed, not a published disbursement guarantee.",
+          "The cooling off window is the most borrower friendly published term in this cluster, and almost no review page mentions it. The info page states it plainly: every loan has a cooling off period of 3 business days from the date of execution of the loan agreement, and loans under the First Loan For Free program get an extended window of up to 7 days. Cancelling inside the window requires returning the full loan amount with no interest, penalties, surcharges, or pre termination fees, only reasonable or actual processing or handling costs. Cancelling does not damage your credit if you return the full amount on time, reapplying after a cancellation can trigger a new credit check, and once the window closes the loan is fully binding with the agreed interest and fees."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Repayment: the published channels",
+        "paragraphs": [
+          "The Play listing's repayment list: 7-Eleven, Cebuana or Bayad center, over the counter at UnionBank, and online banking of other banks. The site's info page adds the in account rails: paying by bank card from the Active loans section of your digido.ph account, a Trustly flow, and a cash route where you print a payment order and pay at any nearby bank, with the warning that bank transfers sometimes take about 5 days and the advice to send the proof of payment to support@digido.ph to prevent delays. The homepage adds pay your loan via the link as the short version.",
+          "Two operational cautions come straight from the published text. Some banks make transfers within 5 business days, so an on time payment needs an early payment or a faster rail. And if money sent to a wrong account bounces back to Digido, the info page states it returns to the service within 2 weeks, after which the loan is cancelled without interest or commission and you can reapply with corrected bank details."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Paying late: what is and is not published",
+        "paragraphs": [
+          "Digido's own channels publish no late fee number anywhere this guide could fetch. The Play listing's disclosure block contains no late charge line. The info page's closest statements are the cooling off terms and a general collection conduct answer stating that Digido works in accordance with SEC rules, plus the offer line that no other charges will be applied if you pay in time. For loans inside the SEC cap window, the published regulatory ceiling is 5 percent per month on the overdue amount, and the 100 percent total charges line caps the lifetime bill at twice the principal.",
+          "That silence matters because review pages fill it. One page one review publishes a late payment fee of 1 percent per day of the overdue amount, which compounds to 365 percent a year and has no matching line on any Digido surface. Treat any specific late fee figure attached to this lender as unverified unless it comes from your own loan agreement, which the store listing itself directs you to study in the Disclosure Statement before proceeding."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Is Digido legit?",
+        "paragraphs": [
+          "The legitimacy checklist reads clean on every layer that can be checked publicly. Entity: Digido Finance Corp., SEC Registration No. CS202003056, Certificate of Authority No. 1272, printed identically on the site footer, the info page, and the Play listing's operator line. Regulator contact: the SEC contact center and query email printed on the footer, with the SEC's recorded platforms list linked as evidence. Scale: 5M+ downloads and about 64,900 reviews, which proves distribution, not safety, but rules out the fly by night pattern. Conduct signals in the store reviews: the developer replies to complaints with a support email and a landline, and the recurring complaint theme, balances that keep growing with daily interest on past due accounts, matches how the listing's own daily interest structure works rather than an undisclosed fee.",
+          "Two legitimacy adjacent notes belong here. First, the iOS gap: the official app is currently absent from the Philippines App Store search, and the name is live on a different publisher's app, so iPhone users should install nothing until the publisher line reads Digido Finance Corp. Second, legit does not mean cheap: the effective annual table above is the honest price of that legitimacy, 78 to 121 percent a year on the mid range loans at the published maximum, against a 42.58 percent card cap."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where the search results mislead",
+        "paragraphs": [
+          "The current page one results for this cluster carry the heaviest invention this series has measured, all checked against the primary sources on December 22, 2026:",
+          "The pattern across all three is the one this series documents on Cashalo, GCredit, and UnionBank, with the invention turned up: an app lender's pricing sits in a floating 0 to 36 percent band set per offer, and the review pages have filled the vacuum with numbers from other lenders, arithmetic errors, and figures no one published. The only current authoritative disclosure is the Play listing itself, last updated October 28, 2025."
+        ],
+        "bullets": [
+          "financing.ph's Digido page publishes an interest rate of up to 143 percent monthly and a maximum APR of 1716 percent, with a 2.5 percent processing fee, 0 day approval, and a first loan of 1,000 to 4,000 pesos at 0 percent for 7 days. A 143 percent monthly rate on a 25,000 peso loan computes to a 60,750 peso monthly payment, which is the number the page's own calculator prints, and no Digido source publishes any of these figures. The live sources publish a 36 percent maximum APR, a flat 250 peso fee, and a first loan range of 1,000 to 10,000. The 1716 percent APR is the 143 percent monthly figure multiplied by 12, not an annualized effective rate, and it is off by a factor of roughly 27 against the store listing.",
+          "clearloanph.com's Digido review publishes a subsequent loan APR of up to 146 percent, a daily interest rate of 0.4 percent per day on short term loans, a late payment fee of 1 percent per day, and a loan term of 7 to 180 days. The live Play listing caps the APR at 36 percent, states a 90 day minimum period, and publishes no late fee at all. The same page's safer alternatives table carries figures this series has already verified false on their own primary sources: a Cashalo row at 119 percent APR against Cashalo's published 144 percent maximum, a Cashalo maximum of 12,000 pesos against the published 13,000, a GCash GLoan row at 42 percent APR against GLoan's published 1.59 to 6.99 percent monthly band, and a Maya GLoan row for a product that does not exist under that name.",
+          "finatino.com's Digido review publishes a standard repeat rate of up to 11.9 percent per month, an age band of 18 to 70, and a 5 to 15 minute turnaround. The 11.9 percent monthly figure matches MoneyCat's published rate, not Digido's, an apparent lender contamination. The live sources publish 21 to 70 as the age gate."
+        ],
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The payoff math",
+        "paragraphs": [
+          "Where a Digido balance belongs in a payoff order is computable from the published structure. A 10,000 peso repeat loan at the maximum rate over 6 months costs 2,050 pesos of interest and fees on an 11 percent flat total, in five and a half monthly payments if the free window applies, six if it does not. The same 10,000 on a credit card at the BSP cap accrues about 306 pesos in the first month on a declining balance. The Digido installment bill is roughly six to seven times the card's monthly accrual at the published maximum, and the first loan, at 0 percent, is the exact opposite: free money if repaid inside the window, which makes on time repayment of the first loan the single highest value move in this cluster.",
+          "The trap to plan around is the flat formula itself. Because interest is charged on the original principal while your balance falls, every payment you make earns a higher effective return than the printed 36 percent suggests: repaying a 10,000 peso, 6 month loan early cuts charges at 3 percent of principal per month saved, an effective return far above any savings account in this series. And the silence on late fees cuts the other way: past due, your balance grows on a daily interest basis per the developer's own store replies, the 5 percent monthly SEC penalty cap applies on covered loans, and the 100 percent total line is the only published ceiling."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Digido legit?",
+        "a": "Yes on every publicly checkable layer: Digido Finance Corp. prints SEC Registration No. CS202003056 and Certificate of Authority No. 1272 on its site footer, info page, and Play listing operator line, the footer links to the SEC's recorded platforms list, and the app shows 5M+ downloads with developer replies to store complaints. Legit does not mean cheap: at the published maximum the effective annual cost computes to 78 to 121 percent on mid range loans. Note the iOS app is currently absent from the Philippine App Store search and the Digido name is live on another publisher's app."
+      },
+      {
+        "q": "What is the interest rate on Digido?",
+        "a": "The Play listing publishes a minimum APR of 0 percent, first online peso loan only, and a maximum APR of 36 percent per annum, with rates floating between per offer after the first 15 days. The site's info FAQ separately states regular customer rates do not exceed 1.5 percent per day, a figure that contradicts the store ceiling. Your binding number is the rate on your own offer screen before you confirm."
+      },
+      {
+        "q": "How much can I borrow from Digido?",
+        "a": "The published range is 1,000 to 25,000 pesos, with first loans capped at 10,000 and the full 25,000 available to loyal and repeating customers, over terms of 90 to 180 days. The installment loan is only available to repeat borrowers who have paid a first loan in full."
+      },
+      {
+        "q": "What happens if I pay Digido late?",
+        "a": "No late fee number is published on any Digido surface; the store listing directs you to the Disclosure Statement, and the site says no other charges apply if you pay on time. On loans inside the SEC cap window, late penalties are capped at 5 percent per month on the overdue amount and total charges can never exceed 100 percent of the principal, so a 10,000 peso covered loan can never cost more than 20,000 pesos in total. The 1 percent per day figure in one review page is published by nobody."
+      },
+      {
+        "q": "How do I cancel a Digido loan?",
+        "a": "Every loan has a cooling off period of 3 business days from signing, extended to 7 days under the First Loan For Free program. Return the full loan amount and you owe no interest, penalties, or surcharges, only reasonable or actual processing costs. After the window closes the loan is fully binding, and reapplying after a cancellation can trigger a new credit check."
+      },
+      {
+        "q": "How do I pay a Digido loan?",
+        "a": "Through your account on digido.ph by bank card or Trustly, over the counter at 7-Eleven, Cebuana, or Bayad center, at UnionBank counters, or by online banking from other banks. Cash payers print a payment order and pay at any bank, and since some transfers take about 5 days, send the proof of payment to support@digido.ph to avoid late processing."
+      }
+    ],
+    "ctaLead": "See what your debt costs per month, free",
+    "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
 ];

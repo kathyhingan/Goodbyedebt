@@ -184,6 +184,7 @@ const groupMeta: {
       "unionbank-personal-loan-interest-rate",
       "gcredit-limit-gscore",
       "cashalo-loan-cost",
+      "digido-loan-cost",
     ],
   },
   {
