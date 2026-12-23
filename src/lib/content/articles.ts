@@ -10257,4 +10257,262 @@ export const ARTICLE_LIST: GuideArticleData[] = [
     "ctaLead": "See what your debt costs per month, free",
     "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
   },
+  {
+    "slug": "moneycat-loan-cost",
+    "title": "MoneyCat Loan Cost: The 0% First Loan and the 11.9% Repeat Rate",
+    "description": "MoneyCat publishes a 0 percent first loan and an 11.9 percent monthly repeat rate with a 145 percent maximum APR, while its own homepage publishes three different term ranges. The cost table computed, the SEC cap bands mapped, and the invented and retired numbers named.",
+    "kicker": "The 0 percent first loan, and the price of the second",
+    "tldr": "MoneyCat publishes a 0% interest, no fee first loan and a repeat rate of 11.9% per month with a maximum APR of 145%. Its own homepage disagrees with itself on the term: the hero says up to 180 days, the product cards say 3 to 6 months, and the FAQ says 7 to 30 days. The caps are mapped and the math checked.",
+    "sections": [
+      {
+        "heading": "What MoneyCat publishes about its cost today",
+        "paragraphs": [
+          "MoneyCat Financing Inc. runs moneycat.ph, and every load-bearing number in this section was read live on the site on December 23, 2026. The hero banner promises up to 20,000 pesos, repayment of up to 180 days, money as fast as 5 minutes, and interest as low as 0%. The product cards directly below narrow that down: a loan term of 3 to 6 months, a loan amount of 500 to 20,000 PHP, interest rates of 11.9% per month, and a maximum APR of 145%.",
+          "Those two blocks already disagree. A 3 to 6 month term is roughly 91 to 180 days, and the hero's \"up to 180 days\" only fits the far end of the cards' own window. The conflict deepens in the site's FAQ. The question \"How long are the terms available?\" is answered, in the site's own words: \"Our loan terms available are from 7 days up to 30 days. You may request your desired term but please note that your request is subject to approval based on our system evaluation and credit scoring.\"",
+          "So on a single page, on the same day, MoneyCat publishes three term ranges: up to 180 days, 3 to 6 months, and 7 to 30 days. The binding number is the one in the Disclosure Statement the borrower receives before accepting the loan, as the site's own terms and conditions state. But a shopper comparing lenders from the public pages cannot know which term range applies, and the term changes the price dramatically at a flat monthly rate.",
+          "The rate block is consistent everywhere it appears: 11.9% per month, maximum APR = 145%. The first-loan offer is also consistent: the FAQ answers \"What is the interest rate and charges?\" with \"we offer loans for our first-time borrowers with 0% interest and no processing fee,\" and repeat borrowers are pointed to the terms and conditions and the disclosure statement."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The term conflict on MoneyCat's own pages",
+        "paragraphs": [
+          "The 7 to 30 day FAQ answer and the 3 to 6 month product cards cannot both describe the standard product. The series has watched aggregator pages resolve this conflict for themselves, and each one resolved it differently, which is exactly why the raw pages matter.",
+          "Fastloans.ph, in a review last updated December 14, 2026, tells its readers the site \"is inconsistent: the FAQ says 7 to 30 days, the calculator offers 10, 20 or 30 days, and other sections mention up to 180 days or 3 to 6 months,\" and concludes that the due date in the disclosure statement is the one that counts. That is the correct instinct, and it matches what the live pages show.",
+          "Moneynow.ph, in a review with sources checked September 22, 2026, describes a homepage FAQ that \"gives terms of 65 to 180 days,\" a fourth range that does not appear anywhere on the live homepage on the December 23, 2026 read. Either the FAQ text moved between September and December or the reviewer read a different element. Both are possible; only the dated reads prove the drift, and the drift itself is the finding.",
+          "There is also a retired layer. Moneynow's September read documents an older FAQ page, still live at that time but out of the menu, quoting terms of 7 to 28 days, first loans of 1,000 to 3,800 pesos, interest of up to 3% a day, an overdue rate of 3% a day, and an extension fee of 7% of the loan. On the December 23, 2026 check, that legacy FAQ address no longer serves the old content: it returns the new support hub shell, and the separate mobile app page address now serves the homepage shell. The old numbers are gone from the live site, and any guide still quoting 3% a day or a 7% extension fee is quoting a retired page.",
+          "One page, four published answers across three months. None of them is invented by a competitor; all of them come from MoneyCat's own domain or from reviewers reading it."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Source and date",
+            "Term range published"
+          ],
+          "rows": [
+            [
+              "moneycat.ph hero, December 23, 2026",
+              "Up to 180 days"
+            ],
+            [
+              "moneycat.ph product cards, December 23, 2026",
+              "3 to 6 months"
+            ],
+            [
+              "moneycat.ph FAQ, December 23, 2026",
+              "7 days up to 30 days"
+            ],
+            [
+              "moneynow.ph reading the same FAQ, September 22, 2026",
+              "65 to 180 days"
+            ],
+            [
+              "moneycat.ph legacy FAQ, as read September 22, 2026, page retired by December 23",
+              "7 to 28 days"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the 0% first loan actually costs",
+        "paragraphs": [
+          "The first loan, if the offer applies and the borrower pays on the due date, costs the principal and nothing else: 0% interest and no processing fee, published in the FAQ. On a 1,000 peso first loan that is 1,000 pesos repaid. On 5,000 it is 5,000.",
+          "Three boundaries matter. First, the offer is for first-time borrowers, and the approved amount may differ from the requested amount after the site's assessment, so the 0% window can arrive smaller than hoped. Second, the interest free price holds only on time. The terms and conditions, last updated October 13, 2025, warn in section 3.3 that failure to comply with repayment \"may result in the imposition of default interest, penalties, or other applicable charges,\" plus legal action and credit bureau reporting. A 0% loan that slips stops being 0%. Third, the cancel window closes at approval: the FAQ says a loan can be cancelled \"only if your application status is still under assessment,\" because proceeds transfer to the bank account immediately on approval.",
+          "Fastloans warns its readers that \"late penalties can apply even on a 0% loan,\" which is a fair reading of the terms. What the public pages do not publish is the penalty rate itself. The 2026 site publishes no late fee percentage, no penalty schedule, and no fee table anywhere that this run could find. The binding numbers live in each borrower's disclosure statement."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "What a repeat loan costs at 11.9% a month",
+        "paragraphs": [
+          "The only public method for pricing a repeat loan is the flat monthly rate applied to the full principal for each month of the term. That is the method every page-one aggregator uses, and it reproduces their tables exactly: fastloans' 5,000 peso one month row prints 595 pesos of interest, and onlineloan's 1,000 peso ladder prints 119 per month. The table below is computed at the published maximum of 11.9% per month, flat on the principal, across the site's published amount range and both published term windows.",
+          "The monthly payment divides each total by the months: a 1,000 peso loan over 3 months is 452.33 pesos monthly; 20,000 over 6 months is 5,713.33 monthly. If the borrower's disclosure statement prices interest on the declining balance instead, the totals fall below these figures. If it adds fees, they rise. The disclosure statement governs; this table is the ceiling the public numbers imply.",
+          "Two effective-rate facts matter for comparing lenders. At one month, the flat 11.9% is the true monthly rate: 11.9% of principal, compounding at monthly rest to an effective annual of 285.4%. At longer terms the flat method quietly gets worse per peso of time: on a 6 month loan the same 11.9% flat rate implies an internal rate of about 17.97% per month on the declining balance, 626.3% effective annual, because the borrower carries the full interest charge on money already repaid. A 3 month loan implies 16.97% monthly, 555.8% effective annual. Those are computed figures from the published inputs, and they are the honest way to compare a MoneyCat repeat loan against a card or another app."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null,
+        "table": {
+          "headers": [
+            "Amount",
+            "1 month total (interest)",
+            "2 months total (interest)",
+            "3 months total (interest)",
+            "6 months total (interest)"
+          ],
+          "rows": [
+            [
+              "500 pesos",
+              "559.50 (59.50)",
+              "619.00 (119.00)",
+              "678.50 (178.50)",
+              "857.00 (357.00)"
+            ],
+            [
+              "1,000 pesos",
+              "1,119.00 (119.00)",
+              "1,238.00 (238.00)",
+              "1,357.00 (357.00)",
+              "1,714.00 (714.00)"
+            ],
+            [
+              "2,000 pesos",
+              "2,238.00 (238.00)",
+              "2,476.00 (476.00)",
+              "2,714.00 (714.00)",
+              "3,428.00 (1,428.00)"
+            ],
+            [
+              "5,000 pesos",
+              "5,595.00 (595.00)",
+              "6,190.00 (1,190.00)",
+              "6,785.00 (1,785.00)",
+              "8,570.00 (3,570.00)"
+            ],
+            [
+              "10,000 pesos",
+              "11,190.00 (1,190.00)",
+              "12,380.00 (2,380.00)",
+              "13,570.00 (3,570.00)",
+              "17,140.00 (7,140.00)"
+            ],
+            [
+              "20,000 pesos",
+              "22,380.00 (2,380.00)",
+              "24,760.00 (4,760.00)",
+              "27,140.00 (7,140.00)",
+              "34,280.00 (14,280.00)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The published 145% APR and what the math says",
+        "paragraphs": [
+          "The product card's \"maximum APR = 145%\" sits oddly beside its own 11.9% per month. Eleven point nine percent monthly sums to a simple nominal annual of 142.8%, which rounds to the published 145% only loosely, and compounds to 285.4% effective if the rate is charged monthly on the outstanding balance. Under the flat method the mismatch is worse: the site's own 3 to 6 month window implies nominal APRs of about 203.6% at 3 months and 215.6% at 6 months, far above the published 145% line.",
+          "The most generous reading is that the 145% figure describes the one month case with rounding headroom. Whatever the intent, the published pair of numbers cannot both hold across the published term range, and a borrower comparing APRs across lenders should know the 145% is the floor of what the published rate structure implies, not the ceiling. The disclosure statement's computed APR is the number that counts."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "The SEC cap that brackets the repeat rate",
+        "paragraphs": [
+          "SEC Memorandum Circular No. 14, series of 2025, in force since April 1, 2026, caps small online loans: for loans of 10,000 pesos or less with terms up to four months, nominal interest is capped at 6% per month, effective interest including fees at 12% per month, late penalties at 5% per month, and total interest, fees, and charges at 100% of principal. The caps were verified in the series' Digido guide on December 22, 2026, and the mapping logic is reused here per the reuse rule.",
+          "Against those caps, the published repeat rate of 11.9% per month is about twice the 6% nominal monthly cap. Whether an individual loan falls inside the band depends on the approved amount and term in the disclosure statement: at 10,000 pesos or less over one to four months, a repeat loan at the published rate would exceed the nominal cap if the full band applies; at 10,001 to 20,000 pesos the amount alone sits outside the band, and at 7 to 30 day terms every cap in the band is comfortably avoided. The flat interest at three months is 35.7% of principal and at four months 47.6%, both inside the 100% total cost cap, so the binding constraint inside the band is the nominal rate, not the total.",
+          "This is stated as a mapping of published figures against published caps, not an accusation: the disclosure statement for each loan is the binding document, and MoneyCat's FAQ directs repeat borrowers to it for exactly this reason."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Fees beyond interest: what is and is not published",
+        "paragraphs": [
+          "The live site publishes a fee schedule for exactly one borrower: the first-timer, at zero. Everything else is delegated to the disclosure statement. Two fee names exist only in secondary coverage. Moneynow's September read reports that the site's calculator shows a \"premium\" and a \"grace period fee,\" describing the premium as a bundled telemedicine service priced nowhere public. Fastloans' December read publishes the grace period fee at 77 pesos. On the December 23, 2026 read of the live site, neither figure appears on any reachable page; the calculator itself sits behind the application flow. Both are recorded here as published by those reviewers, unverified at primary.",
+          "Moneynow also reports, from borrower accounts on Reddit, an extension cost of around 1,500 pesos per 15 days in one case, and describes MoneyCat as offering no instalment plans. Those are attributed reports, not published rates, and they are stated here as such. The one fee-adjacent fact the live site does publish is the payment rail: repayment runs through DragonPay, with QR PH selected by default, payable from GCash, PayMaya, or another mobile banking app by scanned or saved QR code, plus e-wallet, bank transfer, and over the counter channels."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Late payment on a MoneyCat loan",
+        "paragraphs": [
+          "The live terms warn that late repayment \"may result in the imposition of default interest, penalties, or other applicable charges\" and credit bureau reporting, and the FAQ adds that paying on time or early \"will keep you away from additional charges, increase your credit score and give you better conditions for your next loan,\" with the exact payoff amount viewable in the account on the payment day. The penalty percentage itself is not published anywhere public on the December 23, 2026 site.",
+          "The secondaries fill the picture with attributed borrower reports. Moneynow, sources checked September 22, 2026, quotes MoneyCat's payment page warning \"In case of late payment, your interest rate will increase!\" and relays Reddit accounts of a 1,000 peso balance becoming about 2,080 pesos in roughly a week, a 6,000 peso loan reaching about 18,000 after 28 days, and disbursements below face value in some cases. These are borrower claims carried by a reviewer, recorded as reported, not verified. The warning they attach to is real: at a daily rate anywhere near the retired 3% a day figure, a short loan compounds brutally, which is why the disclosed penalty terms deserve a read before signing, not after.",
+          "The SEC cap book gives the outside boundary for small loans: penalties capped at 5% per month and total cost capped at 100% of principal inside the band. Outside the band, on amounts above 10,000 pesos, no published cap applies to MoneyCat's product beyond the general law."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Is MoneyCat legit?",
+        "paragraphs": [
+          "The registered entity checks out at primary sources. The site footer and the terms and conditions name MoneyCat Financing Inc., SEC Registration No. CS201953073, Certificate of Authority No. 1254, registered address Unit 2A, 17th Floor, Robinsons Cybergate Center 3, Pioneer Street, Mandaluyong City, doing business as MoneyCat.Ph and One Click Money.Ph. The terms state the company \"is listed among the authorized Financing and Lending Companies with Online Lending Platforms, in compliance with SEC Memorandum Circular No. 19, Series of 2019, as of November 2, 2021, and updated as of March 18, 2025.\" The footer carries a BIR registration seal and an NPC seal image, support at 0917 152 7089, 6:00 AM to 10:00 PM daily. Fastloans publishes the same contact number with hours of Monday to Friday, 9 AM to 6 PM, which contradicts the live footer's daily 6 AM to 10 PM line; the footer is the primary.",
+          "There is a count conflict in the recorded platform names. Fastloans and onlineloan list two recorded platforms, MoneyCat.ph and One Click Money.ph. Moneynow, citing an SEC freedom of information response, lists four: MoneyCat.ph, One Click Money.ph, OCM, and Cash2U. The SEC's own list sits behind a bot wall to scripts on the verification date, so the conflict stands as published, with the four name version carrying the SEC FOI citation.",
+          "The sharper legitimacy fact runs the other way: MoneyCat's name is heavily impersonated. A SEC public advisory posted May 13, 2026, \"On the Unauthorized Use of the Company Name of MoneyCat Financing Inc by Fake Facebook Pages and Unregistered Online Lending Platform,\" names fourteen fake Facebook pages, including pages styled \"Moneycat Financing Inc.,\" \"MoneyCat App,\" \"MoneyCat Online,\" \"MoneyCat Philippines,\" and \"MoneyCat Chat Support,\" and an unregistered online lending platform called \"Moneycat.ph - Quick Peso Loan\" that was reportedly downloadable through the Apple App Store. The advisory, verified in full from the SEC's own PDF on the verification date, states the pages and the app are not owned, operated, controlled, authorized, endorsed, or affiliated with MoneyCat Financing Inc., and gives the SEC hotline 14732 and the iMessage portal for reports. An earlier February 2026 SEC advisory, carried by the Daily Tribune on February 25, 2026 and by fastloans, listed a fake \"Moneycat Financing Inc\" Facebook page among flagged pages.",
+          "For a borrower, the practical test is narrow: apply only through moneycat.ph or oneclickmoney.ph, expect disbursement only into a bank account in your own name, never pay a fee to release a loan, and treat every \"MoneyCat\" app icon and Facebook page as hostile until proven otherwise."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Where the app question stands",
+        "paragraphs": [
+          "The terms and conditions define an \"App\" as \"the Android or IOs based mobile application of the Lender,\" but on the December 23, 2026 read, the live site's only app call to action is a direct APK download link that redirects to the company's own download host. No Google Play listing link appears on the site's pages, and a Play Store web search for the brand surfaced no MoneyCat listing among the app results served from the Philippines view on the verification date. The iTunes Search API for the Philippines returned nine loan apps for the brand name, none published by MoneyCat Financing Inc.",
+          "The secondaries agree and add history. Moneynow, in September 2026: \"the real MoneyCat currently has no app in either store. Its Play Store app is gone, its iPhone link is dead, and its site asks Android users to download an APK and turn off Play Protect.\" The same review documents a former Google Play listing, as archived in February 2025, that published a maximum APR of 36% and a 250 peso processing fee, with a worked example of 20,000 pesos over six months costing 30,000 pesos, a total its own 36% annual line cannot reconcile; archived figures are stated as archived. The one \"Moneycat\" iOS app the SEC has flagged in an advisory is the fake \"Moneycat.ph - Quick Peso Loan\" from the May 2026 advisory.",
+          "The Android APK request to disable Play Protect is itself a caution sign, as moneynow notes: the step that installs the real app is the same step that disables the store's scanner. The safer route the public pages themselves support is the website flow on a browser, no install required."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "How approval, disbursement, and repayment work",
+        "paragraphs": [
+          "The site's four steps, verified live: sign up with an OTP confirmation by SMS or automated voice call; a call for approval with the SMS decision arriving within about 10 minutes after the call, as fast as 5 minutes overall and a maximum of 24 hours; money transferred to the borrower's bank account within 10 minutes of approval, with the timing \"from 5 mins after approval to 6 PM on the following banking day\" depending on the bank; and repayment through DragonPay. The eligibility block: from 22 years old, Filipinos currently living in the Philippines, employed individuals and selected professionals. The documentary list on the how to get page: any valid document, a phone number, and a bank account in your name, with the homepage's general list adding proof of income, proof of address, and bank statements.",
+          "Two product rules from the FAQ deserve weight. Disbursement is bank only: \"we only deposit loan proceeds to a bank account under your name,\" with the site suggesting opening an account through a mobile app such as UnionBank's if needed. And rejection is a month long wait: \"You can re-apply again after 30 days.\" The loan cannot be cancelled once approved, only while still under assessment."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "Requirements and eligibility, compact",
+        "paragraphs": [
+          "The requirements intent, in one place: age 22 or older; Filipino residency in the Philippines; employment or a selected profession; one valid government ID plus the document set above; an active mobile number in the borrower's name; a bank account in the borrower's own name for both disbursement and, through DragonPay's rails, repayment. First loans start at 500 pesos and the approved amount may come in lower than requested. On time repayment is the published path to larger amounts and better conditions."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      },
+      {
+        "heading": "How MoneyCat's published numbers sit against the series' dated verifications",
+        "paragraphs": [
+          "At the published maximum, a MoneyCat repeat loan is the most expensive credit this series has priced from a live Philippine lender's own pages: 11.9% monthly flat, 285.4% effective annual at one month, and implied nominal APRs above 200% at the longer published terms. The comparisons, each from its own dated verification: a GCash GLoan runs 1.59% to 6.99% monthly on the declining balance plus a 3% to 5% fee deducted from proceeds, guide 29, December 2026; GCredit runs 5% to 7% monthly per GCash's help center with CIMB's disclosure sheet at 3% to 7%, guides 10 and 29; Cashalo's published structure and cap bands are in guide 48, December 2026; Digido's maximum is 3% of principal per month flat plus a 250 peso fee on a 15 day interest free first loan, guide 49, December 2026; Tala's maximum APR was verified at 141.76% on October 17, 2026 in guide 10; and a Philippine credit card at the BSP's 3% monthly ceiling computes to a 42.58% effective annual, guide 40, December 2026. The one MoneyCat product that beats them all is the one it gives away: a 0%, fee free first loan repaid on the due date is cheaper than every alternative on this list, which is precisely what makes the second loan's price worth reading before, not after."
+        ],
+        "bullets": null,
+        "numbered": null,
+        "subheadings": null
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is MoneyCat legit?",
+        "a": "Yes, as a registered lender: MoneyCat Financing Inc., SEC Registration No. CS201953073, Certificate of Authority No. 1254, doing business as MoneyCat.ph and One Click Money.ph, self described in its terms as on the SEC's list of authorized financing and lending companies with online lending platforms as of November 2, 2021, updated March 18, 2025. The name is heavily faked, though: a SEC advisory posted May 13, 2026 names fourteen fake Facebook pages and a fake App Store lending app using the MoneyCat name, so verify you are on moneycat.ph before entering anything."
+      },
+      {
+        "q": "What is MoneyCat's interest rate?",
+        "a": "The published repeat rate is 11.9% per month with a published maximum APR of 145%, and the first loan for first-time borrowers is published at 0% interest with no processing fee. At the flat method the 11.9% computes to 142.8% simple nominal annual and 285.4% effective annual at monthly rest, and the site's own 3 to 6 month window implies nominal APRs of roughly 204% to 216%, so the disclosure statement's computed figure is the one to trust."
+      },
+      {
+        "q": "How long is a MoneyCat loan term?",
+        "a": "The live homepage disagrees with itself: the hero says up to 180 days, the product cards say 3 to 6 months, and the FAQ says 7 days up to 30 days, with reviewers recording still other ranges earlier in 2026. The binding term is the one in the disclosure statement issued before you accept the loan."
+      },
+      {
+        "q": "How much can I borrow from MoneyCat?",
+        "a": "The published range is 500 to 20,000 pesos, and the site warns that the approved amount may differ from the requested amount after its system assessment. First-time borrowers typically start near the bottom of the range; on-time repayment is the published path to larger amounts."
+      },
+      {
+        "q": "What happens if I pay a MoneyCat loan late?",
+        "a": "The live terms warn of default interest, penalties, other applicable charges, legal action, and credit bureau reporting, but the penalty rate is not published on any public page as of the December 23, 2026 read. For loans of 10,000 pesos or less and terms up to four months, SEC Memorandum Circular No. 14 caps penalties at 5% per month and total cost at 100% of principal; the exact figures for your loan are in its disclosure statement."
+      },
+      {
+        "q": "Does the 0% first loan offer have a catch?",
+        "a": "The published catch is timing: the 0% interest and no processing fee hold only if you repay on the due date, and the terms warn that late payments attract default interest and penalties even though the penalty percentage is not public. The cancel window also closes at approval, since proceeds transfer to your bank account immediately, so read the disclosure statement before you accept, not after."
+      }
+    ],
+    "ctaLead": "See what your debt costs per month, free",
+    "ctaSub": "A loan payment is fixed; a card minimum is a treadmill. Add your real balances and rates and see the payoff order, the interest each payment kills, and the exact month the last debt clears. Free on up to two debts, manual entry or a CSV, no bank linking, nothing to pay before you see the plan."
+  },
 ];

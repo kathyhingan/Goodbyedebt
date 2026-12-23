@@ -185,6 +185,7 @@ const groupMeta: {
       "gcredit-limit-gscore",
       "cashalo-loan-cost",
       "digido-loan-cost",
+      "moneycat-loan-cost",
     ],
   },
   {
